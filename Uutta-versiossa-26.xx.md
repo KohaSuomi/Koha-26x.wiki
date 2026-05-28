@@ -405,8 +405,9 @@ When merging (or updating) authorities, the Elasticsearch indexing of the linked
 
 ## Kausijulkaisut
 
+### [38009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38009) Add a generate next button in serials receive page
 
-
+This enhancement adds a “Generate next” button to the receive page for a serial, similar to the one on the serial collection page (Serials > [subscription page] > Receive).
 
 
 
