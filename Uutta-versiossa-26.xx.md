@@ -182,3 +182,35 @@ This enhancement expands the StoreLastBorrower system preference to allow for th
 ### [28530](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28530) Allow configuration of floating limits by item type
 
 This enhancement adds the ability to define and enforce a maximum number of items per item type to be held at each library when items are allowed to float. This feature is enabled with the UseLibraryFloatLimits system preference. Float limits are defined within Administration. Items checked in at a library that has met its float limit for that item type will be transferred to the branch with the lowest ratio of held items to allowed items.
+
+### [32682](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32682) Add permission for viewing patron reading history
+
+This enhancement adds a new permission for viewing parton’s reading history. ( view_checkout_history )
+
+Now when intranetreadinghistory is enabled staff must also have the specific ‘view_checkout_history’ permission in order to view a patron’s reading history. With intranetreadinghistory turned off the no users are able to view patron’s reading history.[32682](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32682) Add permission for viewing patron reading history
+
+This enhancement adds a new permission for viewing parton’s reading history. ( view_checkout_history )
+Now when intranetreadinghistory is enabled staff must also have the specific ‘view_checkout_history’ permission in order to view a patron’s reading history. With intranetreadinghistory turned off the no users are able to view patron’s reading history.
+
+### [40364](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40364) Add permission for viewing patron holds history
+
+This enhancement adds a new permission for viewing parton’s hold history. ( view_holds_history )
+
+Now when IntranetReadingHistoryHolds is enabled staff must also have the specific ‘view_holds_history’ permission in order to view a patron’s hold history. With IntranetReadingHistoryHolds turned off the no users are able to view patron’s hold history.
+
+### [37966](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37966) When overriding a hold to renew a book the due date becomes “now” if not specified
+
+### [39802](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39802) Add CircControl equivalent system preference for lost item fees and actions
+
+This enhancement adds a new system preference: LostChargesControl which is used to determine the branch that is used to look up the circulation rule for charging lost fees when an item is marked lost.
+
+Choices are:
+* library the item is from (follows HomeOrHolding)
+* library the patron is from
+* library you are logged in at
+
+Currently this is only used by the longoverdue cronjob. Selecting “library you are logged in at” will cause the cronjob to cancel as there is no branch – this mimics current behavior, but is more verbose.
+
+### [41134](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41134) Add table settings to transfers[41134]
+
+This enhancement adds standard table settings to the transfers table (Circulation > Transfers > Transfer). This includes options to change the columns shown, export data, and to configure the default table settings.
