@@ -107,6 +107,8 @@ Previously, you had to click Edit actions from the list of templates, and couldn
 
 ### [40154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40154) Deleting an item does not warn about an item level hold
 
+Sponsored by Koha-Suomi Oy
+
 ### [40584](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40584) When AutoControlNumber is activated, do not show 001 in Advanced Editor
 
 ### [40633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40633) Add keyboard shortcut to advanced cataloging editor for fixed length field plugins
@@ -130,3 +132,53 @@ This patch adds highlighting of the most recently edited/added item on the ‘ad
 ### [41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
 
 This enhancement adds a way to display more bibliographic information when Koha suspects a newly-created bibliographic record may be a duplicate of an existing record. This is done through “Tools” > “Additional content” > “Record display customizations”, using the new display location of StaffDuplicateCheckPage. Information to be displayed is defined in TemplateToolkit and styled with HTML. Available data includes the contents of the biblio table and the full MARC record.
+
+## Lainaus ja palautus
+
+### [7376](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7376) Transfer limits should be checked at check-in
+
+This patch introduces new controls to prevent a check-in at a library where transfer rules would forbid the item transfer back to this item’s home/issuing library.
+
+For items set to ‘float’ transfer rules are not set as the check-in would not trigger a transfer.
+
+### [16131](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16131) Error messages for library transfers show with bullet points
+
+When transferring items (Circulation > Transfers > Transfer), any error messages are shown as a bulleted list in one alert box.
+
+If there is only one error, it looks a bit odd having a bulleted list with only one item.
+
+With this enhancement, each error message is now shown in its own alert box.
+
+### [23415](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23415) Notify patron fines when renewing
+
+It was possible to renew items for patrons who had fines over the accepted limit on the renew item page or from their list of checkouts.
+
+This enhancement adds a new system preference, AllowFineOverrideRenewing, to allow staff to renew items for patrons with fines greater than value in FineNoRenewal (previously OPACFineNoRenewals).
+
+New features
+
+New system preference AllowFineOverrideRenewing. It allows staff to renew items for patrons whose fines are over the amount set in the FineNoRenewals system preference. Otherwise, renewing is prevented. If renewing items is allowed, staff are still required to confirm if they really want to renew items for the patron.
+
+Changes made to system preferences and API endpoints
+
+* These system preferences were renamed as they are now also used in the staff interface (not just the OPAC):
+  * OPACFineNoRenewals was renamed FineNoRenewal.
+  * OPACFineNoRenewalsIncludeCredits was renamed FineNoRenewalsIncludeCredits.
+  * OPACFineNoRenewalsBlockAutoRenew was renamed FineNoRenewalsBlockAutoRenew.
+  * Adds support to the REST API renewal endpoints for the AllowFineOverrideRenewing functionality.
+
+Important notes
+
+* There were several places in the code where the auto-renewal error code was written as “auto_too_much_oweing” instead of “auto_too_much_owing”.
+* The same typo was also present in example notices templates, and possibly in notice templates saved in the database.
+* The typo is automatically fixed with a database update.
+
+Sponsored by Koha-Suomi Oy and OpenFifth
+
+### [26993](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26993) Allow StoreLastBorrower to retain a locally-defined number of previous borrowers
+
+This enhancement expands the StoreLastBorrower system preference to allow for the retention of a locally defined number of previous borrowers for a given item. This enhancement also introduces a mechanism that will delete any extra borrowers stored in the items_last_borrower table that exceed the number set in the StoreLastBorrower system preference.
+
+### [28530](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28530) Allow configuration of floating limits by item type
+
+This enhancement adds the ability to define and enforce a maximum number of items per item type to be held at each library when items are allowed to float. This feature is enabled with the UseLibraryFloatLimits system preference. Float limits are defined within Administration. Items checked in at a library that has met its float limit for that item type will be transferred to the branch with the lowest ratio of held items to allowed items.
