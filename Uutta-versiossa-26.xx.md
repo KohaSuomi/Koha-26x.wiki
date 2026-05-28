@@ -211,6 +211,203 @@ Choices are:
 
 Currently this is only used by the longoverdue cronjob. Selecting “library you are logged in at” will cause the cronjob to cancel as there is no branch – this mimics current behavior, but is more verbose.
 
-### [41134](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41134) Add table settings to transfers[41134]
+### [41134](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41134) Add table settings to transfers
 
 This enhancement adds standard table settings to the transfers table (Circulation > Transfers > Transfer). This includes options to change the columns shown, export data, and to configure the default table settings.
+
+### [41338](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41338) Hold found dialog does not show item home and check-in libraries
+
+### [41539](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41539) Include item barcode in waiting hold message on patron record
+
+This enhancement adds the item barcode to the holds waiting information on a patron’s check out and details page.
+
+This makes it easier for circulation staff to copy the barcode to check the item out when a patron picks it up (where this is the library workflow and a self-service option is not available.
+
+Before: Title (Item type), Author. Hold place on DD-MM-YY
+After: Title (Item type), Author. (Barcode) Hold place on DD-MM-YY
+
+## Command-line toiminnot
+
+### [23260](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23260) Anonymize (remove) patron data from items_last_borrower
+
+This enhancement allows the automatic deletion of data from the items_last_borrower table. This data is generated based on the StoreLastBorrower system preference. Deletion of this data performed by the new cronjob anonymize_last_borrowers.pl, with its behavior governed by the new system preferences AnonymizeLastBorrower and AnonymizeLastBorrowerDays. When the cronjob is run, entries in items_last_borrower are anonymized if older than the number of days defined in AnonymizeLastBorrowerDays.
+
+## Maksut
+
+### [35612](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35612) Record branch context in accountlines.branchcode for OVERDUE, LOST, and PROCESSING fees
+
+This enhancement allows the optional recording of the branch used when generating an accountline.
+
+For OVERDUE fees, the branch chosen by CircControl will be reflected here. For LOST and PROCESSING fees, the branch chosen by LostChargesControl will be reflected here.
+
+This development will allow librarians to reference charges against the circ rules to determine which branches rule was applied when creating a fine.
+
+**Tätä vastaava on jo meillä**, voiko tiputtaa omaa koodia?
+
+### [40255](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40255) Allow custom debit descriptions
+
+This patchset allows for the ability to set custom debit descriptions via Notices and Slips by adding a new module called “Debit description (custom)” to notices/slips.. By using a Debit description (custom) notice/slip with the same name as a debit type, a custom debit description will be used instead of the default.
+
+## Varaukset
+
+### [40435](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40435) Allow CanBookBeRenewed to consider future holds
+
+Historically, renewals are not blocked for future holds (which are only possible when enabled). This report adds a new preference FutureHoldsBlockRenewals to override that behavior. If you enable it, renewals are blocked by future holds when they are not further away than the threshhold used for Holds to Pull in preference ConfirmFutureHolds.
+
+### [41957](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41957) Hyperhold/hold group information should show on ‘Hold found’ modal
+
+This enhancement adds a notification to the hold found modal when the hold to be filled is part of a group. The modal will include the message “part of a hold group” and a link to the holds table in the patron’s account.
+
+### [41983](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41983) Holds queue should show when holds are part of a group
+
+This adds “(part of a hold group)” to the holds queue (under the title in the title column), when hold groups are enabled (DisplayAddHoldGroups system preference).
+
+## Kaukolainat
+
+### [37762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37762) Expand ILL to allow for supplying agency/lending library workflows
+
+### [40504](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40504) ILL requests should have ability to assign staff to manage
+
+This enhancement adds a “Managed by” feature for Interlibrary Loan (ILL) requests, mirroring existing functionality in purchase suggestions. This is particularly beneficial for large consortia managing high volumes of requests.
+
+### [41009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41009) When editing an ILL request, the user is returned to the list
+
+This enhancement will return a user to the ill request page instead of the list of requests after saving an edit.
+
+### [41536](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41536) ILL “Confirm Request” button fails to stand out as a primary action
+
+## Listat
+
+### [42267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42267) Update lists pages to use grid layout for forms
+
+## MARC-tietueet
+
+### [38096](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38096) Field 857 is not considered for display on XSLT files
+
+### [41000](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41000) Update label on record detail pages for 041$d – “Spoken language” to “Sung or spoken language”
+
+This enhancement updates the label on detail pages in the staff interface
+and OPAC for records with a 041$d (MARC21) – Language code of sung or spoken text.
+
+It is now labelled as “Sung or spoken language”, instead of “Spoken language” –better matching the MARC21 definition.
+
+For music libraries, this also more accurately reflects the information for the record.
+
+## Ilmoitukset ja kuitit
+
+### [35267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35267) Clarify CSS options for Notices
+
+Clarify existing and add new CSS options for Notice Templates.
+
+## Asiakkaat
+
+### [21555](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21555) Merging Patrons allows for all patrons to be selected
+
+### [30303](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30303) Add ability to select which values to retain when merging patrons
+
+This enhancement provides greater control over data preservation and streamlines the process of managing duplicate patron records.
+
+When merging two patron records, users can now selectively copy fields to retain from the record being deleted (source) into the record being kept (destination).
+
+### [40794](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40794) Add an id to the div containing payments tabs
+
+An id=”account-tabs” attribute has been added to the account/payment tab navigation (Transactions, Make a payment, Create manual invoice, Create manual credit). This allows for easier customization and targeting with CSS/JS without conflicting with the global toptabs navigation.
+
+### [41954](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41954) Staff interface: Patron hold history table should show hyperhold/hold group information
+
+## REST API
+
+### [28701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28701) primary_contact_method not part of the REST API spec
+
+### [29668](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29668) Add API route to create a basket
+
+### [41107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41107) Create an API endpoint to get Koha version
+
+This enhancement adds a new REST API endpoint to retrieve Koha version information. The returned version object includes the full version string (e.g., ‘25.06.00.029’) as well as its constituent parts: major version number, minor version number, release number, maintenance version number, and development version number (if applicable). This prepares the foundation for a future /status endpoint that will include all information displayed in the About page.
+
+### [41994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41994) REST API route to list system preferences
+
+### [42206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42206) Add REST endpoint GET /libraries/{library_id}/closed_dates
+
+## Raportit
+
+### [39043](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39043) Style improvement to guided reports controls
+
+### [39164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39164) Add max_statement_time to SQL report queries
+
+This patchset adds the abilty to set a maximum execution time in seconds for SQL report queries. Reports exceeding this limit will be automatically terminated. This is configured in the koha-conf.xml file by setting the report_sql_max_statement_time_seconds parameter. By default this is turned off.
+
+### [40896](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40896) Run report button should be disabled after click
+
+The “Run report” buttons in the guided reports interface are now disabled upon click and display a spinner icon, preventing accidental duplicate submissions that could overload the system. This improvement uses a new reusable throttled button component that automatically re-enables after a configurable timeout and correctly handles browser back-forward cache navigation. The component wraps icons in semantic containers for accessibility (aria-busy) and is designed to be reused across other parts of the staff interface.
+
+### [41918](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41918) Prevent users from running the same report multiple times concurrently
+
+### [41919](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41919) Limit number of current reports a single user can run simultaneously
+
+### [42190](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42190) Add datatables to reports
+
+This enhancement allows report results to be viewed with the DataTables feature used elsewhere in Koha. DataTables allows sorting by any column in the results as well as dynamic filtering. Export options within the DataTables view include a new Copy option and export data respecting the user’s current sorting and filtering.
+
+### [42406](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42406) Create permission to allow user to delete only their own reports
+
+## SIP2
+
+### [41311](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41311) Add ability for SIP to send patron home library ( branchcode ) in AO field
+
+### [41383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41383) SIP2 server does not search patrons by unique patron attributes (alternate IDs unusable in SIP2)
+
+## Haku
+
+### [36920](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36920) Greater/less than search option on item search page to Barcode-drop-down menu
+
+This enhancement adds greater than and less than search options on item search page field drop-down menu. With them staff can search e.g. items which have release year starting from specific year.
+
+**Meillä on tähän oma toteutus** - tiputettavissa?
+
+### [21820](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21820) Zebraqueue should not be added to when only Elasticsearch is used
+
+We added a new syspref “ElasticsearchEnableZebraQueue”. If disabled, no data will be written to the zebraqueue table, because usually when using Elasicsearch you don’t need to also run Zebra.
+
+But if your workflows require changed biblio/auths to show up in the zebraqueue table, set the syspref to “enable”. When upgrading, the old behavior will be kept, i.e. the syspref is set to “enable”. New installations will default to “disable”.
+
+### [22639](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22639) Ability to export Elasticsearch mappings and facets settings
+
+This enhancement adds an ‘Export mappings’ button to the Elasticsearch mappings configuration page to download the current search field mappings as YAML.
+
+### [36550](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36550) koha-elasticsearch commit default should be configurable
+
+You can now set custom defaults for koha-elasticsearch in /etc/default/koha-common. You can still override the defaults using the command line.
+
+### [36849](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36849) Add more tags to Elasticsearch mapping for title, title as phrase
+
+This enhancement adds these fields to the ‘title’ index for new installations using Elasticsearch: 440$a, 600$t, 800$t, 810$t, 830$n$p. This makes records with information in these fields findable in the staff interface and OPAC, and in the advanced search, when using the ‘Title’ and ‘Title as phrase’ options.
+
+Note: Existing installations will need to either manually add these, or reset the mappings.
+
+### [36853](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36853) Enhance Elasticsearch Notes/Comments MARC21 index mappings
+
+This enhancement adds these note subfields to the Notes/Comments index for new installations using Elasticsearch: 501$a, 503$a, 504$a, 508$a, 511$a, 521$a, 538$a, and 547$a. This makes them notes findable in the staff interface and OPAC, and in the advanced search for when the Notes/Comments option is selected.
+
+Note: Existing installations will need to either manually add these, or reset the mappings.
+
+### [37099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37099) Add uniform title fields to the title and subject Elasticsearch index mappings
+
+This enhancement adds the 630$a field to the ‘subject (Topics)’ search field index for new installations using Elasticsearch.
+
+Note: Existing installations will need to either manually add the mapping, or reset their mappings.
+
+### [40577](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40577) Bulk update Elasticsearch index for bibliographic records after authority change
+
+When merging (or updating) authorities, the Elasticsearch indexing of the linked biblios now will happen in one background job per authority instead of one background job per biblio. So an authority that is used in 100 biblios will now trigger one indexing background job with 100 biblio items instead of 100 background jobs with 1 biblio item each.
+
+### [42107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42107) Add score to staff search results
+
+## Kausijulkaisut
+
+
+
+
+
+
+
