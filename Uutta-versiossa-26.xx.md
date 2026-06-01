@@ -409,6 +409,83 @@ When merging (or updating) authorities, the Elasticsearch indexing of the linked
 
 This enhancement adds a “Generate next” button to the receive page for a serial, similar to the one on the serial collection page (Serials > [subscription page] > Receive).
 
+### [38061](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38061) Serials collection table improvements
 
+This introduces for each new and existing subscription a field named “Pre-select issues in the collections table”
 
+## Virkailijaliittymä
 
+### [24949](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=24949) Provide password visibility toggle / icon to unmask password on staff login screen
+
+### [35211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35211) Make it possible to split holdings tab using library groups in intranet
+
+This enhancement adds a new system preference SeparateHoldingsByGroup. When this preference is enabled and the logged-in library is part of a library group marked Use for staff search groups, the holdings table will include a tab listing all items with a homebranch within that group. When SeparateHoldings is also enabled, the Other holdings tab will only include items not owned by either the logged-in library or a library sharing a group with the logged-in library.
+
+## [36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
+
+This enhancement adds styling to the diff column in the action logs to make it more human readable.
+
+### [38946](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38946) Add serial enumeration to inventory table
+
+This change adds a “Serial enumeration / chronology” column into the inventory results. This is particularly useful when doing inventory/stocktake with serials which share the same call number but have different volume numbers. This new column can be hidden by clicking “Columns” and hiding it or going into table settings.
+
+### [39142](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39142) Add debug permission to allow user to toggle JS and CSS customizations on/off
+
+This fix adds GUI controls to disable custom CSS and JS on the page. It also includes a system preference, user flag, to control managing this along with updates to permissions for being able to do this. This works alongside the pre-existing url parameters to disable custom css and JS in the page.
+
+Tämä on tuotu meille jo versioon 25.05.
+
+### [40816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40816) Upgrade DataTables from 2.1.8 to 2.3.4
+
+This enhancement upgrades the DataTables JavaScript library from version 2.1.8 to 2.3.4.This brings in upstream fixes and improvements released since 2.1.8, including bug fixes and general stability updates.No functional changes are expected in Koha beyond those provided by the updated DataTables library.
+
+### [40933](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40933) Add SMS support under Add message feature
+
+This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to send SMS messages patrons from the patron details pages.Notice templates can be defined, and used for defaults, using the Patrons (custom message) module.
+
+### [41206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41206) Add collection to transfers to receive
+
+### [41692](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41692) “See all charges” link in the guarantor details does not activate Guarantees charges tab
+
+### [41885](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41885) Rename iso2709 to MARC for the staff interface download options for the cart and lists (to match the OPAC)
+
+This enhancement renames iso2709 to MARC for staff interface cart and lists download options. This now matches the OPAC.
+
+## Ylläpito
+
+### [28495](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28495) Add hint about whitespace usage upon library creation
+
+### [41980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41980) SIP codes in the new SIP Config UI could have better descriptions
+
+This enhancement improves the descriptions and tooltips for several SIP2 account form fields:
+– Allow and hide fields: instead of just codes (such as CQ),
+most codes now include a description
+(such as CQ – Valid Patron Password)
+– Improved tooltips for these fields:
+. CR item field
+. CT always send
+. CV always send 00 on success
+. CV triggers alert
+– Adds tooltips in the template section for the
+AE, AV, and DA field templates
+
+## Sivupohjat
+
+### [23269](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23269) Long hold queues are slowing the service
+
+The patron holds table now uses the REST API to fetch, display and modify hold information, replacing the previous implementation.
+
+What Changed
+
+* Migrated the patron holds table to use REST API endpoints for data retrieval. 
+* All existing holds table functionality remains intact with improved performance and maintainability
+
+Impact
+
+This change modernizes the holds table architecture by leveraging the REST API, providing:
+
+* Better separation of concerns between frontend and backend
+* Improved consistency with other API-driven features
+* Foundation for future enhancements to holds management
+
+Sponsored by Koha-Suomi Oy
