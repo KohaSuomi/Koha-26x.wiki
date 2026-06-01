@@ -1,1 +1,1 @@
-Welcome to the Koha-26x wiki!
+Tähän wikiin kerätään versionvaihdon 26.xx tärkeät ja oleelliset asiat.
