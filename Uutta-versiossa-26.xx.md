@@ -489,3 +489,59 @@ This change modernizes the holds table architecture by leveraging the REST API, 
 * Foundation for future enhancements to holds management
 
 Sponsored by Koha-Suomi Oy
+
+### [37773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37773) Show search term in cataloging search results
+
+This enhancement updates the cataloging search results page so that the search term is shown in the page title, breadcrumb, and headings (Staff interface > Cataloging > Cataloging search).
+
+### [39715](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39715) Do not quote DataTables options
+
+This patch updates templates so that the options passed to DataTables, via KohaTable, are not quoted. The quotes are not necessary, and are not consistent with official DataTables documentation. This establishes a standard for us to follow in the future.
+
+### [39780](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39780) Update library groups form to use grid layout
+
+### [40113](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40113) Update accounting admin pages to use grid layout for forms
+
+### [41350](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41350) Terminology: Biblio was already issued
+
+This changes the log viewer message “Biblio was already issued” to “An item from this bibliographic record is already checked out.”
+
+This action is recorded in the logs when AllowMultipleIssuesOnABiblio is set to “Don’t allow” and staff confirm a check-out where a patron has already checked out another item for the record.
+
+### [41638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41638) Patron record field labels lack distinct id in HTML
+
+This enhancement adds ids to all the labels on memberentry.pl with the convention of for easier jquery selection.
+
+### [41823](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41823) Update acquisitions admin pages to use grid layout for forms
+
+### [41827](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41827) Update authority types pages to use grid layout for forms
+
+## Työkalut
+
+### [16994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16994) Import and export MARC modification templates
+
+This enhancement brings in the possibility for a librarian to export a Marc modification template in a json file. This can serve either as a backup or for sharing purposes.
+
+### [40135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40135) Record diff in action logs when modifying a bibliographic record
+
+This enhancement adds a ‘diff’ to the action logs when modifying a bibliographic record (creating, modifying, and deleting). Previously, no diff was recorded (although some information was recorded in the Info column).Note: Details for changes to items were already recorded a diff.
+
+### [40136](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40136) Record diff in action logs when modifying a patron
+
+This enhancement adds a ‘diff’ to the action logs when modifying a patron (creating, modifying, changing a card number, and deleting). Previously, no diff was recorded (although some information was recorded in the info column).
+
+### [40905](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40905) Past unique holidays not shown when enabling Show past checkbox
+
+### [41126](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41126) Move shelving location into a separate column in inventory
+
+### [42032](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42032) Add diff support to AUTHORITIES action logs
+
+This enhancement adds a ‘diff’ to the action logs for authority record changes (creating, modifying, and deleting). Previously, no diff was recorded (although some information was recorded in the Info column).
+
+## Verkkopalvelut
+
+### [37713](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37713) OAI-PMH – Honour OpacSuppression syspref
+
+## Bugikorjauksia
+
+### [41761](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41761) Updating accountlines note sets accountlines.date to current date (26.05.00,25.11.04)
