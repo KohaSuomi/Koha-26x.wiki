@@ -1,6 +1,7 @@
 Tiedot poimittu yhteisön Release noteseista
 
 https://koha-community.org/koha-26-05-00-released/
+https://koha-community.org/koha-25-11-00-is-here/
 
 ## Tietoa Kohasta -sivu
 
@@ -31,6 +32,17 @@ New features:
 * Focus mode — Highlights segments relevant to the current context (basket or invoice) when opened from those pages
 * JSON download — New ?format=json endpoint on edimsg.pl and download button for programmatic access and debugging; backed by a new to_json() method on Koha::Edifact
 
+### [7132](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7132) Check for duplicates when creating a new record in acquisitions
+
+Acquisitions: duplicate check when ordering from an empty record
+
+When creating a new order via Acquisitions → New order (empty record), Koha now checks for existing bibliographic duplicates (using C4::Search::FindDuplicate). If a potential match is found, staff see the standard Duplicate warning screen with options to Use existing record, Create new anyway, or Cancel and return to the basket.
+
+This aligns the empty-record workflow with the existing duplicate checks used for external source imports and cataloging, reducing accidental duplicate bibs in the catalog.
+
+### [40942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40942) Vendor’s contacts not displayed nicely on the vendor detail view
+
+
 ## Arkkitehtuuri, sisäiset ja putkityöt
 
 ### [20638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20638) Add audit logging for API key actions
@@ -41,6 +53,45 @@ This enhancement upgrades the DataTables JavaScript library from version 2.3.4 t
 
 This brings in upstream fixes and improvements released since 2.3.4, especially version 4.0.6 of the FixedHeader plugin, which fixes a scrolling glitch with sticky headers.
 
+### [35761](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35761) Add an administration editor for FTP and SFTP servers
+
+Koha now includes a unified administration interface for managing FTP and SFTP server connections, eliminating the need to duplicate connection details across different parts of the system.This new centralised configuration system allows you to define FTP and SFTP server credentials once and then reference them from multiple features (such as EDI). If a password changes or a vendor upgrades from FTP to SFTP, only a single configuration record needs updating.Key features:
+
+* Unified server management: Configure FTP and SFTP servers under Administration → File transports
+* Secure credential storage: Passwords and SSH keys are encrypted in the database
+* Connection testing: Test connections directly from the Koha interface to verify credentials and connectivity
+* Granular permissions: New manage_file_transports permission controls access to the configuration interface
+* Reusable configurations: Server configurations can be referenced by multiple features, reducing duplication
+
+Configuration options:
+
+* Transport type (FTP or SFTP)
+* Server hostname and port
+* Username and password
+* Upload and download directories
+* Connection settings (passive mode, debug mode)
+* SSH private key (for SFTP)
+
+For administrators:
+
+Access the new file transport management under Administration → File transports. The interface includes a connection testing feature that validates your credentials and checks read/write permissions on the configured directories.
+
+Future extensibility:
+
+This architecture provides a foundation for adding file transport capabilities to other Koha features such as runreport.pl, export_records.pl, and export_borrowers.pl, allowing them to upload outputs directly to remote servers.
+
+### [36674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36674) Lazy load api-client JS files
+
+### [38201](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38201) VueJS architecture rethink
+
+The idea behind this bug was to introduce a framework for building Vue applications and components that would allow a developer to make use of pre-existing components and logic, rather than having to write everything from scratch. Currently in Koha, we have a lot of bespoke logic for each different form/display page as well as a lot of repeated code. This can make regressions more likely and reduce code consistency. To address this, we have introduced standardised components for rendering form elements (e.g. inputs, selects) and displaying data, as well as a standardised ‘list’ component. This means that each new Vue module can be built very quickly without the need to write out all the HTML structure and logic for creating a form/display page – the developer can simply access the pre-written logic in the framework to do the heavy lifting for them.The FormElement and ShowElement components are at the core of this work, as they render the different input and display options in a standardised manner. These are made use of by ResourceFormSave, ResourceShow and ResourceList which act as generic components that can be used by the developer to handle any Koha data type. To prove this, all the existing Vue modules (ERM, Preservation, Record Resources and Vendors) have been migrated to use it. A new suite of cypress tests has been written to verify the functionality as well as catch regressions and part of this is introducing component testing into Koha for any future Vue work that may need it.Moving forwards, the aim would be that new modules are built using this framework. It is important to note that the framework is not restrictive – it is possible to inject bespoke components directly into FormElement and ShowElement where there are particularly niche requirements. However, the goal is that if the developer feels that there could be a need for that requirement in future for someone else, then the goal should be to expand the framework to support it so that all can benefit. We have documented this through the use of JSDoc in base-resource.js, as well as with an example SkeletonResource.vue to show how it should be used. There are also the live examples in the modules mentioned above.
+
+## Autentikointi
+
+### [30724](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30724) Add ability for administrator to reset a users 2FA
+
+This enhancement enables superlibrarians to turn off two-factor authentication (2FA) for a staff patron when they lose access to their authenticator application or device. This is accessed from the patron’s account > More > Manage two-factor authentication.
+
 ## Kuvailu
 
 ### [17387](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17387) Add an undelete feature for items/biblios
@@ -50,6 +101,7 @@ deletedbiblio, deletedbiblioitems, and deleteditems tables rather than being
 permanently removed. This new feature exposes those tables through a dedicated staff
 interface and REST API, enabling authorised users to restore that data back into the
 active catalogue.
+
 New Features
 
 A Restore Deleted Records page is accessible from the Cataloguing module home page, presenting two tables: one for deleted bibliographic records and one for deleted items. Each table displays key identifying information such as biblio ID, title, barcode, and the date the record was deleted. A date range filter in the sidebar allows staff to narrow results by deletion date. Restoring a deleted item whose parent bibliographic record is also deleted will     present a warning modal, prompting the user to restore the bibliographic record first. Restoring a deleted bibliographic record opens a modal listing any associated deleted items, with checkboxes allowing the user to select which items (if any) to restore alongside the bibliographic record. Restored records are automatically re-indexed in the search engine (Zebra / Elasticsearch) upon restoration. Restore actions are written to the action log (RESTORE action for both biblios and items), providing an audit trail. Library group membership is taken into account during permission checks, so staff are only able to restore records within their permitted scope.
@@ -132,6 +184,14 @@ This patch adds highlighting of the most recently edited/added item on the ‘ad
 ### [41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
 
 This enhancement adds a way to display more bibliographic information when Koha suspects a newly-created bibliographic record may be a duplicate of an existing record. This is done through “Tools” > “Additional content” > “Record display customizations”, using the new display location of StaffDuplicateCheckPage. Information to be displayed is defined in TemplateToolkit and styled with HTML. Available data includes the contents of the biblio table and the full MARC record.
+
+### [29980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29980) Validate ISBN when cataloguing bibliographic records
+
+This enhancement adds a new cataloging plugin (value builder) for validating ISBNs. If you enter an invalid ISBN, a browser pop-up window warns that the ISBN is invalid, but you can ignore this (the field is highlighted in yellow) and still save the record.
+
+For new installations, the validate_isbn.pl plugin is added to the bibliographic frameworks by default for 020$a (MARC21) or 010$a (UNIMARC).
+
+For existing installations, update your frameworks manually.
 
 ## Lainaus ja palautus
 
