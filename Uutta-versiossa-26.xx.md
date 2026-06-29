@@ -1,6 +1,6 @@
 Tiedot poimittu yhteisön Release noteseista
 
-https://koha-community.org/koha-26-05-00-released/
+https://koha-community.org/koha-26-05-00-released/<br />
 https://koha-community.org/koha-25-11-00-is-here/
 
 ## Tietoa Kohasta -sivu
@@ -193,6 +193,29 @@ For new installations, the validate_isbn.pl plugin is added to the bibliographic
 
 For existing installations, update your frameworks manually.
 
+### [38330](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38330) Make bib-level suppression a biblio table field instead of part of a MARC tag
+
+### [39507](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39507) Make the MARC21 008 plugin more precise for MU
+
+### [39545](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39545) Construct more complete 773 content when creating a child record
+
+### [40017](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40017) Z39.50 search: Allow leader and specific control field positions in Additional fields
+
+This enhancement to the AdditionalFieldsInZ3950ResultSearch and AdditionalFieldsInZ3950ResultAuthSearch system preferences improves what you can show for the additional fields in the Z39.50 search results:
+
+[1] the complete leader with 000
+[2] the complete control field, for example 008
+[3] specific positions in the leader or control fields, for example 000p1, 008p2, etc.
+[4] a range from the leader or control field, for example 000p6-7, 008p35-37, etc.
+
+### [40839](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40839) Advanced cataloging editor z39.50 search should include Keyword in Advanced Search options
+
+This patch makes keyword searching available when performing a z39.50 search via the advanced search modal in the advanced cataloging editor.
+
+[41015](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41015) Z39.50 searching in Advanced Cataloging Editor is not clearly labeled
+
+This enhancement updates the labels for the advanced cataloging editor search form to make it clear that it is a Z39.50/SRU search. (It changes “Search” to “Z39.50/SRU search”, and the advanced search form is changed from “Advanced search” to “Advanced Z39.50/SRU search”).
+
 ## Lainaus ja palautus
 
 ### [7376](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7376) Transfer limits should be checked at check-in
@@ -286,11 +309,62 @@ This makes it easier for circulation staff to copy the barcode to check the item
 Before: Title (Item type), Author. Hold place on DD-MM-YY
 After: Title (Item type), Author. (Barcode) Hold place on DD-MM-YY
 
+[9762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=9762) Log circulation overrides
+
+Summary:
+Koha circulation actions (checkout, renewal, return) previously lacked detailed logging when staff overrode system restrictions, making it difficult to audit and track these important decisions.
+
+Fix:
+Added comprehensive override logging that captures when staff bypass circulation restrictions:
+
+* JSON Action Logs: All circulation overrides now log structured data including confirmation codes (DEBT, AGE_RESTRICTION, ON_RESERVE, etc.) and forced override reasons
+* Consistent Format: Standardized JSON logging across all circulation operations (AddIssue, AddRenewal)
+* Enhanced Display: Action log viewer shows human-readable descriptions of overrides (e.g., “Patron is restricted”, “Renewal limit override”)
+* Comprehensive Coverage: Tracks overrides for patron restrictions, age limits, checkout limits, holds conflicts, fine overrides, and more
+
+Impact:
+Provides complete audit trail for circulation policy overrides, improving accountability and compliance reporting. Librarians can now easily track when and why staff bypassed system restrictions during checkout, renewal, and return operations.
+
+Technical Details:
+Override information is stored as JSON in action logs with format:
+json
+{
+"issue": 123,
+"itemnumber": 456,
+"confirmations": ["DEBT", "AGE_RESTRICTION"],
+"forced": ["TOO_MANY"]
+}
+
+### [20644](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20644) Per itemtype setting for CheckPrevCheckout
+
+This enhancement extends the CheckPrevCheckout functionality to item types. With this change, if the CheckPrevCheckouts system preference is set to either “Unless overridden by patron category or by item type, do” or “Unless overridden by patron category or by item type, do not”, an additional option will appear in the item type definition. This allows libraries to customize whether Koha should warn staff when a patron has already checked out the same title, on a per–item type basis.
+
+### [35669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35669) Update check in message for a specific authorised value in the LOST authorised values
+
+This enhancement displays the LOST authorized value description when checking an item in, instead of the generic “Item was lost, now found.” message. For example, if the LOST value description is “Missing” it will now display as “Item was Missing, now found.”.
+
+### [37661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37661) Disable/Enable Bookings
+
+The booking module can now be turned off via system preference “EnableBooking”
+
+### [39642](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39642) Add SMS number to hold found modals on return.tt
+
+Enhancement: The “Hold for:” section in the waiting-hold and transfer-hold modals now displays the patron’s SMS alert number (if present). This makes it easier for staff to quickly see contact details when processing holds.
+
+### [39923](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39923) Add classes to email and phone in overdue report to allow for customization
+
+This patches adds a overdue_email and overdue_phone to the overdue report making it easier to target the phone/email with CSS or JavaScript.
+
+
 ## Command-line toiminnot
 
 ### [23260](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23260) Anonymize (remove) patron data from items_last_borrower
 
 This enhancement allows the automatic deletion of data from the items_last_borrower table. This data is generated based on the StoreLastBorrower system preference. Deletion of this data performed by the new cronjob anonymize_last_borrowers.pl, with its behavior governed by the new system preferences AnonymizeLastBorrower and AnonymizeLastBorrowerDays. When the cronjob is run, entries in items_last_borrower are anonymized if older than the number of days defined in AnonymizeLastBorrowerDays.
+
+### [40722](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40722) Add logging to reset of elastic mappings files when rebuilding elastic
+
+### [40964](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40964) koha-elasticsearch is missing –where option
 
 ## Maksut
 
@@ -321,6 +395,77 @@ This enhancement adds a notification to the hold found modal when the hold to be
 ### [41983](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41983) Holds queue should show when holds are part of a group
 
 This adds “(part of a hold group)” to the holds queue (under the title in the title column), when hold groups are enabled (DisplayAddHoldGroups system preference).
+
+### [15516](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15516) Allow to place a hold on first available item from a group of titles
+
+This features allows a patron to place a hold on the first available item from a group of titles on the staff interface or OPAC.
+
+### [31698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31698) Add ability to move a hold to a new bibliographic record/item
+
+This enhancement allows for staff to move item level holds to new items and record level holds to new records. From the holds list page ( reserve/request.pl ) staff will now see the option to “Move selected holds” if they have the alter_hold_target permission. When the button is clicked a modal will be presented allowing staff to choose a new record target for record level holds or a new item target for item level holds.
+
+This patch also adds the new permission that is required to move holds, alter_hold_target.
+
+### [40395](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40395) Allow selecting multiple holds in patron detail page to perform actions on
+
+This enhancement adds a ‘checkbox’ column to the patron holds table located on the ‘Holds’ tab on the patron ‘Details’ page and the patron ‘Check out’ page.
+
+It also reimplements suspending and cancelling multiple holds on these pages from a UI/UX point of view.
+
+Before, the user was required to check the box under the ‘Delete?’ column for the respective hold and then click a ‘Cancel marked holds’ button alongside a cancellation reason.
+
+Now, the user selects the holds they want to cancel and click a new ‘Cancel selected holds’ button. This reworked button now shows the hold cancellation modal, becoming more consistent to what happens when cancelling holds in other pages where this action is also possible.
+
+Suspending multiple holds has received the same treatment, with the additional benefit that is now possible to suspend a set of selected holds, rather than only being able to suspend either a single or all holds.
+
+This work also serves as preparation for future holds ‘bulk actions’ on these patron pages, now that selecting multiple holds on these pages has been standardized.
+
+### [40517](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40517) Allow grouping existing holds
+
+Staff can now group existing patron holds together directly from the patron holds table, in addition to creating hold groups when placing new holds.Previously, hold groups could only be created when placing new holds (if the DisplayAddHoldGroups system preference was enabled). With this enhancement, staff can now select multiple existing holds from a patron’s holds list and group them together using a new “Group selected” button.Key features:
+
+* Group selected button: Select two or more holds from the patron holds table and click “Group selected” to create a new hold group
+* Visual group IDs: Hold groups are displayed with easy-to-understand sequential numbers (1, 2, 3, etc.) rather than internal database IDs
+* Automatic cleanup: If a hold group is left with only one hold (or none) after cancellations or fulfilment, the group is automatically deleted
+* Smart restrictions: You cannot group holds that have already been found (waiting for pickup)
+* Multiple groups: Create as many different hold groups as needed for a patron
+
+Using hold groups:
+
+* Navigate to a patron’s record and click the “Holds” tab
+* Select two or more holds using the checkboxes
+* Click the “Group selected” button and confirm
+* The holds are now grouped together with a visual group ID displayed in the holds table
+* Click on the group number to view or manage the hold group
+
+For administrators:
+
+This feature requires the DisplayAddHoldGroups system preference to be enabled. The new “Group selected” button appears alongside other hold management buttons on patron holds pages.
+
+REST API:
+
+A new API endpoint /api/v1/patrons/{patron_id}/hold_groups has been added to support listing and creating hold groups programmatically
+
+### [40529](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40529) Update how hold groups work
+
+This patchset changes how hold groups work: Previously, only Waiting holds triggered group-based actions by cancelling other holds in the group. Now, when a hold in a group becomes In transit or Waiting, it is designated as the group’s target hold. Subsequent check-ins skip other holds in the same group unless the target is cancelled, allowing a new target to be set. This improves hold fulfillment logic and supports dynamic reassignment of target holds. The behavior applies to check-ins, holds to pull and the holds queue.
+
+### [40551](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40551) Make patron page holds table use API endpoint for cancellation
+The patron holds tables on the patron details page, circulation page, and holds management page (reserve/request.pl) now use a REST API endpoint for cancelling holds, with bulk cancellations processed as background jobs.Previously, hold cancellations from these pages were processed synchronously through traditional page requests. When cancelling multiple holds at once, this could cause delays or timeouts on pages with many holds.Key improvements:
+
+* Background processing: Bulk hold cancellations are now queued as background jobs, preventing page timeouts when cancelling multiple holds
+* Consistent interface: Selecting and cancelling holds works the same way across all patron-related holds tables (patron details, circulation, and holds management pages)
+* Better performance: The page doesn’t need to wait for all cancellations to complete before refreshing
+
+For staff: When you cancel selected holds, the page may not refresh immediately. The cancellations are being processed in the background. You can check the status of the background job in Administration → Jobs.
+
+Technical details:
+
+This enhancement adds a new /holds/cancellation_bulk API endpoint (Bug 40550) that accepts multiple hold IDs and queues their cancellations as a background job, improving the reliability and user experience when managing large numbers of holds.
+
+### [40552](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40552) Allow selecting all holds from a group
+
+### [40613](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40613) Allow ungrouping holds
 
 ## Kaukolainat
 
@@ -388,6 +533,8 @@ This enhancement adds a new REST API endpoint to retrieve Koha version informati
 ### [41994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41994) REST API route to list system preferences
 
 ### [42206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42206) Add REST endpoint GET /libraries/{library_id}/closed_dates
+
+### 
 
 ## Raportit
 
