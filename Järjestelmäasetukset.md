@@ -32,6 +32,15 @@
 * UseHoldsQueueFilterOptions
 * UseLibraryFloatLimits
 * autoMemberNumValue
+* AdditionalContentLog
+* DisplayAddHoldGroups
+* DisplayPublishedDate
+* ElasticsearchPreventAutoTruncate
+* EnableBooking
+* FacetSortingLocale
+* FilterSearchResultsByLoggedInBranch
+* PreventWithdrawingItemsStatus
+* ShowPatronFirstnameIfDifferentThanPreferredname
 
 ## Poistuneet järjestelmäasetukset
 
@@ -46,3 +55,10 @@
 * RenewalPeriodBase
 * SlipCSS
 * SpineLabelShowPrintOnBibDetails
+* IntranetReportsHomeHTML
+* OPACHoldingsDefaultSortField
+
+## Uudelleennimetyt järjestelmäasetukset
+
+* ElasticsearchPreventAutoTruncate renamed as ElasticsearchPreventAutoTruncate
+* NewsLog renamed as AdditionalContentLog
