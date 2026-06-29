@@ -5,15 +5,22 @@ https://koha-community.org/koha-25-11-00-is-here/
 
 ## Tietoa Kohasta -sivu
 
-### [41135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41135) Convert about page Perl module table to DataTable
+### Muuta Tietoa Kohasta -sivun Perl-moduuli-taulukko DataTable-muotoon
 
-This enhancement updates the Perl modules about page to use the standard data table format – this allows for sorting, filtering by required or missing, and searching (More > About Koha > Perl modules).
+Tietoa Kohasta -sivun Perl-moduulien taulukko on muutettu DataTable-muotoon, joka mahdollistaa tietojen järjestelyn, suodattamisen ja etsimisen.
 
-### [41319](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41319) Link content of ‘Contributing companies and institutions’ to bug sponsors
+<img width="1906" height="663" alt="kuva" src="https://github.com/user-attachments/assets/74735740-ed5c-40c7-a269-bfff0744ff60" />
 
-This enhancement automates the generation of contributing companies and institutions on the about page (About Koha > Koha team), and (where known):
-– Links to their website
-– Includes the country
+[41135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41135) Convert about page Perl module table to DataTable
+
+### Tietoa Kohasta -sivun Koha-tiimi-sivulle linkkejä
+
+Koha-tiimi-sivulle on lisätty Lahjoittavat yritykset ja yhteisöt -osioon linkkejä sponsoreiden nettisivuille ja toimintamaa.
+
+<img width="1920" height="919" alt="kuva" src="https://github.com/user-attachments/assets/566195d8-552a-43bc-a49f-c6a9a2dec67b" />
+
+[41319](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41319) Link content of ‘Contributing companies and institutions’ to bug sponsors
+
 
 ## Hankinta
 
