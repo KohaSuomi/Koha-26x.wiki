@@ -24,9 +24,19 @@ Koha-tiimi-sivulle on lisätty Lahjoittavat yritykset ja yhteisöt -osioon linkk
 
 ## Hankinta
 
-### [38262](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38262) Add additional fields to vendors
+### Lisäkentät Toimittajille
 
-This enhancement lets you add and use additional fields for vendors (Administration > Additional parameters > Additional fields > Acquisitions > Vendors)
+Toimittajille voi lisätä lisäkenttiä:
+
+<img width="287" height="181" alt="Lisäkentät" src="https://github.com/user-attachments/assets/167e3cb3-631f-4902-9871-42b4379b07ff" />
+
+<img width="709" height="265" alt="Lisäkentän tiedot" src="https://github.com/user-attachments/assets/b6e25f96-c5bd-42c4-8108-2a0b374c9a65" />
+
+<img width="725" height="541" alt="Lisäkenttä toimittajan tiedoissa" src="https://github.com/user-attachments/assets/3f6eed86-ec98-4122-95b0-c1f36a92795e" />
+
+Ylläpito -> Lisäkentät -> Toimittajat
+
+[38262](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38262) Add additional fields to vendors
 
 ### [40383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40383) Modernise the EDIFACT Message display modal
 
