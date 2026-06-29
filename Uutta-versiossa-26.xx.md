@@ -9,7 +9,7 @@ https://koha-community.org/koha-25-11-00-is-here/
 
 Tietoa Kohasta -sivun Perl-moduulien taulukko on muutettu DataTable-muotoon, joka mahdollistaa tietojen järjestelyn, suodattamisen ja etsimisen.
 
-<img width="906" height="363" alt="kuva" src="https://github.com/user-attachments/assets/74735740-ed5c-40c7-a269-bfff0744ff60" />
+<img width="906" height="393" alt="kuva" src="https://github.com/user-attachments/assets/74735740-ed5c-40c7-a269-bfff0744ff60" />
 
 [41135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41135) Convert about page Perl module table to DataTable
 
@@ -17,7 +17,7 @@ Tietoa Kohasta -sivun Perl-moduulien taulukko on muutettu DataTable-muotoon, jok
 
 Koha-tiimi-sivulle on lisätty Lahjoittavat yritykset ja yhteisöt -osioon linkkejä sponsoreiden nettisivuille ja toimintamaa.
 
-<img width="920" height="319" alt="kuva" src="https://github.com/user-attachments/assets/566195d8-552a-43bc-a49f-c6a9a2dec67b" />
+<img width="920" height="419" alt="kuva" src="https://github.com/user-attachments/assets/566195d8-552a-43bc-a49f-c6a9a2dec67b" />
 
 [41319](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41319) Link content of ‘Contributing companies and institutions’ to bug sponsors
 
