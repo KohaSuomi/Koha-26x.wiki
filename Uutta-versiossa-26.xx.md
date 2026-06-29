@@ -481,9 +481,34 @@ This enhancement will return a user to the ill request page instead of the list 
 
 ### [41536](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41536) ILL “Confirm Request” button fails to stand out as a primary action
 
+### [37901](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37901) Add ILL pseudonymization
+
+This enhancement adds 2 new types of statistics related to Interlibrary loans: ILL request created, and ILL request completed. Additionally, if Pseudonymization is enabled, pseudonymized transactions will be created from these statistics.
+
+Technical changes:
+
+* Database table ‘pseudonymized_borrower_attributes’ renamed to ‘pseudonymized_metadata_values’. Existing reports that reference this table should be updated accordingly on upgrade.
+* Adds ‘illrequest_id’ column to statistics table
+
+### [39917](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39917) Display a prompt for status alias when completing a request if ILL_STATUS_ALIAS in use
+
+This enhancement to ILL requests lets you select a ‘status alias’ when marking requests as complete. This is only shown when values are defined for the ILL_STATUS_ALIAS authorized values category. The alias is then shown in the status field on the request details page, and in the status column for the list of ILL requests. If there are no values defined, then you are not prompted to select a status alias.
+
+### [40012](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40012) Standard form missing publisher for journal articles
+
+### [40075](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40075) ILL Standard form should only show libraries that are pickup_locations
+
 ## Listat
 
 ### [42267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42267) Update lists pages to use grid layout for forms
+
+### [39145](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39145) Differentiate between deleting or transferring public and shared lists
+
+This enhancement to the lists feature adds a new option to the ListOwnershipUponPatronDeletion system preference – “change owner of public lists, delete shared lists”.
+
+When the patron that created a list is deleted (and this option is set):
+– the owner of any public lists are changed (to the patron deleting the patron, or the patron set in ListOwnerDesignated), and
+– any shared lists are deleted.
 
 ## MARC-tietueet
 
@@ -498,11 +523,33 @@ It is now labelled as “Sung or spoken language”, instead of “Spoken langua
 
 For music libraries, this also more accurately reflects the information for the record.
 
+### [40272](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40272) Add an alert for incorrect (MARC21) fixed-length control fields
+
+This proposal adds an alert when opening the MARC basic editor while a control field (005-008) has an incorrect length.
+
+### [40284](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40284) MARC21: Adjust maxlength for 005, 006 and 007
+
+### [40482](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40482) bookcover/bookcoverimg class in search results show include more data-attributes for customization
+
+This enhancement adds data-attributes to the bookcover class in the OPAC and staff interface search results. This will make it easier to customization based on those attributes.
+
 ## Ilmoitukset ja kuitit
 
 ### [35267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35267) Clarify CSS options for Notices
 
 Clarify existing and add new CSS options for Notice Templates.
+
+### [36114](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36114) Port default TRANSFERSLIP notice to Template Toolkit syntax
+
+### [36127](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36127) Port default HOLDPLACED and HOLD_CHANGED notices to Template Toolkit syntax
+
+## Paketointi
+
+### [40164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40164) Add Template::Plugin::JSON to handle JSON in Template Toolkit
+
+This patch adds a new Template::Toolkit library to Koha’s dependencies. This library, while not directly used in Koha, can be used in Template::Toolkit-driven templates to access JSON structures (e.g. notices, report templates, etc).
+
+A good example is making report templates that include JSON columns, like background_jobs.data.
 
 ## Asiakkaat
 
@@ -520,6 +567,39 @@ An id=”account-tabs” attribute has been added to the account/payment tab nav
 
 ### [41954](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41954) Staff interface: Patron hold history table should show hyperhold/hold group information
 
+### [22632](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22632) Add logging of merged patrons
+
+This enhancement adds details of patron merges to the log viewer (when BorrowersLog is enabled).
+
+### [26258](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26258) Circulation tabs inconsistent with counters
+
+This enhancement changes the markup, style, and behaviour of counters which are displayed on a patron’s check out and details tabs:
+
+* A new style: the counter background has a light blue square with rounded corners
+* The claims tab:
+  * The order of the counters is now Unresolved claims / Resolved claims
+  * The background colour for the counter changes to orange when the value set in ClaimReturnedWarningThreshold is reached
+* The restrictions tab: the counter background color is red
+* The clubs tab: now only shows the number of clubs a patron is enrolled in (the count of available clubs is removed)
+
+### [30568](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30568) Make patron name fields more flexible
+
+### [32581](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32581) Update dateexpiry on categorycode change
+
+### [33647](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33647) Display borrowers.lastseen in patron record
+
+If the system preference TrackLastPatronActivityTriggers has no triggers enabled, a patron’s ‘last seen’ date will be displayed in their patron record.
+
+### [40082](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40082) PatronDuplicateMatchingAddFields isn’t respected in the OPAC or the API
+
+### [40245](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40245) Support option to display firstname in patron search results when different than preferred_name
+
+A new system preference ‘ShowFirstIfDifferentThanPreferred’ toggles the ability for a patron’s documented first name to be displayed alongside their Preferred name, when different, during patron search. This allows for library staff to easier identify and distinguish between patron record with similar names or when an ID does not match the patron’s preferred name.
+
+### [40367](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40367) Improve display of messages on patron account
+
+This adjusts the way patron messages are displayed on a patron account, grouping messages together and labeling them based on whether they are internal staff notes or OPAC messages.
+
 ## REST API
 
 ### [28701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28701) primary_contact_method not part of the REST API spec
@@ -534,7 +614,68 @@ This enhancement adds a new REST API endpoint to retrieve Koha version informati
 
 ### [42206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42206) Add REST endpoint GET /libraries/{library_id}/closed_dates
 
-### 
+### [38931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38931) Add endpoints for individual credits and debits
+
+### [39816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39816) Allow embedding days_late in baskets
+
+This development adds the ability to embed information on late days on the basket objects retrieved from the API.
+
+### [39830](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39830) Add order claim object definition
+
+### [39900](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39900) Add public REST endpoint for additional_contents
+
+A new public REST API endpoint has been added for retrieving additional contents (news items and HTML customisations) without authentication. This enables external applications and websites to access and display Koha news and custom content.
+
+Endpoint details:
+– Path: /api/v1/public/additional_contents
+– Method: GET
+– Authentication: None required (public endpoint)
+– Query parameters:
+– Standard search and filter parameters for finding specific content
+– lang: Filter by language code to retrieve content in a specific language
+– embed: Use translated_contents to include all available translationsKey features:
+
+* Public access: No authentication required, making it suitable for displaying library news on external websites
+* Multi-language support: Retrieve content in specific languages or fetch all translations at once using the translated_contents embed
+* Flexible filtering: Search and filter additional contents using standard API query parameters
+* Content types: Access both news items and HTML customisations through the same endpoint
+
+For developers:
+
+This endpoint follows the same patterns as other Koha public API endpoints. Use the lang parameter to retrieve content for a specific language, or use embed=translated_contents to get all available translations in a single request. This is particularly useful for multi-lingual library websites that need to display Koha news items.
+
+Example use cases:
+– Displaying library news on an external website
+– Integrating OPAC announcements into a library portal
+– Building mobile applications that show library notices
+– Creating custom displays of library information
+
+### [40176](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40176) Add maxLength to the item definition
+
+### [40177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40177) Add maxLength to the library definition
+
+### [40178](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40178) Add maxLength to the patron definition
+
+### [40179](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40179) Add maxLength to the patron’s category definition
+
+### [40434](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40434) Add maxLength to the vendor definition
+
+### [40542](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40542) Add cancellation_reason to holds strings embed
+
+### [40550](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40550) Add /holds/cancellation_bulk endpoint
+
+A new REST API endpoint /api/v1/holds/cancellation_bulk has been added to support cancelling multiple holds in a single request, with the cancellations processed as a background job.This endpoint accepts an array of hold IDs and optionally a cancellation reason, then queues a background job to process the cancellations asynchronously. This prevents timeouts and improves performance when cancelling large numbers of holds.Endpoint details:
+– Method: POST
+– Path: /api/v1/holds/cancellation_bulk
+– Parameters:
+– hold_ids (required): Array of hold IDs to cancel
+– cancellation_reason (optional): Reason for cancellation
+– Response: Returns a background job ID for tracking the cancellation progressFor developers:
+
+This endpoint is used by the staff interface patron holds tables (Bug 40551) to handle bulk hold cancellations. The background job approach ensures reliable processing even when dealing with hundreds of holds, and allows the user interface to remain responsive.
+
+Required permissions:
+– reserveforothers – Place and modify holds for patrons
 
 ## Raportit
 
@@ -557,6 +698,10 @@ The “Run report” buttons in the guided reports interface are now disabled up
 This enhancement allows report results to be viewed with the DataTables feature used elsewhere in Koha. DataTables allows sorting by any column in the results as well as dynamic filtering. Export options within the DataTables view include a new Copy option and export data respecting the user’s current sorting and filtering.
 
 ### [42406](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42406) Create permission to allow user to delete only their own reports
+
+### [23978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23978) Notes field in saved reports should allow for (scrubbed) HTML
+
+This enhancement to the notes field for saved SQL reports now allows the use of selected HTML in the field.
 
 ## SIP2
 
@@ -610,6 +755,10 @@ When merging (or updating) authorities, the Elasticsearch indexing of the linked
 
 ### [42107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42107) Add score to staff search results
 
+### [33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
+
+### [36947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36947) Sort Elasticsearch/Zebra facets according to configurable locale instead of using Perl’s stringwise/bytewise sort
+
 ## Kausijulkaisut
 
 ### [38009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38009) Add a generate next button in serials receive page
@@ -620,6 +769,14 @@ This enhancement adds a “Generate next” button to the receive page for a ser
 
 This introduces for each new and existing subscription a field named “Pre-select issues in the collections table”
 
+### [37115](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37115) Add the option to delete linked serials when deleting items
+
+### [37116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37116) Add the option to edit linked serials when editing items
+
+### [40070](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40070) Make appending published date to serial enumeration optional on detail pages
+
+Enhancement: A new system preference, DisplayPublishedDate, has been added to control whether the published date is shown after the volume/numbering information in holdings tables. When enabled, the date will appear in parentheses in both the OPAC and staff interface (Serial/Enumeration and Vol info columns). When disabled, the date is hidden.
+
 ## Virkailijaliittymä
 
 ### [24949](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=24949) Provide password visibility toggle / icon to unmask password on staff login screen
@@ -628,7 +785,7 @@ This introduces for each new and existing subscription a field named “Pre-sele
 
 This enhancement adds a new system preference SeparateHoldingsByGroup. When this preference is enabled and the logged-in library is part of a library group marked Use for staff search groups, the holdings table will include a tab listing all items with a homebranch within that group. When SeparateHoldings is also enabled, the Other holdings tab will only include items not owned by either the logged-in library or a library sharing a group with the logged-in library.
 
-## [36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
+### [36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
 
 This enhancement adds styling to the diff column in the action logs to make it more human readable.
 
@@ -658,6 +815,28 @@ This new feature allows staff with appropriate permissions, send_messages_to_bor
 
 This enhancement renames iso2709 to MARC for staff interface cart and lists download options. This now matches the OPAC.
 
+### [36518](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36518) Add unique IDs to the fieldsets of the item search form to facilitate customization
+
+This enhancement adds IDs to the fieldsets on the staff interface search form (Search > Item search), to make CSS customization easier. The fieldset IDs are:
+– Library and location section: librarylocation
+– Item information section: access_and_condition
+– Barcode search section: barcodesearch
+– Call number section: callnumber_checkouts
+
+### [37883](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37883) Add a filter for staff search results to filter by library
+
+This enhancement adds the system preference FilterSearchResultsByLoggedInBranch. When turned on this feature will allow librarians to filter search results to only show those belonging to the logged in branch. This selection will be set in the browser’s localStorage.
+
+### [38438](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38438) Make Add persistent selections and batch operations to item search optional
+
+### [38942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38942) Item template toolbar is not like other toolbars
+
+This enhancement improves the item-template-toolbar in Koha, adding some classes to be consistent with other toolbars in Koha.
+
+### [40288](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40288) patron details in patron sidebar overflow the sidebar
+
+### [40757](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40757) Highlight circulation rules on click
+
 ## Ylläpito
 
 ### [28495](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28495) Add hint about whitespace usage upon library creation
@@ -675,6 +854,28 @@ most codes now include a description
 . CV triggers alert
 – Adds tooltips in the template section for the
 AE, AV, and DA field templates
+
+### [37893](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37893) Migrate some SIP configuration into the staff interface
+
+This update introduces a new SIP2 module that allows staff members with the new sip2 permission to manage SIP2 institutions, accounts, and system preference overrides directly in the UI. When upgrading to 25.11, the relevant SIPConfig.xml settings are automatically migrated into the database. These settings can then be edited in the UI, and the SIP server will pick up any changes immediately without needing a restart. This makes configuring SIP2 easier, removing the need for server access to edit XML files or restart the SIP server for these settings.
+
+Server params and listeners are intentionally not included in this work and must still be configured in the SIPConfig.xml file.
+
+### [39824](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39824) Add a direct link to default framework in MARC bibliographic frameworks page
+
+This patch adds a direct link to default framework from the MARC bibliographic frameworks page.
+
+### [39825](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39825) Add a direct link to items tag in MARC bibliographic framework page
+
+Enhancement: Added direct link to items tag in MARC bibliographic frameworkThis enhancement adds a “View items tag (952)” button to the MARC bibliographic framework page (995 in UNIMARC). This provides a faster way to access the items tag subfields without needing to search manually.
+
+### [39897](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39897) Make EDI accounts a configurable DataTable
+
+This enhancement converts the EDI accounts table from a standard table to a DataTable – so you can now sort, filter, configure the columns, export the data, and so on (Koha administration > Acquisition parameters > EDI accounts).
+
+### [40343](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40343) Koha to MARC mapping should suggest to run batchRebuildItemsTables.pl
+
+This enhancement updates the information message on the Koha to MARC mapping page to mention that batchRebuildItemsTables.pl should also be run if changes are made to mappings that affect the items table. It currently only mentions running misc/batchRebuildBiblioTables.pl
 
 ## Sivupohjat
 
@@ -723,6 +924,22 @@ This enhancement adds ids to all the labels on memberentry.pl with the conventio
 
 ### [41827](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41827) Update authority types pages to use grid layout for forms
 
+### [16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
+
+### [28146](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28146) E-mail address used on error pages should respect ReplytoDefault
+
+### [39448](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39448) Layout improvement for search filter administration
+
+### [39809](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39809) .required class was made too non-specific in Bootstrap upgrade
+
+This patch corrects the styling of required fields so that the text entered in the input is no longer shown in red. Previously, the .required class was incorrectly applied to the input itself rather than just the label and required indicator.
+
+### [40606](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40606) Remove italics from shelving location in the staff interface
+
+This enhancement removes the italics formatting from the shelving location in a record’s holdings table, now that it is in its own column. (The formatting was there to differentiate the shelving location from the library name when they were in the same column. This is not necessary anymore.)
+
+(This is a follow-up to Bug 15461 – Add shelving location to holdings table as a separate column, added in Koha 25.04.)
+
 ## Työkalut
 
 ### [16994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16994) Import and export MARC modification templates
@@ -744,6 +961,10 @@ This enhancement adds a ‘diff’ to the action logs when modifying a patron (c
 ### [42032](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42032) Add diff support to AUTHORITIES action logs
 
 This enhancement adds a ‘diff’ to the action logs for authority record changes (creating, modifying, and deleting). Previously, no diff was recorded (although some information was recorded in the Info column).
+
+### [34561](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34561) Move IntranetReportsHomeHTML to HTML customizations
+
+This enhancement moves the IntranetReportsHomeHTML system preference into HTML customizations. This makes it possible to have language-specific and library-specific content. The option has been renamed StaffReportsHome for better consistency with other HTML customization regions.
 
 ## Verkkopalvelut
 
