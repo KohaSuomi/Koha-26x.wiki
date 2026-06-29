@@ -10,4 +10,8 @@ Muista myös pyytää Finna-toimistoa estämään kirjautuminen finna.fi-näkym�
 
 ### Nexteiltä tuotantoon kopioitavat tiedot
 
+### Käy läpi IntranetUserCSS- ja IntranetUserJS-järjestelmäasetusten sisältö
+
+IntranetUserCSS- ja IntranetUserJS-järjestelmäasetusten viimeisimmät ja testatut versiot löytyvät erillisiltä sivuilta tästä wikistä. Käy ne läpi ja poista tarvittaessa tarpeettomat ja päivitä muuttuneet rimpsut.
+
 ## Versionvaihdon jälkeen
