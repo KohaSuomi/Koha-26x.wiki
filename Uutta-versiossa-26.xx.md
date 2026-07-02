@@ -52,20 +52,30 @@ EDIFACT-viestien näkymää on parannettu mm. seuraavilla tavoilla:
 [40383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40383) Modernise the EDIFACT Message display modal
 
 
-### [7132](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7132) Check for duplicates when creating a new record in acquisitions
+### Duplikaattivaroitus, kun luodaan tietueita hankinnan kautta
 
-Acquisitions: duplicate check when ordering from an empty record
+Hankintaan on lisätty duplikaattivaroitus, kun luodaan tietueita uudesta tyhjästä tietueesta. Jos löydetään tallennettaessa mahdollinen duplikaatti, annetaan normaali duplikaattivaroitus, jossa on vaihtoehtoinen käyttää nykyistä tietuetta, luoda uusi tai perua ja palata tilauskoriin.
 
-When creating a new order via Acquisitions → New order (empty record), Koha now checks for existing bibliographic duplicates (using C4::Search::FindDuplicate). If a potential match is found, staff see the standard Duplicate warning screen with options to Use existing record, Create new anyway, or Cancel and return to the basket.
+[7132](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7132) Check for duplicates when creating a new record in acquisitions
 
-This aligns the empty-record workflow with the existing duplicate checks used for external source imports and cataloging, reducing accidental duplicate bibs in the catalog.
 
-### [40942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40942) Vendor’s contacts not displayed nicely on the vendor detail view
+### Toimittajan yhteyshenkilöt-osio leveämmäksi
+
+Toimittajan tiedoissa yhteyshenkilöt-osio on muutettu leveämmäksi, koska aiemmin taulukko ei mahtunut sille määritettyyn alueeseen sivulla.
+
+<img width="1600" height="593" alt="kuva" src="https://github.com/user-attachments/assets/52a862bd-ba9b-4c25-bf89-55f1a3d53042" />
+
+
+[40942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40942) Vendor’s contacts not displayed nicely on the vendor detail view
 
 
 ## Arkkitehtuuri, sisäiset ja putkityöt
 
-### [20638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20638) Add audit logging for API key actions
+### API-avaimien muutosten lokitus
+
+API-avaimien muutoksille on lisätty lokitusmahdollisuus. Sen saa päälle laittamalla päälle ApiKeyLog-järjestelmäasetuksen.
+
+[20638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20638) Add audit logging for API key actions
 
 ### [42003](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42003) Upgrade DataTables from 2.3.4 to 2.3.7 (and FixedHeader to 4.0.6)
 
