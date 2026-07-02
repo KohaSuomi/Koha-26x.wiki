@@ -38,16 +38,19 @@ Ylläpito -> Lisäkentät -> Toimittajat
 
 [38262](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38262) Add additional fields to vendors
 
-### [40383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40383) Modernise the EDIFACT Message display modal
+### EDIFACT-viestien näkymän modernisointi
 
-The EDIFACT message viewer has been significantly improved with a new interactive modal interface replacing the previous basic display.
+Meillä käytetään EDIFACT-viestien osiota näyttämään EDItX-sanomat.
 
-New features:
-* Tree view — Collapsible, hierarchical display of EDIFACT interchange structure with segment tagging
-* Raw view — Plain-text fallback for direct inspection of message content
-* Search — Real-time search with regex support, result count, and previous/next navigation
-* Focus mode — Highlights segments relevant to the current context (basket or invoice) when opened from those pages
-* JSON download — New ?format=json endpoint on edimsg.pl and download button for programmatic access and debugging; backed by a new to_json() method on Koha::Edifact
+EDIFACT-viestien näkymää on parannettu mm. seuraavilla tavoilla:
+* Puunäkymä - aukaistava, hierarkkinen EDIFACT-tiedonvaihtorakenteen näyttö segmenttien tägeillä
+* Raakanäkymä — Pelkkä teksti -varanäkymä viestin sisällön suoraan tarkasteluun
+* Haku — Reaaliaikainen haku säännöllisten lausekkeiden tuella, tulosten määrällä ja edellinen/seuraava-navigoinnilla
+* Fokus - Korostaa nykyiseen kontekstiin (tilauskori tai lasku) liittyvät segmentit, kun sanoman tiedotavataan näiltä sivuilta
+* JSON-lataus — Uusi ?format=json-päätepiste edimsg.pl-sivulla ja latauspainike ohjelmallista käyttöä ja virheenkorjausta varten; tuettuna uudella to_json()-metodilla Koha::Edifact-sivulla
+
+[40383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40383) Modernise the EDIFACT Message display modal
+
 
 ### [7132](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7132) Check for duplicates when creating a new record in acquisitions
 
