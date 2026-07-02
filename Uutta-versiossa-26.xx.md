@@ -126,42 +126,30 @@ The idea behind this bug was to introduce a framework for building Vue applicati
 Superlibrarian-käyttäjäoikeuksilla pystyy resetoimaan / ottamaan pois päältä muiden käyttäjien kaksivaiheisen tunnistautumisen. Tämä voi olla tarpeen esimerkiksi silloin, jos käyttäjä menettää autentikointiin käytettävän laitteen hallinnan.
 
 Tämä onnistuu menemällä käyttäjän tietoihin -> Muita toimintoja -> Hallinnoi kaksivaiheista tunnistautumista
-[30724](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30724) Add ability for administrator to reset a users 2FA
 
+[30724](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30724) Add ability for administrator to reset a users 2FA
 
 ## Kuvailu
 
-### [17387](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17387) Add an undelete feature for items/biblios
+### Poistettujen tietueiden palautustyökalu
 
-When a bibliographic record or item is deleted in Koha, the data is moved to the
-deletedbiblio, deletedbiblioitems, and deleteditems tables rather than being
-permanently removed. This new feature exposes those tables through a dedicated staff
-interface and REST API, enabling authorised users to restore that data back into the
-active catalogue.
+Yhteisön Kohaan on lisätty tietueiden ja niteiden palautustyökalu, joka tulee korvaamaan meidän oman vastaavaan työkalun.
 
-New Features
+<img width="1920" height="1336" alt="kuva" src="https://github.com/user-attachments/assets/249c49af-a8d4-4172-a7f6-c21a3a9e5cca" />
 
-A Restore Deleted Records page is accessible from the Cataloguing module home page, presenting two tables: one for deleted bibliographic records and one for deleted items. Each table displays key identifying information such as biblio ID, title, barcode, and the date the record was deleted. A date range filter in the sidebar allows staff to narrow results by deletion date. Restoring a deleted item whose parent bibliographic record is also deleted will     present a warning modal, prompting the user to restore the bibliographic record first. Restoring a deleted bibliographic record opens a modal listing any associated deleted items, with checkboxes allowing the user to select which items (if any) to restore alongside the bibliographic record. Restored records are automatically re-indexed in the search engine (Zebra / Elasticsearch) upon restoration. Restore actions are written to the action log (RESTORE action for both biblios and items), providing an audit trail. Library group membership is taken into account during permission checks, so staff are only able to restore records within their permitted scope.
+Palautettaessa tietuetta, näyttää työkalu myös siihen liittyvät niteet, jotka voi halutessaan palauttaa samalla.
 
-New REST API Endpoints
+<img width="803" height="504" alt="kuva" src="https://github.com/user-attachments/assets/10c81402-299b-4ae7-9024-3ae5c0757048" />
 
-New endpoints have been added to the Koha REST API to support programmatic restoration
-of deleted records:
+Palautetut tietueet indeksoidaan automaattisesti. Palautustoimenpiteet kirjataan muutoslokille (action_logs)
 
-* POST /api/v1/deleteditems/{item_id}/restore — restore a single deleted item
-* POST /api/v1/deletedbiblios/{biblio_id}/restore — restore a single deleted bibliographic record
-* GET /api/v1/deleteditems — list deleted items (supports embedding associated biblio data and pagination headers)
-* GET /api/v1/deletedbiblios — list deleted bibliographic records (supports embedding associated deleted items)
+Työkalu ei huomauta tai kytke osakohteita mitenkään emokohteeseen.
 
-New Permission
+Työkalu löytyy Kuvailu -> Erämuokkaukset -> Palauta poistettuja tietueita
 
-A new restore_deleted_records permission has been added as a child of the Cataloguing permissions group. Users must be granted this permission to access the Restore Deleted Records page and to use the restore API endpoints.
+Työkalun käyttämiseen tarvitaan uusi käyttäjäoikeus restore_deleted_records, joka on edit_catalogue-oikeuden alioikeus.
 
-Important Notes
-
-Restoration is only possible for records still present in the deleted records tables. Data in related tables (e.g. link tracker, holds history) that was cascade-deleted when the record was removed cannot be recovered by this tool. A restored record will be re-inserted with its original biblio/item ID where possible.
-
-This feature does not constitute a full “soft delete” or undo system — it is a targeted recovery tool for data held in Koha’s existing deleted-record tables.
+[17387](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17387) Add an undelete feature for items/biblios
 
 ### [32773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32773) Have the ability to have more than 1 Fast Add framework
 
