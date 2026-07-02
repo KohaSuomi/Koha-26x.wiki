@@ -77,13 +77,17 @@ API-avaimien muutoksille on lisätty lokitusmahdollisuus. Sen saa päälle laitt
 
 [20638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20638) Add audit logging for API key actions
 
-### [42003](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42003) Upgrade DataTables from 2.3.4 to 2.3.7 (and FixedHeader to 4.0.6)
+### DataTablesin päivitys versiosta 2.3.4 versioon 2.3.7
 
-This enhancement upgrades the DataTables JavaScript library from version 2.3.4 to 2.3.7.
+DataTablesin JavaScript-kirjasto on päivitetty versiosta 2.3.4 versioon 2.3.7. Tämä sisältää erityisesti version 4.0.6 FixedHeader-liitännäisestä, joka korjaa sivun vieritysongelman kiinnitettyjen otsikoiden osalta.
 
-This brings in upstream fixes and improvements released since 2.3.4, especially version 4.0.6 of the FixedHeader plugin, which fixes a scrolling glitch with sticky headers.
+[42003](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42003) Upgrade DataTables from 2.3.4 to 2.3.7 (and FixedHeader to 4.0.6)
 
-### [35761](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35761) Add an administration editor for FTP and SFTP servers
+### FTP- ja SFTP-palvelinten ylläpitoliittymä
+
+Ylläpito-osioon on lisätty FTP- ja SFTP-palvelinten ylläpitoliittymä.
+
+[35761](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35761) Add an administration editor for FTP and SFTP servers
 
 Koha now includes a unified administration interface for managing FTP and SFTP server connections, eliminating the need to duplicate connection details across different parts of the system.This new centralised configuration system allows you to define FTP and SFTP server credentials once and then reference them from multiple features (such as EDI). If a password changes or a vendor upgrades from FTP to SFTP, only a single configuration record needs updating.Key features:
 
@@ -110,7 +114,6 @@ Future extensibility:
 
 This architecture provides a foundation for adding file transport capabilities to other Koha features such as runreport.pl, export_records.pl, and export_borrowers.pl, allowing them to upload outputs directly to remote servers.
 
-### [36674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36674) Lazy load api-client JS files
 
 ### [38201](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38201) VueJS architecture rethink
 
@@ -118,9 +121,13 @@ The idea behind this bug was to introduce a framework for building Vue applicati
 
 ## Autentikointi
 
-### [30724](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30724) Add ability for administrator to reset a users 2FA
+### Superlibrarian-oikeuksilla oleville tunnuksille oikeus ottaa muiden käyttäjien kaksivaiheinen tunnistautuminen pois käytöstä
 
-This enhancement enables superlibrarians to turn off two-factor authentication (2FA) for a staff patron when they lose access to their authenticator application or device. This is accessed from the patron’s account > More > Manage two-factor authentication.
+Superlibrarian-käyttäjäoikeuksilla pystyy resetoimaan / ottamaan pois päältä muiden käyttäjien kaksivaiheisen tunnistautumisen. Tämä voi olla tarpeen esimerkiksi silloin, jos käyttäjä menettää autentikointiin käytettävän laitteen hallinnan.
+
+Tämä onnistuu menemällä käyttäjän tietoihin -> Muita toimintoja -> Hallinnoi kaksivaiheista tunnistautumista
+[30724](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30724) Add ability for administrator to reset a users 2FA
+
 
 ## Kuvailu
 
