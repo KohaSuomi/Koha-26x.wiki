@@ -232,11 +232,11 @@ Liitännäinen ei tule automaattisesti käyttöön, vaan se pitää käydä mä�
 
 [41060](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41060) Add a value_builder to check if ISSN is valid
 
-This enhancement adds a new cataloging plugin (value builder) for validating ISSNs. If you enter an invalid ISSN, a browser pop-up window warns that the ISSN is invalid, but you can ignore this (the field is highlighted in yellow) and still save the record.For new installations, the validate_issn.pl plugin is added to the bibliographic frameworks by default for 022$a (MARC21) or 011$a (UNIMARC).For existing installations, update your frameworks manually.
+### Korosta viimeisin muokattu tai lisätty nide niteiden muokkaussivulla
 
-### [41170](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41170) Highlight previously edited item on add items page
+Tämä korjauksen myötä niteiden muokkaussivun taulukossa korostuu viimeisin muokattu tai lisätty nide, joka helpottaa tunnistamaan niteen, joka juuri lisättiin tai jota muokattiin.
 
-This patch adds highlighting of the most recently edited/added item on the ‘add items page’. The feature allows catalogers to identify recent item and confirm their edits or compare to other items in the catalog.
+[41170](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41170) Highlight previously edited item on add items page
 
 ### [41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
 
