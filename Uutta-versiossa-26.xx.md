@@ -246,10 +246,11 @@ Tietuenäyttöjen mukautukset -työkaluun on lisätty uusi "kohde" _StaffDuplica
 
 <img width="434" height="300" alt="kuva" src="https://github.com/user-attachments/assets/a73a4d53-ca08-49da-9ee4-8a3bb0140dd1" />
 
-Työkaluun tehdään määritykset aikaisempien mukautusten tyyliin Template Toolkitilla ja sinne voi määrittää biblio-muuttujan (Koha::Biblio) mukaisia tietoja kuten [% biblio.author %] ([% biblio.copyrightdate %]). Myös MARC-tietueen tiedot ovat käytettävissä.
+Työkaluun tehdään määritykset aikaisempien mukautusten tyyliin Template Toolkitilla ja sinne voi määrittää biblio-muuttujan (Koha::Biblio) mukaisia tietoja kuten ```[% biblio.author %] ([% biblio.copyrightdate %])```. Myös MARC-tietueen tiedot ovat käytettävissä.
 
 Laajempi esimerkki:
 
+```
 <b>Full title:</b> <i>[% biblio.title %][% biblio.subtitle %]</i><br>
 <b>Author:</b> [% biblio.author %]<br>
 <b>Copyright:</b> [% biblio.copyrightdate %]<br>
@@ -259,7 +260,7 @@ Laajempi esimerkki:
 [%- IF biblio.record.subfield('856','u') %]
 <b>URL:</b> [% biblio.record.subfield('856','u') %]
 [% END %]
-
+```
 <img width="429" height="406" alt="kuva" src="https://github.com/user-attachments/assets/359dd4b9-d979-412a-a4c3-b8269999c071" />
 
 
