@@ -207,9 +207,12 @@ Kun AutoControlNumber-järjestelmäasetus oli päällä ja kuvailtiin käyttäen
 
 [40584](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40584) When AutoControlNumber is activated, do not show 001 in Advanced Editor
 
-### [40633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40633) Add keyboard shortcut to advanced cataloging editor for fixed length field plugins
+### Pikanäppäin edistyneen editorin kiinteämittaisten kenttien liitännäisille
 
-This enhancement adds a keyboard shortcut to the advanced cataloging editor to open the value builder plugins for the MARC leader, 006, 007, and 008 fields. This shortcut defaults to Control-Shift-H but can be customized as desired.
+Edistyneeseen editoriin on lisätty pikanäppäin Control-Shift-H, jolla saa auki kiinteämittaisten kenttien (nimiö, 006, 007 ja 008) editoriliitännäisen kentässä olessa.
+
+[40633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40633) Add keyboard shortcut to advanced cataloging editor for fixed length field plugins
+
 
 ### [40841](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40841) Limit z39.50 targets to specific libraries
 
