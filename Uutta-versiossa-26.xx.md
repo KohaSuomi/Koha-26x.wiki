@@ -232,6 +232,14 @@ Liitännäinen ei tule automaattisesti käyttöön, vaan se pitää käydä mä�
 
 [41060](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41060) Add a value_builder to check if ISSN is valid
 
+### Uusi kuvailupohjan liitännäinen, joka tarkistaa ISBN-numeron oikeellisuuden
+
+Kuvailupohjiin on mahdollista liittää uusi validate_isbn.pl-liitännäinen, joka tarkistaa ISBN-numeron oikeellisuuden. Jos kuvailija lisää vääränlaisen ISBN-numeron, selaimeen avautuu ponnahdusikkuna, joka varoittaa ISBN-numeron olevan vääränlainen. Käyttäjä voi ohittaa varoituksen, jonka jälkeen kenttä on korostettu keltaisella, mutta tietueen voi silti tallentaa.
+
+Liitännäinen ei tule automaattisesti käyttöön, vaan se pitää käydä määrittämässä kuvailupohjiin käyttöön 020$a-kenttään.
+
+[29980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29980) Validate ISBN when cataloguing bibliographic records
+
 ### Korosta viimeisin muokattu tai lisätty nide niteiden muokkaussivulla
 
 Tämä korjauksen myötä niteiden muokkaussivun taulukossa korostuu viimeisin muokattu tai lisätty nide, joka helpottaa tunnistamaan niteen, joka juuri lisättiin tai jota muokattiin.
@@ -266,13 +274,7 @@ Laajempi esimerkki:
 
 [41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
 
-### [29980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29980) Validate ISBN when cataloguing bibliographic records
 
-This enhancement adds a new cataloging plugin (value builder) for validating ISBNs. If you enter an invalid ISBN, a browser pop-up window warns that the ISBN is invalid, but you can ignore this (the field is highlighted in yellow) and still save the record.
-
-For new installations, the validate_isbn.pl plugin is added to the bibliographic frameworks by default for 020$a (MARC21) or 010$a (UNIMARC).
-
-For existing installations, update your frameworks manually.
 
 ### [38330](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38330) Make bib-level suppression a biblio table field instead of part of a MARC tag
 
