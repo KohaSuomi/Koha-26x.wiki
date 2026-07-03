@@ -236,11 +236,34 @@ Liitännäinen ei tule automaattisesti käyttöön, vaan se pitää käydä mä�
 
 Tämä korjauksen myötä niteiden muokkaussivun taulukossa korostuu viimeisin muokattu tai lisätty nide, joka helpottaa tunnistamaan niteen, joka juuri lisättiin tai jota muokattiin.
 
+Tämä mahdollisesti tuodaan meille jo ennen versionvaihtoa: [#2252](https://github.com/KohaSuomi/Koha/issues/2252)
+
 [41170](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41170) Highlight previously edited item on add items page
 
-### [41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
+### Mahdollisuus määrittää tuplatietuevaroitukseen lisää näytettäviä tietoja teoksesta
 
-This enhancement adds a way to display more bibliographic information when Koha suspects a newly-created bibliographic record may be a duplicate of an existing record. This is done through “Tools” > “Additional content” > “Record display customizations”, using the new display location of StaffDuplicateCheckPage. Information to be displayed is defined in TemplateToolkit and styled with HTML. Available data includes the contents of the biblio table and the full MARC record.
+Tietuenäyttöjen mukautukset -työkaluun on lisätty uusi "kohde" _StaffDuplicateCheckPage_, jolla voi määrittää, mitä kuvailutietoja näytetään entisten tietojen lisäksi:
+
+<img width="434" height="300" alt="kuva" src="https://github.com/user-attachments/assets/a73a4d53-ca08-49da-9ee4-8a3bb0140dd1" />
+
+Työkaluun tehdään määritykset aikaisempien mukautusten tyyliin Template Toolkitilla ja sinne voi määrittää biblio-muuttujan (Koha::Biblio) mukaisia tietoja kuten [% biblio.author %] ([% biblio.copyrightdate %]). Myös MARC-tietueen tiedot ovat käytettävissä.
+
+Laajempi esimerkki:
+
+<b>Full title:</b> <i>[% biblio.title %][% biblio.subtitle %]</i><br>
+<b>Author:</b> [% biblio.author %]<br>
+<b>Copyright:</b> [% biblio.copyrightdate %]<br>
+<b>Bib created:</b> [% biblio.datecreated %]<br>
+<b>Framework:</b> [% biblio.frameworkcode %]<br>
+<b>Itemtype:</b> [% biblio.itemtype %]<br>
+[%- IF biblio.record.subfield('856','u') %]
+<b>URL:</b> [% biblio.record.subfield('856','u') %]
+[% END %]
+
+<img width="429" height="406" alt="kuva" src="https://github.com/user-attachments/assets/359dd4b9-d979-412a-a4c3-b8269999c071" />
+
+
+[41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
 
 ### [29980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29980) Validate ISBN when cataloguing bibliographic records
 
