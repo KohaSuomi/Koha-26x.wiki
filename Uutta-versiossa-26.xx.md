@@ -63,7 +63,7 @@ Hankintaan on lisätty duplikaattivaroitus, kun luodaan tietueita uudesta tyhjä
 
 Toimittajan tiedoissa yhteyshenkilöt-osio on muutettu leveämmäksi, koska aiemmin taulukko ei mahtunut sille määritettyyn alueeseen sivulla.
 
-<img width="1600" height="493" alt="kuva" src="https://github.com/user-attachments/assets/52a862bd-ba9b-4c25-bf89-55f1a3d53042" />
+<img width="1600" height="393" alt="kuva" src="https://github.com/user-attachments/assets/52a862bd-ba9b-4c25-bf89-55f1a3d53042" />
 
 
 [40942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40942) Vendor’s contacts not displayed nicely on the vendor detail view
