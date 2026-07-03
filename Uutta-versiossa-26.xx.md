@@ -214,11 +214,15 @@ Edistyneeseen editoriin on lisätty pikanäppäin Control-Shift-H, jolla saa auk
 [40633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40633) Add keyboard shortcut to advanced cataloging editor for fixed length field plugins
 
 
-### [40841](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40841) Limit z39.50 targets to specific libraries
+### Z39.50-hakukohteiden rajaus tietyille kirjastoille mahdolliseksi
 
-This enhancement adds the option to limit the Z3950/SRU targets to specific libraries.
+Z39.50-hakukohteet on mahdollista rajata käytettäväksi vain tietyistä kirjastoista. Tämä voi olla tarpeen, jos saman Koha-asennuksen eri kirjastoilla on sopimuksia eri hakukohteisiin.
 
-Within larger systems, catalogers at individual library may have different z39.50 targets that they prefer to use or are allowed access to.
+Z39.50-palvelinten ylläpitoon on lisätty kirjastorajaus:
+
+<img width="909" height="991" alt="kuva" src="https://github.com/user-attachments/assets/2c44d04d-f96d-4a32-b7d8-b6eaeb76bb43" />
+
+[40841](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40841) Limit z39.50 targets to specific libraries
 
 ### [41060](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41060) Add a value_builder to check if ISSN is valid
 
