@@ -194,11 +194,18 @@ Jostain syystä tämä muutos on jo meillä 25.05-versiossa tuotannossa, vaikka 
 [40031](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40031) Creation of a new MARC modification template should redirect to have the template ID in the URL
 
 
-### [40154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40154) Deleting an item does not warn about an item level hold
+### Nidevaratun niteen poistaminen ei varoita varauksesta poistettaessa
 
-Sponsored by Koha-Suomi Oy
+Tämä on meillä jo, koska se on meidän tekemä.
 
-### [40584](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40584) When AutoControlNumber is activated, do not show 001 in Advanced Editor
+[40154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40154) Deleting an item does not warn about an item level hold
+
+
+### Säilytä olemassa oleva 001-kentän arvo, kun AutoControlNumber-järjestelmäasetus on päällä
+
+Kun AutoControlNumber-järjestelmäasetus oli päällä ja kuvailtiin käyttäen edistynyttä editoria, korvautui jo olemassa oleva 001-kentän arvo tietueen biblionumberilla. Tämä on nyt korjattu ja 001-kenttään lisätään arvo vain, jos kenttä on tyhjä.
+
+[40584](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40584) When AutoControlNumber is activated, do not show 001 in Advanced Editor
 
 ### [40633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40633) Add keyboard shortcut to advanced cataloging editor for fixed length field plugins
 
