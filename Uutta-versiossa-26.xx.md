@@ -224,7 +224,13 @@ Z39.50-palvelinten ylläpitoon on lisätty kirjastorajaus:
 
 [40841](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40841) Limit z39.50 targets to specific libraries
 
-### [41060](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41060) Add a value_builder to check if ISSN is valid
+### Uusi kuvailupohjan liitännäinen, joka tarkistaa ISSN-numeron oikeellisuuden
+
+Kuvailupohjiin on mahdollista liittää uusi validate_issn.pl-liitännäinen, joka tarkistaa ISSN-numeron oikeellisuuden. Jos kuvailija lisää vääränlaisen ISSN-numeron, selaimeen avautuu ponnahdusikkuna, joka varoittaa ISSN-numeron olevan vääränlainen. Käyttäjä voi ohittaa varoituksen, jonka jälkeen kenttä on korostettu keltaisella, mutta tietueen voi silti tallentaa.
+
+Liitännäinen ei tule automaattisesti käyttöön, vaan se pitää käydä määrittämässä kuvailupohjiin käyttöön 022$a-kenttään.
+
+[41060](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41060) Add a value_builder to check if ISSN is valid
 
 This enhancement adds a new cataloging plugin (value builder) for validating ISSNs. If you enter an invalid ISSN, a browser pop-up window warns that the ISSN is invalid, but you can ignore this (the field is highlighted in yellow) and still save the record.For new installations, the validate_issn.pl plugin is added to the bibliographic frameworks by default for 022$a (MARC21) or 011$a (UNIMARC).For existing installations, update your frameworks manually.
 
