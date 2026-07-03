@@ -183,13 +183,16 @@ Kuusi uutta arvoluokkaa ovat:
 [39418](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39418) Add authorized value lists for MARC21 RDA Carrier, Content, and Media Vocabularies
 
 
-### [40031](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40031) Creation of a new MARC modification template should redirect to have the template ID in the URL
+### MARC-muokkauksen pohjien muokkaussivun osoitteeseen on lisätty kuvailupohjan tunniste
 
-This updates the URL when adding a new MARC modification template (Cataloging > Batch editing > MARC modification templates). It adds the template ID to the URL so that you can directly link to the template.
+MARC-muokkauksen pohjan lisäämiseen ja muokkaamiseen on lisätty osoiteriville mukaan myös kuvailupohjan tunniste. Tämä mahdollistaa sen, että käyttäjä voi linkata suoraan kyseiseen pohjaan. Aiemmin tunnistetta ei ollut, eikä yksittäiseen pohjaan voinut linkata suoraan.
 
-Previously, you had to click Edit actions from the list of templates, and couldn’t directly link to the template to see the actions:
-* Previous URL after adding a template: STAFF-INTERFACE-URL/cgi-bin/koha/tools/marc_modification_templates.pl
-* New URL after adding a template: STAFF-INTERFACE-URL/cgi-bin/koha/tools/marc_modification_templates.pl?template_id=(template_id)&op=select_template
+<img width="945" height="407" alt="kuva" src="https://github.com/user-attachments/assets/4911fc9e-2445-4a49-b4ee-463e7bc321e9" />
+
+Jostain syystä tämä muutos on jo meillä 25.05-versiossa tuotannossa, vaikka sitä ei ole meille tuotu.
+
+[40031](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40031) Creation of a new MARC modification template should redirect to have the template ID in the URL
+
 
 ### [40154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40154) Deleting an item does not warn about an item level hold
 
