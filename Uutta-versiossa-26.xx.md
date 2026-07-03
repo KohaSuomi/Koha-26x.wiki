@@ -135,7 +135,7 @@ Tämä onnistuu menemällä käyttäjän tietoihin -> Muita toimintoja -> Hallin
 
 Yhteisön Kohaan on lisätty tietueiden ja niteiden palautustyökalu, joka tulee korvaamaan meidän oman vastaavaan työkalun.
 
-<img width="1920" height="1336" alt="kuva" src="https://github.com/user-attachments/assets/249c49af-a8d4-4172-a7f6-c21a3a9e5cca" />
+<img width="1920" height="600" alt="kuva" src="https://github.com/user-attachments/assets/249c49af-a8d4-4172-a7f6-c21a3a9e5cca" />
 
 Palautettaessa tietuetta, näyttää työkalu myös siihen liittyvät niteet, jotka voi halutessaan palauttaa samalla.
 
