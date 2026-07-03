@@ -167,11 +167,11 @@ Pikakuvailupohjalla tehtyjen tietueiden MARC-kuvailupohja-kohdassa näkyy tieto,
 [32773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32773) Have the ability to have more than 1 Fast Add framework
 
 
-### [39418](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39418) Add authorized value lists for MARC21 RDA Carrier, Content, and Media Vocabularies
+### Auktorisoidut arvot englanninkielisille RDA-termeille
 
-This enhancement adds authorized value lists for use in MARC21 tags 336 – Content Type, 337 – Media Type, and 338 – Carrier Type, subfields $a and $b. Note: Manual updates are required to your frameworks to link the subfields to the authorized value lists.
+Auktorisoituihin arvoihin on lisätty uudet auktorisoidun arvon luokat RDA-termeille. Ne ovat kuitenkin englanninkielisiä, joten eivät sovellu suoraan meidän käyttöön.
 
-The six new authorized value lists:
+Kuusi uutta arvoluokkaa ovat:
 
 * RDACARRIER
 * RDACARRIER_CODE
@@ -179,6 +179,9 @@ The six new authorized value lists:
 * RDACONTENT_CODE
 * RDAMEDIA
 * RDAMEDIA_CODE
+
+[39418](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39418) Add authorized value lists for MARC21 RDA Carrier, Content, and Media Vocabularies
+
 
 ### [40031](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40031) Creation of a new MARC modification template should redirect to have the template ID in the URL
 
