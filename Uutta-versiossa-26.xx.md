@@ -143,7 +143,7 @@ Palautettaessa tietuetta, näyttää työkalu myös siihen liittyvät niteet, jo
 
 Palautetut tietueet indeksoidaan automaattisesti. Palautustoimenpiteet kirjataan muutoslokille (action_logs)
 
-Työkalu ei huomauta tai kytke osakohteita mitenkään emokohteeseen.
+Työkalu ei huomauta osakohteista tai kytke niitä mitenkään emokohteeseen.
 
 Työkalu löytyy Kuvailu -> Erämuokkaukset -> Palauta poistettuja tietueita
 
@@ -151,15 +151,21 @@ Työkalun käyttämiseen tarvitaan uusi käyttäjäoikeus restore_deleted_record
 
 [17387](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17387) Add an undelete feature for items/biblios
 
-### [32773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32773) Have the ability to have more than 1 Fast Add framework
+### Mahdollisuus määrittää useampi kuvailupohja Fast add eli pikakuvailu-pohjaksi
 
-This enhancement adds the ability for libraries to use multiple bibliographic frameworks for Fast add.
+Tämä muutos mahdollistaa useamman kuvailupohjan määrittämisen Fast add eli pikakuvailupohjaksi. Määritys tehdään kuvailupohjan tiedoissa:
 
-Administrators with the manage_marc_frameworks permission can now enable MARC bibliographic frameworks to be used as Fast add frameworks.
+<img width="563" height="227" alt="kuva" src="https://github.com/user-attachments/assets/e6d48b27-bfcf-4ee6-bd8c-9ac25a3ec504" />
 
-Library staff with the fast_cataloging permission will be able to create and edit Fast add enabled bibliographic records. They will be able to create items for Fast add enabled records and edit the attached items if allowed by library or library group.
+Kuvailussa Asetukset-valikossa on oma osionsa pikakuvailupohjille:
+<img width="916" height="589" alt="kuva" src="https://github.com/user-attachments/assets/a18a1466-6747-4c63-8d89-544c6113a6eb" />
 
-A Fast add badge will be displayed in the details of Fast add enabled bibliographic records.
+Pikakuvailupohjalla tehtyjen tietueiden MARC-kuvailupohja-kohdassa näkyy tieto, että kyseessä on pikakuvailupohja:
+
+<img width="760" height="524" alt="kuva" src="https://github.com/user-attachments/assets/bec199af-60df-4328-bae3-cf9478a1aef3" />
+
+[32773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32773) Have the ability to have more than 1 Fast Add framework
+
 
 ### [39418](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39418) Add authorized value lists for MARC21 RDA Carrier, Content, and Media Vocabularies
 
