@@ -325,19 +325,11 @@ Z39.50-hakujen otsikoita kehittyneessä editorissa on selkeytetty niin, että ni
 
 ## Lainaus ja palautus
 
-### [7376](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7376) Transfer limits should be checked at check-in
+### Siirto-toiminnossa selkeytetty virheiden esittämistapaa
 
-This patch introduces new controls to prevent a check-in at a library where transfer rules would forbid the item transfer back to this item’s home/issuing library.
+Aiemmin Siirto-toiminnossa virheilmoitukset näytettiin luettelolistana, mikä teki siitä erikoisen näköisen, kun virheitä oli vain yksi. Nyt jokainen virheilmoitus näytetään omana virheilmoituslaatikkona.
 
-For items set to ‘float’ transfer rules are not set as the check-in would not trigger a transfer.
-
-### [16131](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16131) Error messages for library transfers show with bullet points
-
-When transferring items (Circulation > Transfers > Transfer), any error messages are shown as a bulleted list in one alert box.
-
-If there is only one error, it looks a bit odd having a bulleted list with only one item.
-
-With this enhancement, each error message is now shown in its own alert box.
+[16131](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16131) Error messages for library transfers show with bullet points
 
 ### [23415](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23415) Notify patron fines when renewing
 
