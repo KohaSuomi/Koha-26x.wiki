@@ -298,14 +298,16 @@ Tätä pitää testata nexteillä erilaisilla tietueilla.
 
 [39545](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39545) Construct more complete 773 content when creating a child record
 
-### [40017](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40017) Z39.50 search: Allow leader and specific control field positions in Additional fields
+### Z39.50-haun Lisäkentät-sarakkeen tietoihin mahdollista määrittää enemmän tietoja näkyviin
 
-This enhancement to the AdditionalFieldsInZ3950ResultSearch and AdditionalFieldsInZ3950ResultAuthSearch system preferences improves what you can show for the additional fields in the Z39.50 search results:
+AdditionalFieldsInZ3950ResultSearch ja AdditionalFieldsInZ3950ResultAuthSearch -järjestelmäasetuksiin voi määrittää lisää tietoja näkymään Z39.50-haun tulosten Lisäkentät-sarakkeeseen:
 
-[1] the complete leader with 000
-[2] the complete control field, for example 008
-[3] specific positions in the leader or control fields, for example 000p1, 008p2, etc.
-[4] a range from the leader or control field, for example 000p6-7, 008p35-37, etc.
+* koko Nimiö
+* kokonainen kiinteämittainen kenttä näkyviin, esimerkiksi 008
+* tietyt merkkipaikat nimiöstä tai kiinteämittaisesta kentästä, esim. 000p1, 008p2
+* merkkipaikkaväli nimiöstä tai kiinteämittaisesta kentästä, esim. 000p6-7, 008p35-37
+
+[40017](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40017) Z39.50 search: Allow leader and specific control field positions in Additional fields
 
 ### [40839](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40839) Advanced cataloging editor z39.50 search should include Keyword in Advanced Search options
 
