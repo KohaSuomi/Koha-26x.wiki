@@ -286,7 +286,7 @@ biblio-tauluun on lisätty uusi sarake _opac_suppressed_, johon mäpätään Koh
 
 Lisäksi merkkipaikkojen 18-19 kohdalle on lisätty linkki MARC-koodien listaukseen Library of Congressin sivuille.
 
-<img width="1128" height="1037" alt="008-kentän muodostaja" src="https://github.com/user-attachments/assets/0a7280c8-3ac5-4546-83a4-b6967c88fa6d" />
+<img width="800" height="1037" alt="008-kentän muodostaja" src="https://github.com/user-attachments/assets/0a7280c8-3ac5-4546-83a4-b6967c88fa6d" />
 
 
 [39507](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39507) Make the MARC21 008 plugin more precise for MU
