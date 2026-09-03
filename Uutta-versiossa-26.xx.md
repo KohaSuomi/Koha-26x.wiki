@@ -274,9 +274,11 @@ Laajempi esimerkki:
 
 [41902](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41902) Allow configuration of bibliographic information to be shown on new record duplicate check
 
+### biblio-tauluun lisätty opac_suppressed-sarake
 
+biblio-tauluun on lisätty uusi sarake _opac_suppressed_, johon mäpätään Kohan MARC-määrityksissä kenttä 942$n.
 
-### [38330](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38330) Make bib-level suppression a biblio table field instead of part of a MARC tag
+[38330](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38330) Make bib-level suppression a biblio table field instead of part of a MARC tag
 
 ### [39507](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39507) Make the MARC21 008 plugin more precise for MU
 
