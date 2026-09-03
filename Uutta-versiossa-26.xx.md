@@ -280,7 +280,16 @@ biblio-tauluun on lisätty uusi sarake _opac_suppressed_, johon mäpätään Koh
 
 [38330](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38330) Make bib-level suppression a biblio table field instead of part of a MARC tag
 
-### [39507](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39507) Make the MARC21 008 plugin more precise for MU
+### 008-kentässä on muutettu MU-aineistotyypin valintoja alasvetovalikoiksi
+
+008-kentässä MU-aineistotyypin "muodostajassa" on muutettu merkkipaikkojen 24-29 sekä 30-31 muokkaus kirjoitettavasta kentästä alasvetovalikoiksi, joissa on tarjolla merkkipaikalla käytettävät arvot.
+
+Lisäksi merkkipaikkojen 18-19 kohdalle on lisätty linkki MARC-koodien listaukseen Library of Congressin sivuille.
+
+<img width="1128" height="1037" alt="008-kentän muodostaja" src="https://github.com/user-attachments/assets/0a7280c8-3ac5-4546-83a4-b6967c88fa6d" />
+
+
+[39507](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39507) Make the MARC21 008 plugin more precise for MU
 
 ### [39545](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39545) Construct more complete 773 content when creating a child record
 
