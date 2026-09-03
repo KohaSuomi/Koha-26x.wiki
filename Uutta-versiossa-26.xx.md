@@ -5,7 +5,7 @@ https://koha-community.org/koha-25-11-00-is-here/
 
 ## Tietoa Kohasta -sivu
 
-### Muuta Tietoa Kohasta -sivun Perl-moduuli-taulukko DataTable-muotoon
+### Tietoa Kohasta -sivun Perl-moduuli-taulukko DataTable-muotoon
 
 Tietoa Kohasta -sivun Perl-moduulien taulukko on muutettu DataTable-muotoon, joka mahdollistaa tietojen järjestelyn, suodattamisen ja etsimisen.
 
@@ -317,11 +317,11 @@ Kehittyneessä kuvailueditorissa (Rancor) voi tehdä "kehittyneen" haun Z39.50:l
 
 [40839](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40839) Advanced cataloging editor z39.50 search should include Keyword in Advanced Search options
 
-This patch makes keyword searching available when performing a z39.50 search via the advanced search modal in the advanced cataloging editor.
+### Z39.50-hakujen otsikoita selkeytetty kehittyneessä editorissa
+
+Z39.50-hakujen otsikoita kehittyneessä editorissa on selkeytetty niin, että niistä huomaa selkeämmin olevan juuri Z39.50-hakuja.
 
 [41015](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41015) Z39.50 searching in Advanced Cataloging Editor is not clearly labeled
-
-This enhancement updates the labels for the advanced cataloging editor search form to make it clear that it is a Z39.50/SRU search. (It changes “Search” to “Z39.50/SRU search”, and the advanced search form is changed from “Advanced search” to “Advanced Z39.50/SRU search”).
 
 ## Lainaus ja palautus
 
