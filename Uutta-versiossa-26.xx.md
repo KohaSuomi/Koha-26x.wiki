@@ -302,14 +302,20 @@ Tätä pitää testata nexteillä erilaisilla tietueilla.
 
 AdditionalFieldsInZ3950ResultSearch ja AdditionalFieldsInZ3950ResultAuthSearch -järjestelmäasetuksiin voi määrittää lisää tietoja näkymään Z39.50-haun tulosten Lisäkentät-sarakkeeseen:
 
-* koko Nimiö
+* koko nimiö
 * kokonainen kiinteämittainen kenttä näkyviin, esimerkiksi 008
 * tietyt merkkipaikat nimiöstä tai kiinteämittaisesta kentästä, esim. 000p1, 008p2
 * merkkipaikkaväli nimiöstä tai kiinteämittaisesta kentästä, esim. 000p6-7, 008p35-37
 
 [40017](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40017) Z39.50 search: Allow leader and specific control field positions in Additional fields
 
-### [40839](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40839) Advanced cataloging editor z39.50 search should include Keyword in Advanced Search options
+### Kehittyneen kuvailueditorin Z39.50-haun tarkkaan hakuun mahdollisuus hakea sanahaulla
+
+Kehittyneessä kuvailueditorissa (Rancor) voi tehdä "kehittyneen" haun Z39.50:lla. Avautuvassa ikkunassa ei aiemmin ollut mahdollista tehdä sanahakua, mutta nyt se mahdollisuus on sinne lisätty:
+
+<img width="1834" height="918" alt="kehittynyt haku" src="https://github.com/user-attachments/assets/5e8587d9-db90-4a49-8e5f-c5ef1990721d" />
+
+[40839](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40839) Advanced cataloging editor z39.50 search should include Keyword in Advanced Search options
 
 This patch makes keyword searching available when performing a z39.50 search via the advanced search modal in the advanced cataloging editor.
 
