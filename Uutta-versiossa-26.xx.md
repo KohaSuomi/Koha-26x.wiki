@@ -354,7 +354,13 @@ StoreLastBorrower-järjestelmäasetukseen on lisätty mahdollisuus määrittää
 [26993](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26993) Allow StoreLastBorrower to retain a locally-defined number of previous borrowers
 
 
-### [28530](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28530) Allow configuration of floating limits by item type
+### Mahdollisuus rajoittaa nidetyypin mukaan, kuinka monta nidettä voi kellua kirjastossa
+
+Tämä lisää ominaisuuden, jolla voi määrittää, kuinka monta nidettä voi maksimissaan kellua kirjastossa. Määritys on nidetyyppikohtainen. Toiminto laitetaan päälle UseLibraryFloatLimits-järjestelmäasetuksella ja kelluvien niteiden määrät määritetään ylläpidossa. Jos kelluvien niteiden määrä nidetyypille kirjastossa on täynnä, laitetaan palautuvat niteet kuljetettavaksi kirjastoon, jossa on pienin määrä kyseisen nidetyypin niteitä suhteessa sallittuun määrään.
+
+<img width="1360" height="502" alt="Kelluvien niteiden määritys Ylläpidossa" src="https://github.com/user-attachments/assets/872678b2-e77b-44d2-9b4e-a61377313e38" />
+
+[28530](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28530) Allow configuration of floating limits by item type
 
 This enhancement adds the ability to define and enforce a maximum number of items per item type to be held at each library when items are allowed to float. This feature is enabled with the UseLibraryFloatLimits system preference. Float limits are defined within Administration. Items checked in at a library that has met its float limit for that item type will be transferred to the branch with the lowest ratio of held items to allowed items.
 
