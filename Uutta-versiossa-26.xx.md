@@ -362,14 +362,11 @@ Tämä lisää ominaisuuden, jolla voi määrittää, kuinka monta nidettä voi 
 
 [28530](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28530) Allow configuration of floating limits by item type
 
-### [32682](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32682) Add permission for viewing patron reading history
+### Uusi käyttäjäoikeus, joka sallii asiakkaan lainahistorian katselun
 
-This enhancement adds a new permission for viewing parton’s reading history. ( view_checkout_history )
+Kohaan on lisätty uus view_checkout_history-käyttäjäoikeus, jolla pystyy sallimaan asiakkaan lainahistorian katselun. Tällä hetkellä pääsy määritetään globaalilla järjestelmäasetuksella, joka joko sallii tai estää pääsyn asiakkaiden lainahistoriaan. Tämä antaa lisää mahdollisuuksia sallia esimerkiksi kotipalvelua tekeville pääsyn kotipalveluasiakkaan lainahistoriaan, jos näin on sovittu asiakkaan kanssa.
 
-Now when intranetreadinghistory is enabled staff must also have the specific ‘view_checkout_history’ permission in order to view a patron’s reading history. With intranetreadinghistory turned off the no users are able to view patron’s reading history.[32682](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32682) Add permission for viewing patron reading history
-
-This enhancement adds a new permission for viewing parton’s reading history. ( view_checkout_history )
-Now when intranetreadinghistory is enabled staff must also have the specific ‘view_checkout_history’ permission in order to view a patron’s reading history. With intranetreadinghistory turned off the no users are able to view patron’s reading history.
+[32682](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32682) Add permission for viewing patron reading history
 
 ### [40364](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40364) Add permission for viewing patron holds history
 
