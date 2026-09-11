@@ -364,15 +364,15 @@ Tämä lisää ominaisuuden, jolla voi määrittää, kuinka monta nidettä voi 
 
 ### Uusi käyttäjäoikeus, joka sallii asiakkaan lainahistorian katselun
 
-Kohaan on lisätty uus view_checkout_history-käyttäjäoikeus, jolla pystyy sallimaan asiakkaan lainahistorian katselun. Tällä hetkellä pääsy määritetään globaalilla järjestelmäasetuksella, joka joko sallii tai estää pääsyn asiakkaiden lainahistoriaan. Tämä antaa lisää mahdollisuuksia sallia esimerkiksi kotipalvelua tekeville pääsyn kotipalveluasiakkaan lainahistoriaan, jos näin on sovittu asiakkaan kanssa.
+Kohaan on lisätty uusi view_checkout_history-käyttäjäoikeus, jolla pystyy sallimaan asiakkaan lainahistorian katselun. Tällä hetkellä pääsy määritetään globaalilla järjestelmäasetuksella, joka joko sallii tai estää pääsyn asiakkaiden laina- ja varaushistoriaan. Tämä antaa lisää mahdollisuuksia sallia esimerkiksi kotipalvelua tekeville pääsyn kotipalveluasiakkaan lainahistoriaan, jos näin on sovittu asiakkaan kanssa.
 
 [32682](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32682) Add permission for viewing patron reading history
 
-### [40364](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40364) Add permission for viewing patron holds history
+### Uusi käyttäjäoikeus, joka sallii asiakkaan varaushistorian katselun
 
-This enhancement adds a new permission for viewing parton’s hold history. ( view_holds_history )
+Kohaan on lisätty uusi view_holds_history-käyttäjäoikeus, jolla pystyy sallimaan asiakkaan lainahistorian katselun. Tällä hetkellä pääsy määritetään globaalilla järjestelmäasetuksella, joka joko sallii tai estää pääsyn asiakkaiden laina- ja varaushistoriaan. Tämä antaa lisää mahdollisuuksia sallia esimerkiksi kotipalvelua tekeville pääsyn kotipalveluasiakkaan varaushistoriaan, jos näin on sovittu asiakkaan kanssa.
 
-Now when IntranetReadingHistoryHolds is enabled staff must also have the specific ‘view_holds_history’ permission in order to view a patron’s hold history. With IntranetReadingHistoryHolds turned off the no users are able to view patron’s hold history.
+[40364](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40364) Add permission for viewing patron holds history
 
 ### [37966](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37966) When overriding a hold to renew a book the due date becomes “now” if not specified
 
