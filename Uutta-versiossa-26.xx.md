@@ -331,31 +331,21 @@ Aiemmin Siirto-toiminnossa virheilmoitukset näytettiin luettelolistana, mikä t
 
 [16131](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16131) Error messages for library transfers show with bullet points
 
-### [23415](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23415) Notify patron fines when renewing
+### Huomautus asiakkaan lainakieltorajan ylittävistä maksuista uusittaessa
 
-It was possible to renew items for patrons who had fines over the accepted limit on the renew item page or from their list of checkouts.
+Aiemmin oli mahdollista uusia asiakkaan lainat, vaikka hänellä oli maksuja yli lainakieltorajan. Tämä lisää uuden järjestelmäasetuksen AllowFineOverrideRenewing, jolla voi valita, voiko henkilökunta ohittaa lainakiellon aiheuttaman uusintaeston. Jos ohittaminen sallitaan, annetaa huomautus, jossa käyttäjän pitää vahvistaa, että maksujen aiheuttama lainakielto ohitetaan.
 
-This enhancement adds a new system preference, AllowFineOverrideRenewing, to allow staff to renew items for patrons with fines greater than value in FineNoRenewal (previously OPACFineNoRenewals).
+Järjestelmäasetuksiin ja API endpointseihin tehdyt muutokset:
 
-New features
-
-New system preference AllowFineOverrideRenewing. It allows staff to renew items for patrons whose fines are over the amount set in the FineNoRenewals system preference. Otherwise, renewing is prevented. If renewing items is allowed, staff are still required to confirm if they really want to renew items for the patron.
-
-Changes made to system preferences and API endpoints
-
-* These system preferences were renamed as they are now also used in the staff interface (not just the OPAC):
-  * OPACFineNoRenewals was renamed FineNoRenewal.
-  * OPACFineNoRenewalsIncludeCredits was renamed FineNoRenewalsIncludeCredits.
-  * OPACFineNoRenewalsBlockAutoRenew was renamed FineNoRenewalsBlockAutoRenew.
-  * Adds support to the REST API renewal endpoints for the AllowFineOverrideRenewing functionality.
-
-Important notes
-
-* There were several places in the code where the auto-renewal error code was written as “auto_too_much_oweing” instead of “auto_too_much_owing”.
-* The same typo was also present in example notices templates, and possibly in notice templates saved in the database.
-* The typo is automatically fixed with a database update.
+* Uudelleennimetyt järjestelmäasetukset ja muutokset APIin:
+  * OPACFineNoRenewals -> FineNoRenewal.
+  * OPACFineNoRenewalsIncludeCredits -> FineNoRenewalsIncludeCredits.
+  * OPACFineNoRenewalsBlockAutoRenew -> FineNoRenewalsBlockAutoRenew.
+  * Lisätty tuki REST APIn uusinta-endpointeille AllowFineOverrideRenewing toiminnolle
 
 Sponsored by Koha-Suomi Oy and OpenFifth
+
+[23415](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23415) Notify patron fines when renewing
 
 ### [26993](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26993) Allow StoreLastBorrower to retain a locally-defined number of previous borrowers
 
