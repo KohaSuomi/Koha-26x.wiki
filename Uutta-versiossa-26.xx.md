@@ -347,9 +347,12 @@ Sponsored by Koha-Suomi Oy and OpenFifth
 
 [23415](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23415) Notify patron fines when renewing
 
-### [26993](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26993) Allow StoreLastBorrower to retain a locally-defined number of previous borrowers
+### StoreLastBorrower-järjestelmäasetukseen mahdollisuus määrittää, kuinka monen edellisen lainaajan tiedot säilytetään
 
-This enhancement expands the StoreLastBorrower system preference to allow for the retention of a locally defined number of previous borrowers for a given item. This enhancement also introduces a mechanism that will delete any extra borrowers stored in the items_last_borrower table that exceed the number set in the StoreLastBorrower system preference.
+StoreLastBorrower-järjestelmäasetukseen on lisätty mahdollisuus määrittää, kuinka monen edellisen lainaajan tiedot säilytetään items_last_borrower-taulussa nidettä kohti.
+
+[26993](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26993) Allow StoreLastBorrower to retain a locally-defined number of previous borrowers
+
 
 ### [28530](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28530) Allow configuration of floating limits by item type
 
