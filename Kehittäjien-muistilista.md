@@ -2,9 +2,19 @@
 
 ## Cronit
 
+* pysäytetään viestiliikenne su-iltana
+* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+* [Kimppojen asiakasviestien käynnistäminen-tiketit ](https://github.com/KohaSuomi/Koha-26x/issues?q=is%3Aissue+is%3Aopen+asiakasviestinn%C3%A4n)
+* ajetaan maksut
+* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
+
 ## Tehdään seuraavat muutokset ennen versionvaihtoa
 
+* Redusoidaan nextit tuotannosta
+
 ## Tehdään seuraavat muutokset versionvaihdon yhteydessä
+
+* Tarkistetaan onko moduulien toiminnallisuutta siirretty käyttämään Vue:a. Luodaan tarvittaessa näille avaukset Apachen-asetuksiin.
 
 ## Tehdään seuraavat muutokset versionvaihdon jälkeen
 
@@ -17,3 +27,7 @@
 * Työjärjestys on kirjattu ylös [tänne](https://github.com/KohaSuomi/koha-suomi-utility/blob/master/docs/principio.md#versiop%C3%A4ivitykset).
 
 ## Nexteiltä kopioitavat tiedot
+
+* next-kannoista kopioidaan tuotantoon:
+  * järjestelmäasetukset
+  * intranetJS-liitännäisten asetukset/määritykset
