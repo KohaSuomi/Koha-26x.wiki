@@ -402,16 +402,16 @@ Varauspoppariin on lisätty näkyville myös niteen palautuskirjasto ja kotikirj
 [41338](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41338) Hold found dialog does not show item home and check-in libraries
 
 
-### [41539](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41539) Include item barcode in waiting hold message on patron record
+### Niteen viivakoodi näkyviin asiakkaan noudettavissa olevien varausten huomautukseen
 
-This enhancement adds the item barcode to the holds waiting information on a patron’s check out and details page.
+Asiakkaan tiedot ja lainaus -sivuille on lisätty noudettavissa olevien varausten huomautuksiin näkyville myös niteen viivakoodi:
 
-This makes it easier for circulation staff to copy the barcode to check the item out when a patron picks it up (where this is the library workflow and a self-service option is not available.
+<img width="770" height="90" alt="kuva" src="https://github.com/user-attachments/assets/10bfbd4f-e05b-4f7c-97d7-4c1c86fb189a" />
 
-Before: Title (Item type), Author. Hold place on DD-MM-YY
-After: Title (Item type), Author. (Barcode) Hold place on DD-MM-YY
+[41539](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41539) Include item barcode in waiting hold message on patron record
 
-[9762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=9762) Log circulation overrides
+
+### [9762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=9762) Log circulation overrides
 
 Summary:
 Koha circulation actions (checkout, renewal, return) previously lacked detailed logging when staff overrode system restrictions, making it difficult to audit and track these important decisions.
