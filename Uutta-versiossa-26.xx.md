@@ -374,24 +374,33 @@ Kohaan on lisätty uusi view_holds_history-käyttäjäoikeus, jolla pystyy salli
 
 [40364](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40364) Add permission for viewing patron holds history
 
-### [37966](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37966) When overriding a hold to renew a book the due date becomes “now” if not specified
 
-### [39802](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39802) Add CircControl equivalent system preference for lost item fees and actions
+### Uusi järjestelmäasetus LostChargesControl
 
-This enhancement adds a new system preference: LostChargesControl which is used to determine the branch that is used to look up the circulation rule for charging lost fees when an item is marked lost.
+Uudella järjestelmäasetuksella LostChargesControl määritetään, minkä kirjastoyksikkön kadonnen niteen maksusääntöjä käytetään, kun nide merkitään kadonneeksi.
 
-Choices are:
-* library the item is from (follows HomeOrHolding)
-* library the patron is from
-* library you are logged in at
+Ilmeisesti tätä hyödynnetään tällä hetkellä vain longoverdue-ajastetussa ajossa (jota ei meillä käytetä).
 
-Currently this is only used by the longoverdue cronjob. Selecting “library you are logged in at” will cause the cronjob to cancel as there is no branch – this mimics current behavior, but is more verbose.
+Vaihtoehdot ovat:
+* niteen kirjasto (seuraten HomeOrHolding-järjestelmäasetusta)
+* asiakkaan kotikirjasto
+* kirjautumiskirjsato (jota longoverdue-ajastettu ajo ei osaa käyttää)
+
+[39802](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39802) Add CircControl equivalent system preference for lost item fees and actions
+
 
 ### [41134](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41134) Add table settings to transfers
 
 This enhancement adds standard table settings to the transfers table (Circulation > Transfers > Transfer). This includes options to change the columns shown, export data, and to configure the default table settings.
 
-### [41338](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41338) Hold found dialog does not show item home and check-in libraries
+### Varauspoppariin näkyville myös niteen palautuskirjasto ja kotikirjasto
+
+Varauspoppariin on lisätty näkyville myös niteen palautuskirjasto ja kotikirjasto (mikäli se on eri kuin varauksen kuljetuksen kohdekirjasto)
+
+<img width="800" height="506" alt="kuva" src="https://github.com/user-attachments/assets/05fb6e48-ee0c-4aae-8969-7d9c10fa3676" />
+
+[41338](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41338) Hold found dialog does not show item home and check-in libraries
+
 
 ### [41539](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41539) Include item barcode in waiting hold message on patron record
 
