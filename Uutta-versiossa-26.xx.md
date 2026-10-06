@@ -439,17 +439,17 @@ Tämä mahdollistaa esimerkiksi sen, että tiettyjen nidetyyppien lainoista ei h
 
 ### Kun kadonnut nide palautetaan, näytetään Palautusviestissä, mikä kadonnut-tila niteellä oli
 
-Kun kadonneeksi merkitty  nide palautetaan, näytetään Palautusviestissä, mikä kadonnut-tila niteellä oli. Kimpoilla voi olla monia erinimisiä kadonnut-tiloja.
+Kun kadonneeksi merkitty  nide palautetaan, näytetään Palautusviestissä, mikä kadonnut-tila niteellä oli. Kimpoilla voi olla monia erinimisiä kadonnut-tiloja/arvoja.
 
 <img width="354" height="137" alt="kuva" src="https://github.com/user-attachments/assets/d4ccf4aa-e80f-4197-8598-4b81708bd069" />
 
 [35669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35669) Update check in message for a specific authorised value in the LOST authorised values
 
-This enhancement displays the LOST authorized value description when checking an item in, instead of the generic “Item was lost, now found.” message. For example, if the LOST value description is “Missing” it will now display as “Item was Missing, now found.”.
+### Käyttövarauksille pääkytkin
 
-### [37661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37661) Disable/Enable Bookings
+Käyttövaraukset-toiminto voidaan nyt laittaa pois päältä tai päälle uudella EnableBooking-järjestelmäasetuksella. Aiemmin käyttövaraus-vaihtoehdot näkyivät aina.
 
-The booking module can now be turned off via system preference “EnableBooking”
+[37661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37661) Disable/Enable Bookings
 
 ### [39642](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39642) Add SMS number to hold found modals on return.tt
 
