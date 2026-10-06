@@ -461,7 +461,11 @@ Tarkistettava CSS:t, että tieto saadaan turhana piiloon muiden yhteystietojen t
 
 [39642](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39642) Add SMS number to hold found modals on return.tt
 
-### [39923](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39923) Add classes to email and phone in overdue report to allow for customization
+### Myöhässä olevat -raportille class-arvot emailille ja phonelle
+
+Myöhässä olevat -raportille on lisätty class-arvot emailille ja phonelle. Tämä mahdollistaa esim. tietojen helpomman piilotuksen raportilta.
+
+[39923](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39923) Add classes to email and phone in overdue report to allow for customization
 
 This patches adds a overdue_email and overdue_phone to the overdue report making it easier to target the phone/email with CSS or JavaScript.
 
