@@ -463,18 +463,18 @@ Tarkistettava CSS:t, että tieto saadaan turhana piiloon muiden yhteystietojen t
 
 ### Myöhässä olevat -raportille class-arvot emailille ja phonelle
 
-Myöhässä olevat -raportille on lisätty class-arvot emailille ja phonelle. Tämä mahdollistaa esim. tietojen helpomman piilotuksen raportilta.
+Myöhässä olevat -raportille on lisätty class-arvot overdue_emailille ja overdue_phonelle. Tämä mahdollistaa esim. tietojen helpomman piilotuksen raportilta.
 
 [39923](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39923) Add classes to email and phone in overdue report to allow for customization
-
-This patches adds a overdue_email and overdue_phone to the overdue report making it easier to target the phone/email with CSS or JavaScript.
 
 
 ## Command-line toiminnot
 
-### [23260](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23260) Anonymize (remove) patron data from items_last_borrower
+### Anonymisoi (poista) asiakastietoja items_last_borrower-taulusta
 
-This enhancement allows the automatic deletion of data from the items_last_borrower table. This data is generated based on the StoreLastBorrower system preference. Deletion of this data performed by the new cronjob anonymize_last_borrowers.pl, with its behavior governed by the new system preferences AnonymizeLastBorrower and AnonymizeLastBorrowerDays. When the cronjob is run, entries in items_last_borrower are anonymized if older than the number of days defined in AnonymizeLastBorrowerDays.
+Tämä muutos mahdollistaa automaattisen tiedon poistamisen items_last_borrower-taulusta, johon tiedot tallennetaan StoreLastBorrower-järjestelmäasetuksen perusteella. Datan poisto tehdään anonymize_last_borrowers.pl -ajastetulla ajolla, minkä toimintaa säätelee uudet järjestelmäasetukset AnonymizeLastBorrower ja AnonymizeLastBorrowerDays. Kun ajastettu ajo ajetaan, poistetaan items_last_borrower-taulusta vanhemmat arvot kuin mitä AnonymizeLastBorrowerDays-järjestelmäasetuksessa on määritetty.
+
+[23260](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23260) Anonymize (remove) patron data from items_last_borrower
 
 ### [40722](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40722) Add logging to reset of elastic mappings files when rebuilding elastic
 
