@@ -414,15 +414,28 @@ Asiakkaan tiedot ja lainaus -sivuille on lisätty noudettavissa olevien varauste
 
 BorrowersLog-järjestelmäasetukseen on lisätty rajoitusten ohitusten lokitus. Esimerkiksi lainaustapahtuman yhteyteen lisätään lokilla Tiedot-sarakkeeseen lisätieto, mikäli laina on tehty ohittamalla jokin rajoitus:
 
-<img width="1511" height="312" alt="kuva" src="https://github.com/user-attachments/assets/daccaa33-a0c0-4fbb-bf6d-915aa5111de2" />
+<img width="1511" height="200" alt="kuva" src="https://github.com/user-attachments/assets/daccaa33-a0c0-4fbb-bf6d-915aa5111de2" />
 
 Pelkkä ohitus-napin painaminen ei tee lokimerkintää, vaan sen jälkeen pitää vielä tehdä jokin toiminto, kuten lainaus tai uusinta.
 
 [9762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=9762) Log circulation overrides
 
-### [20644](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20644) Per itemtype setting for CheckPrevCheckout
+### CheckPrevCheckout-järjestelmäasetukseen lisätty tuki nidetyypin mukaiselle määritykselle
 
-This enhancement extends the CheckPrevCheckout functionality to item types. With this change, if the CheckPrevCheckouts system preference is set to either “Unless overridden by patron category or by item type, do” or “Unless overridden by patron category or by item type, do not”, an additional option will appear in the item type definition. This allows libraries to customize whether Koha should warn staff when a patron has already checked out the same title, on a per–item type basis.
+CheckPrevCheckout-järjestelmäasetukseen on lisätty asiakastyypin lisäksi mahdollisuus tehdä määrityksiä nidetyypin mukaisesti. 
+
+<img width="767" height="250" alt="kuva" src="https://github.com/user-attachments/assets/f0acfc2e-3720-4ad7-9f43-f598bfba6df3" />
+
+* Ellei asiakastyypissä tai nidetyypissä toisin mainita, älä tarkista
+* Ellei asiakastyypiss tai nidetyypissä toisin mainita, tarkista
+
+Kun jompi kumpi yllä olevista asetuksista on valittuna, tulee nidetyyppien ylläpitoon näkyville vaihtoehto Tarkista edelliset lainat:
+
+<img width="425" height="61" alt="kuva" src="https://github.com/user-attachments/assets/1a389bfd-2ea0-497b-a695-39d66edd19b0" />
+
+Tämä mahdollistaa esimerkiksi sen, että tiettyjen nidetyyppien lainoista ei huomauteta, kun varataan tai lainataan jo asiakkaalla olleita teoksia.
+
+[20644](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20644) Per itemtype setting for CheckPrevCheckout
 
 ### [35669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35669) Update check in message for a specific authorised value in the LOST authorised values
 
