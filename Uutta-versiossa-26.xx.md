@@ -449,11 +449,17 @@ Kun kadonneeksi merkitty  nide palautetaan, näytetään Palautusviestissä, mik
 
 Käyttövaraukset-toiminto voidaan nyt laittaa pois päältä tai päälle uudella EnableBooking-järjestelmäasetuksella. Aiemmin käyttövaraus-vaihtoehdot näkyivät aina.
 
+Tarkistettava CSS:t, muuttuuko jotkin piilotukset tämän muutoksen myötä tarpeettomiksi.
+
 [37661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37661) Disable/Enable Bookings
 
-### [39642](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39642) Add SMS number to hold found modals on return.tt
+### Varaus-poppariin palautuksessa näkyville asiakkaan sms-numero
 
-Enhancement: The “Hold for:” section in the waiting-hold and transfer-hold modals now displays the patron’s SMS alert number (if present). This makes it easier for staff to quickly see contact details when processing holds.
+Varaus-poppariin palautuksessa on lisätty näkyville asiakkaan tietoihin myös sms-numero, jos sellainen on.
+
+Tarkistettava CSS:t, että tieto saadaan turhana piiloon muiden yhteystietojen tapaan.
+
+[39642](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39642) Add SMS number to hold found modals on return.tt
 
 ### [39923](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39923) Add classes to email and phone in overdue report to allow for customization
 
