@@ -410,32 +410,15 @@ Asiakkaan tiedot ja lainaus -sivuille on lisätty noudettavissa olevien varauste
 
 [41539](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41539) Include item barcode in waiting hold message on patron record
 
+### Lainauksen rajoitusten ohitusten lokitus
 
-### [9762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=9762) Log circulation overrides
+BorrowersLog-järjestelmäasetukseen on lisätty rajoitusten ohitusten lokitus. Esimerkiksi lainaustapahtuman yhteyteen lisätään lokilla Tiedot-sarakkeeseen lisätieto, mikäli laina on tehty ohittamalla jokin rajoitus:
 
-Summary:
-Koha circulation actions (checkout, renewal, return) previously lacked detailed logging when staff overrode system restrictions, making it difficult to audit and track these important decisions.
+<img width="1511" height="312" alt="kuva" src="https://github.com/user-attachments/assets/daccaa33-a0c0-4fbb-bf6d-915aa5111de2" />
 
-Fix:
-Added comprehensive override logging that captures when staff bypass circulation restrictions:
+Pelkkä ohitus-napin painaminen ei tee lokimerkintää, vaan sen jälkeen pitää vielä tehdä jokin toiminto, kuten lainaus tai uusinta.
 
-* JSON Action Logs: All circulation overrides now log structured data including confirmation codes (DEBT, AGE_RESTRICTION, ON_RESERVE, etc.) and forced override reasons
-* Consistent Format: Standardized JSON logging across all circulation operations (AddIssue, AddRenewal)
-* Enhanced Display: Action log viewer shows human-readable descriptions of overrides (e.g., “Patron is restricted”, “Renewal limit override”)
-* Comprehensive Coverage: Tracks overrides for patron restrictions, age limits, checkout limits, holds conflicts, fine overrides, and more
-
-Impact:
-Provides complete audit trail for circulation policy overrides, improving accountability and compliance reporting. Librarians can now easily track when and why staff bypassed system restrictions during checkout, renewal, and return operations.
-
-Technical Details:
-Override information is stored as JSON in action logs with format:
-json
-{
-"issue": 123,
-"itemnumber": 456,
-"confirmations": ["DEBT", "AGE_RESTRICTION"],
-"forced": ["TOO_MANY"]
-}
+[9762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=9762) Log circulation overrides
 
 ### [20644](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20644) Per itemtype setting for CheckPrevCheckout
 
