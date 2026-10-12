@@ -497,7 +497,7 @@ Räätälöityihin viestipohjiin on lisätty uusi vaihtoehto _Maksun kuvaus (rä
 
 Tässä esimerkissä on lisätty viestipohja _NEW_CARD_-maksulle
 
-<img width="1255" height="1062" alt="kuva" src="https://github.com/user-attachments/assets/b4b079ae-4212-4859-8f82-bcae71694b13" />
+<img width="1255" height="800" alt="kuva" src="https://github.com/user-attachments/assets/b4b079ae-4212-4859-8f82-bcae71694b13" />
 * Viestipohjan koodiksi laitetaan maksutyypin koodi
 * email/sähköposti-vaihtoehtoon lisätään haluttu maksun kuvaus. Viestipohjassa voi käyttää Template Toolkitia.
 * Maksun kuvauksen voi lisätä niillä kielillä, mitkä Koha-asennuksessa on asennettuna.
@@ -510,9 +510,11 @@ Tässä esimerkissä on lisätty viestipohja _NEW_CARD_-maksulle
 
 ## Varaukset
 
-### [40435](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40435) Allow CanBookBeRenewed to consider future holds
+### Tulevaisuudessa voimaan tulevat varaukset voidaan määrittää estämään uusinnat
 
-Historically, renewals are not blocked for future holds (which are only possible when enabled). This report adds a new preference FutureHoldsBlockRenewals to override that behavior. If you enable it, renewals are blocked by future holds when they are not further away than the threshhold used for Holds to Pull in preference ConfirmFutureHolds.
+Tulevaisuudessa voimaan tulevat varaukset (jotka voidaan sallia  AllowHoldDateInFuture-järjestelmäasetuksella) eivät perinteisesti estä lainojen uusimista. Kohaan on lisätty uusi järjestelmäasetus FutureHoldsBlockRenewals, jolla saa muutettua tämän toiminnan. Jos se laitetaan päälle, tulevaisuudessa voimaan tulevat varaukset estävät lainojen uusimisen, jos varaus ei ole kauempana tulevaisuudessa kuin raja-arvo, jota käytetään ”Hyllyvaraukset”-raportin ConfirmFutureHolds-järjestelmäasetuksessa.
+
+[40435](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40435) Allow CanBookBeRenewed to consider future holds
 
 ### [41957](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41957) Hyperhold/hold group information should show on ‘Hold found’ modal
 
