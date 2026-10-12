@@ -598,22 +598,21 @@ Toiminnon käyttämiseen tarvitaan uutta käyttäjäoikeutta _alter_hold_target_
 [31698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31698) Add ability to move a hold to a new bibliographic record/item
 
 
-### [40395](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40395) Allow selecting multiple holds in patron detail page to perform actions on
+### Varausten valitseminen mahdolliseksi asiakkaan tiedoissa Varaukset-välilehdellä
 
-This enhancement adds a ‘checkbox’ column to the patron holds table located on the ‘Holds’ tab on the patron ‘Details’ page and the patron ‘Check out’ page.
+Asiakkaan tiedoissa Varaukset-välilehdellä on mahdollista valita halutut varaukset ja tehdä niille toimintoja.
 
-It also reimplements suspending and cancelling multiple holds on these pages from a UI/UX point of view.
+<img width="1584" height="419" alt="kuva" src="https://github.com/user-attachments/assets/d539abcc-8083-4448-9141-5dd40ba789fb" />
 
-Before, the user was required to check the box under the ‘Delete?’ column for the respective hold and then click a ‘Cancel marked holds’ button alongside a cancellation reason.
+* Kun varauksia on valittu, voi niitä 
+  * peruuttaa (poistaa) <img width="500" height="259" alt="kuva" src="https://github.com/user-attachments/assets/78822481-9907-4bc8-b31b-15250c3cbf49" />
+  * keskeyttää <img width="498" height="216" alt="kuva" src="https://github.com/user-attachments/assets/80e3acf7-08ce-4161-a620-53259f620362" />
+  * ryhmittää <img width="498" height="172" alt="kuva" src="https://github.com/user-attachments/assets/1bddd669-69ad-4363-ad69-c0690a723378" />
 
-Now, the user selects the holds they want to cancel and click a new ‘Cancel selected holds’ button. This reworked button now shows the hold cancellation modal, becoming more consistent to what happens when cancelling holds in other pages where this action is also possible.
-
-Suspending multiple holds has received the same treatment, with the additional benefit that is now possible to suspend a set of selected holds, rather than only being able to suspend either a single or all holds.
-
-This work also serves as preparation for future holds ‘bulk actions’ on these patron pages, now that selecting multiple holds on these pages has been standardized.
-
+[40395](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40395) Allow selecting multiple holds in patron detail page to perform actions on
 
 ### [40551](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40551) Make patron page holds table use API endpoint for cancellation
+
 The patron holds tables on the patron details page, circulation page, and holds management page (reserve/request.pl) now use a REST API endpoint for cancelling holds, with bulk cancellations processed as background jobs.Previously, hold cancellations from these pages were processed synchronously through traditional page requests. When cancelling multiple holds at once, this could cause delays or timeouts on pages with many holds.Key improvements:
 
 * Background processing: Bulk hold cancellations are now queued as background jobs, preventing page timeouts when cancelling multiple holds
