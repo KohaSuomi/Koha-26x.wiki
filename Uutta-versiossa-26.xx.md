@@ -522,19 +522,24 @@ Kohaan on lisätty toiminnallisuus, jolla voi tehdä varausryhmiä tai "rinnakka
 
 Varausryhmiin liittyy uusi järjestelmäasetus _DisplayAddHoldGroups_ (vaatii myös, että DisplayMultiPlaceHold-järjestelmäasetuksen on päällä, jos varausryhmiä halutaan tehdä tiedonhaun kautta. Tämä sallii tietueiden valitsemisen jälkeen tehdä kaikkiin valittuihin varauksen kerralla).
 
-<img width="741" height="583" alt="kuva" src="https://github.com/user-attachments/assets/17b39973-e5f0-4d5a-9111-ea8208cbc208" />
+<img width="741" height="383" alt="kuva" src="https://github.com/user-attachments/assets/17b39973-e5f0-4d5a-9111-ea8208cbc208" />
+
 * Varausta tehdessä valitaan _Käsittele varausryhmänä_
 
-<img width="1677" height="432" alt="kuva" src="https://github.com/user-attachments/assets/4b5ef138-84a8-4561-8937-830081e8f5c6" />
+<img width="1677" height="332" alt="kuva" src="https://github.com/user-attachments/assets/4b5ef138-84a8-4561-8937-830081e8f5c6" />
+
 * Olemassa olevissa varauksissa tietueen tiedoissa näkyy Tiedot-sarakkeessa, jos varaus on osa varausryhmää
 
-<img width="781" height="278" alt="kuva" src="https://github.com/user-attachments/assets/79d93208-7daf-4636-9480-b13e798953d1" />
+<img width="781" height="178" alt="kuva" src="https://github.com/user-attachments/assets/79d93208-7daf-4636-9480-b13e798953d1" />
+
 * Asiakkaan tiedoissa Varaukset-välilehdellä näkyy Varausryhmä-sarakkeessa, mihin varausryhmään varaus kuuluu.
 
-<img width="786" height="583" alt="kuva" src="https://github.com/user-attachments/assets/9deaa164-ead4-4769-8ae7-943b1f6e974f" />
+<img width="786" height="383" alt="kuva" src="https://github.com/user-attachments/assets/9deaa164-ead4-4769-8ae7-943b1f6e974f" />
+
 * Kun jokin varausryhmään kuuluvan tietueen nide palautetaan, näytetään varauspopparissa, että varaus oli osa varausryhmää.
 
-<img width="1583" height="237" alt="kuva" src="https://github.com/user-attachments/assets/d3b39dcd-b3ac-4285-8766-e8a14d2ef1b8" />
+<img width="1583" height="137" alt="kuva" src="https://github.com/user-attachments/assets/d3b39dcd-b3ac-4285-8766-e8a14d2ef1b8" />
+
 * Kaikki varausryhmään kuuluvat varaukset näkyvät asiakkaan Varaukset-välilehdellä, kunnes varausryhmän varauksen täyttänyt nide lainataan asiakkalle. Tiedoissa näkyy, mikä tietue/nide on täyttänyt varausryhmän.
 
 [41957](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41957) Hyperhold/hold group information should show on ‘Hold found’ modal
