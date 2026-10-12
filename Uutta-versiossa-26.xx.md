@@ -522,7 +522,7 @@ Kohaan on lisätty toiminnallisuus, jolla voi tehdä varausryhmiä tai "rinnakka
 
 Varausryhmiin liittyy uusi järjestelmäasetus _DisplayAddHoldGroups_ (vaatii myös, että DisplayMultiPlaceHold-järjestelmäasetuksen on päällä, jos varausryhmiä halutaan tehdä tiedonhaun kautta. Tämä sallii tietueiden valitsemisen jälkeen tehdä kaikkiin valittuihin varauksen kerralla).
 
-<img width="741" height="383" alt="kuva" src="https://github.com/user-attachments/assets/17b39973-e5f0-4d5a-9111-ea8208cbc208" />
+<img width="741" height="450" alt="kuva" src="https://github.com/user-attachments/assets/17b39973-e5f0-4d5a-9111-ea8208cbc208" />
 
 * Varausta tehdessä valitaan _Käsittele varausryhmänä_
 
@@ -550,8 +550,7 @@ Varausryhmiin liittyy uusi järjestelmäasetus _DisplayAddHoldGroups_ (vaatii my
 
 * Varausryhmän saa purettua, kun klikkaa Varausryhmä-sarakkeessa ryhmän numeroa. Siitä avautuu poppari, jossa on vaihtoehdot _Pura varausryhmä_ ja _Valitse varausryhmän varaukset_. Jälkimmäistä klikkaamalla poppari sulkeutuu ja asiakkaan varauksista tulee valituksi ryhmään kuuluvat varaukset.
 
-REST API: Lisätty uusi API-endpoint /api/v1/patrons/{patron_id}/hold_groups
-
+* REST API: Lisätty uusi API-endpoint /api/v1/patrons/{patron_id}/hold_groups
 
 [41957](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41957) Hyperhold/hold group information should show on ‘Hold found’ modal
 
@@ -567,11 +566,37 @@ REST API: Lisätty uusi API-endpoint /api/v1/patrons/{patron_id}/hold_groups
 
 [40613](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40613) Allow ungrouping holds
 
-### [31698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31698) Add ability to move a hold to a new bibliographic record/item
+### Varausten siirto tietueesta tai niteestä toiseen
 
-This enhancement allows for staff to move item level holds to new items and record level holds to new records. From the holds list page ( reserve/request.pl ) staff will now see the option to “Move selected holds” if they have the alter_hold_target permission. When the button is clicked a modal will be presented allowing staff to choose a new record target for record level holds or a new item target for item level holds.
+<img width="589" height="414" alt="kuva" src="https://github.com/user-attachments/assets/456db6ac-19bb-48f2-83bf-5ec40df5b950" />
 
-This patch also adds the new permission that is required to move holds, alter_hold_target.
+* Valitse siirrettävät varaukset ja klikkaa sen jälkeen _Siirrä valitut_ (käännös vielä kuvassa "kohdista").
+* Jos kyseessä on tietuetasoinen varaus, voi sen siirtää toiseen tietueeseen
+
+<img width="806" height="364" alt="kuva" src="https://github.com/user-attachments/assets/070fafe5-360e-40a2-be16-ff4b3972fdcf" />
+
+* Anna sen tietueen biblionumber / tietuenumero, johon varaus(kset) siirretään, klikkaa Haku ja sen jälkeen vielä valitse ehdotettu tietue. Sen jälkeen valitse _Siirrä valitut varaukset_
+
+<img width="719" height="445" alt="kuva" src="https://github.com/user-attachments/assets/b18dc30c-ed71-4b9f-86d4-6ef378cd0630" />
+
+* Saat kuittauksen, että varaus siirrettiin
+
+<img width="1322" height="372" alt="kuva" src="https://github.com/user-attachments/assets/8fb29f20-e145-45e8-b17e-5f6c8c818c8c" />
+
+* Jos kyseessä on nidevaraus, pystyt siirtämään sen vain toiseen niteeseen
+
+<img width="799" height="480" alt="kuva" src="https://github.com/user-attachments/assets/f40fac02-f99d-42ce-897f-e687c3e8a271" />
+
+* Syötä sen niteen viivakoodi, johon nidevaraus siirretään, klikkaa Haku, valitse nide ja sen jälkeen vielä _Siirrä valitut varaukset_.
+
+<img width="774" height="445" alt="kuva" src="https://github.com/user-attachments/assets/33006485-cb55-4684-afff-ead731f21b65" />
+
+* Saat kuittauksen, että varaukset siirrettiin.
+
+Toiminnon käyttämiseen tarvitaan uutta käyttäjäoikeutta _alter_hold_target_.
+
+[31698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31698) Add ability to move a hold to a new bibliographic record/item
+
 
 ### [40395](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40395) Allow selecting multiple holds in patron detail page to perform actions on
 
