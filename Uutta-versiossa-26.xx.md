@@ -542,11 +542,30 @@ Varausryhmiin liittyy uusi järjestelmäasetus _DisplayAddHoldGroups_ (vaatii my
 
 * Kaikki varausryhmään kuuluvat varaukset näkyvät asiakkaan Varaukset-välilehdellä, kunnes varausryhmän varauksen täyttänyt nide lainataan asiakkalle. Tiedoissa näkyy, mikä tietue/nide on täyttänyt varausryhmän.
 
+<img width="818" height="381" alt="kuva" src="https://github.com/user-attachments/assets/0215e94d-2e23-4f45-95b2-4ba9b9140b7c" />
+
+* Varaukset voi ryhmittää myös jälkikäteen asiakkaan Varaukset-välilehdellä valitsemalla halutut ja valitsemalla sen jälkeen _Ryhmitä valitut_.
+
+<img width="893" height="576" alt="kuva" src="https://github.com/user-attachments/assets/fe17d160-200f-423c-af4c-a4f402c713b3" />
+
+* Varausryhmän saa purettua, kun klikkaa Varausryhmä-sarakkeessa ryhmän numeroa. Siitä avautuu poppari, jossa on vaihtoehdot _Pura varausryhmä_ ja _Valitse varausryhmän varaukset_. Jälkimmäistä klikkaamalla poppari sulkeutuu ja asiakkaan varauksista tulee valituksi ryhmään kuuluvat varaukset.
+
+REST API: Lisätty uusi API-endpoint /api/v1/patrons/{patron_id}/hold_groups
+
+
 [41957](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41957) Hyperhold/hold group information should show on ‘Hold found’ modal
 
 [41983](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41983) Holds queue should show when holds are part of a group
 
 [15516](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15516) Allow to place a hold on first available item from a group of titles
+
+[40517](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40517) Allow grouping existing holds
+
+[40529](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40529) Update how hold groups work
+
+[40552](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40552) Allow selecting all holds from a group
+
+[40613](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40613) Allow ungrouping holds
 
 ### [31698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31698) Add ability to move a hold to a new bibliographic record/item
 
@@ -568,35 +587,6 @@ Suspending multiple holds has received the same treatment, with the additional b
 
 This work also serves as preparation for future holds ‘bulk actions’ on these patron pages, now that selecting multiple holds on these pages has been standardized.
 
-### [40517](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40517) Allow grouping existing holds
-
-Staff can now group existing patron holds together directly from the patron holds table, in addition to creating hold groups when placing new holds.Previously, hold groups could only be created when placing new holds (if the DisplayAddHoldGroups system preference was enabled). With this enhancement, staff can now select multiple existing holds from a patron’s holds list and group them together using a new “Group selected” button.Key features:
-
-* Group selected button: Select two or more holds from the patron holds table and click “Group selected” to create a new hold group
-* Visual group IDs: Hold groups are displayed with easy-to-understand sequential numbers (1, 2, 3, etc.) rather than internal database IDs
-* Automatic cleanup: If a hold group is left with only one hold (or none) after cancellations or fulfilment, the group is automatically deleted
-* Smart restrictions: You cannot group holds that have already been found (waiting for pickup)
-* Multiple groups: Create as many different hold groups as needed for a patron
-
-Using hold groups:
-
-* Navigate to a patron’s record and click the “Holds” tab
-* Select two or more holds using the checkboxes
-* Click the “Group selected” button and confirm
-* The holds are now grouped together with a visual group ID displayed in the holds table
-* Click on the group number to view or manage the hold group
-
-For administrators:
-
-This feature requires the DisplayAddHoldGroups system preference to be enabled. The new “Group selected” button appears alongside other hold management buttons on patron holds pages.
-
-REST API:
-
-A new API endpoint /api/v1/patrons/{patron_id}/hold_groups has been added to support listing and creating hold groups programmatically
-
-### [40529](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40529) Update how hold groups work
-
-This patchset changes how hold groups work: Previously, only Waiting holds triggered group-based actions by cancelling other holds in the group. Now, when a hold in a group becomes In transit or Waiting, it is designated as the group’s target hold. Subsequent check-ins skip other holds in the same group unless the target is cancelled, allowing a new target to be set. This improves hold fulfillment logic and supports dynamic reassignment of target holds. The behavior applies to check-ins, holds to pull and the holds queue.
 
 ### [40551](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40551) Make patron page holds table use API endpoint for cancellation
 The patron holds tables on the patron details page, circulation page, and holds management page (reserve/request.pl) now use a REST API endpoint for cancelling holds, with bulk cancellations processed as background jobs.Previously, hold cancellations from these pages were processed synchronously through traditional page requests. When cancelling multiple holds at once, this could cause delays or timeouts on pages with many holds.Key improvements:
@@ -611,9 +601,6 @@ Technical details:
 
 This enhancement adds a new /holds/cancellation_bulk API endpoint (Bug 40550) that accepts multiple hold IDs and queues their cancellations as a background job, improving the reliability and user experience when managing large numbers of holds.
 
-### [40552](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40552) Allow selecting all holds from a group
-
-### [40613](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40613) Allow ungrouping holds
 
 ## Kaukolainat
 
