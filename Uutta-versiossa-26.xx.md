@@ -476,7 +476,11 @@ Tämä muutos mahdollistaa automaattisen tiedon poistamisen items_last_borrower-
 
 [23260](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23260) Anonymize (remove) patron data from items_last_borrower
 
-### [40722](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40722) Add logging to reset of elastic mappings files when rebuilding elastic
+### Elasticsearchin mäppäysten resetoinnista loki
+
+Elasticsearchin mäppäysten resestoinnista indeksin rakennuksen yhteydessä on lisätty loki.
+
+[40722](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40722) Add logging to reset of elastic mappings files when rebuilding elastic
 
 ### [40964](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40964) koha-elasticsearch is missing –where option
 
