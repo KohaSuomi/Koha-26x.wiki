@@ -490,19 +490,23 @@ Elasticsearchin koha-elasticsearch -ajoon on lisätty -where-vaihtoehto, joka sa
 
 ## Maksut
 
-### [35612](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35612) Record branch context in accountlines.branchcode for OVERDUE, LOST, and PROCESSING fees
 
-This enhancement allows the optional recording of the branch used when generating an accountline.
+### Räätälöity Maksun kuvaus viestipohjien avulla
 
-For OVERDUE fees, the branch chosen by CircControl will be reflected here. For LOST and PROCESSING fees, the branch chosen by LostChargesControl will be reflected here.
+Räätälöityihin viestipohjiin on lisätty uusi vaihtoehto _Maksun kuvaus (räätälöity)_, jolla pystyy lisäämään räätälöidyn tekstin Maksun kuvaus -sarakkeeseen halutuille maksutyypeille.
 
-This development will allow librarians to reference charges against the circ rules to determine which branches rule was applied when creating a fine.
+Tässä esimerkissä on lisätty viestipohja _NEW_CARD_-maksulle
 
-**Tätä vastaava on jo meillä**, voiko tiputtaa omaa koodia?
+<img width="1255" height="1062" alt="kuva" src="https://github.com/user-attachments/assets/b4b079ae-4212-4859-8f82-bcae71694b13" />
+* Viestipohjan koodiksi laitetaan maksutyypin koodi
+* email/sähköposti-vaihtoehtoon lisätään haluttu maksun kuvaus. Viestipohjassa voi käyttää Template Toolkitia.
+* Maksun kuvauksen voi lisätä niillä kielillä, mitkä Koha-asennuksessa on asennettuna.
+* Kuvaus muodostuu maksuun sillä kielellä, mikä asiakkaalla on oletuskieleksi valittuna
 
-### [40255](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40255) Allow custom debit descriptions
+<img width="557" height="403" alt="kuva" src="https://github.com/user-attachments/assets/e1ddf8c7-f5be-4df9-8037-7683bb5d67e8" />
 
-This patchset allows for the ability to set custom debit descriptions via Notices and Slips by adding a new module called “Debit description (custom)” to notices/slips.. By using a Debit description (custom) notice/slip with the same name as a debit type, a custom debit description will be used instead of the default.
+[40255](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40255) Allow custom debit descriptions
+
 
 ## Varaukset
 
