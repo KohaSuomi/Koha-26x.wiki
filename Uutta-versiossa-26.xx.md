@@ -602,15 +602,15 @@ Toiminnon käyttämiseen tarvitaan uutta käyttäjäoikeutta _alter_hold_target_
 
 Asiakkaan tiedoissa Varaukset-välilehdellä on mahdollista valita halutut varaukset ja tehdä niille toimintoja.
 
-<img width="1584" height="319" alt="kuva" src="https://github.com/user-attachments/assets/d539abcc-8083-4448-9141-5dd40ba789fb" />
+<img width="1584" height="250" alt="kuva" src="https://github.com/user-attachments/assets/d539abcc-8083-4448-9141-5dd40ba789fb" />
 
 * Kun varauksia on valittu, voi niitä 
   * peruuttaa (poistaa) 
-<img width="500" height="159" alt="kuva" src="https://github.com/user-attachments/assets/78822481-9907-4bc8-b31b-15250c3cbf49" />
+<img width="500" height="259" alt="kuva" src="https://github.com/user-attachments/assets/78822481-9907-4bc8-b31b-15250c3cbf49" />
   * keskeyttää 
-<img width="498" height="116" alt="kuva" src="https://github.com/user-attachments/assets/80e3acf7-08ce-4161-a620-53259f620362" />
+<img width="498" height="216" alt="kuva" src="https://github.com/user-attachments/assets/80e3acf7-08ce-4161-a620-53259f620362" />
   * ryhmittää 
-<img width="498" height="72" alt="kuva" src="https://github.com/user-attachments/assets/1bddd669-69ad-4363-ad69-c0690a723378" />
+<img width="498" height="172" alt="kuva" src="https://github.com/user-attachments/assets/1bddd669-69ad-4363-ad69-c0690a723378" />
 
 [40395](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40395) Allow selecting multiple holds in patron detail page to perform actions on
 
