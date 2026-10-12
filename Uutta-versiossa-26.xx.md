@@ -482,7 +482,11 @@ Elasticsearchin mäppäysten resestoinnista indeksin rakennuksen yhteydessä on 
 
 [40722](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40722) Add logging to reset of elastic mappings files when rebuilding elastic
 
-### [40964](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40964) koha-elasticsearch is missing –where option
+### Elasticsearchin indeksointiajoon lisätty -where-vaihtoehto
+
+Elasticsearchin koha-elasticsearch -ajoon on lisätty -where-vaihtoehto, joka sallii erilaisten ehtojen lisäämisen ajoon, esimerkiksi yksittäisen biblionumberin uudelleenindeksoinnin.
+
+[40964](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40964) koha-elasticsearch is missing –where option
 
 ## Maksut
 
