@@ -607,8 +607,10 @@ Asiakkaan tiedoissa Varaukset-välilehdellä on mahdollista valita halutut varau
 * Kun varauksia on valittu, voi niitä 
   * peruuttaa (poistaa) 
 <img width="500" height="259" alt="kuva" src="https://github.com/user-attachments/assets/78822481-9907-4bc8-b31b-15250c3cbf49" />
+
   * keskeyttää 
 <img width="498" height="216" alt="kuva" src="https://github.com/user-attachments/assets/80e3acf7-08ce-4161-a620-53259f620362" />
+
   * ryhmittää 
 <img width="498" height="172" alt="kuva" src="https://github.com/user-attachments/assets/1bddd669-69ad-4363-ad69-c0690a723378" />
 
