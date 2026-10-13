@@ -1,16 +1,16 @@
+## Tehdään seuraavat muutokset ennen versionvaihtoa
+
+* Redusoidaan nextit tuotannosta
+
 ## Versionvaihdon aloitus
 
-## Cronit
+### Cronit
 
 * pysäytetään viestiliikenne su-iltana
 * ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
 * [Kimppojen asiakasviestien käynnistäminen-tiketit ](https://github.com/KohaSuomi/Koha-26x/issues?q=is%3Aissue+is%3Aopen+asiakasviestinn%C3%A4n)
 * ajetaan maksut
 * muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
-
-## Tehdään seuraavat muutokset ennen versionvaihtoa
-
-* Redusoidaan nextit tuotannosta
 
 ## Tehdään seuraavat muutokset versionvaihdon yhteydessä
 
