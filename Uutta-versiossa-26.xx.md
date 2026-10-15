@@ -616,7 +616,13 @@ Asiakkaan tiedoissa Varaukset-välilehdellä on mahdollista valita halutut varau
 
 [40395](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40395) Allow selecting multiple holds in patron detail page to perform actions on
 
-### [40551](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40551) Make patron page holds table use API endpoint for cancellation
+### Varausten poisto tapahtuu jatkossa REST APIn kautta taustatyönä
+
+Erilaiset varaustaulut asiakkaan tiedoissa, lainoissa ja tietueen varaukset-sivulla käyttää nyt REST APIa varausten poistamiseen. Jos varauksia poistetaan useita kerralla, viedään ne taustatöihin, josta työn etenemisen voi tarvittaessa tarkastaa. 
+
+**Tarkista toimiiko tämä näin**, koska sandboxissa varausten massapoistot eivät menneet taustatöihin.
+
+[40551](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40551) Make patron page holds table use API endpoint for cancellation
 
 The patron holds tables on the patron details page, circulation page, and holds management page (reserve/request.pl) now use a REST API endpoint for cancelling holds, with bulk cancellations processed as background jobs.Previously, hold cancellations from these pages were processed synchronously through traditional page requests. When cancelling multiple holds at once, this could cause delays or timeouts on pages with many holds.Key improvements:
 
