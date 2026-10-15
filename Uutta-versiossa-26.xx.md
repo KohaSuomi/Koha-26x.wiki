@@ -639,7 +639,14 @@ This enhancement adds a new /holds/cancellation_bulk API endpoint (Bug 40550) th
 
 ## Kaukolainat
 
-### [37762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37762) Expand ILL to allow for supplying agency/lending library workflows
+### Kaukolainoihin tuki myös antolainaukselle ja ISO 18626 -standardille
+
+Aiemmin Kohan kaukolainamoduulissa oli tuki vain ottolainaukselle, nyt sinne on lisätty tuki myös antolainaukselle ja ISO 18626 -standardille.
+
+<img width="467" height="456" alt="kuva" src="https://github.com/user-attachments/assets/d758c4d0-3bf6-4856-9dda-6b693266a293" />
+
+
+[37762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37762) Expand ILL to allow for supplying agency/lending library workflows
 
 ### [40504](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40504) ILL requests should have ability to assign staff to manage
 
