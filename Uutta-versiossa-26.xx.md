@@ -656,7 +656,11 @@ Kaukolainapyynnölle asetataan automaattisesti käsittelijäksi pyynnön tekevä
 
 [40504](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40504) ILL requests should have ability to assign staff to manage
 
-### [41009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41009) When editing an ILL request, the user is returned to the list
+### Kaukolainan muokkaamisen jälkeen palataan pyynnön tietoihin
+
+Aiemmin kun muokkasi kaukolainan tietoja, päätyi käyttäjä kaukolainojen listaukseen tallennuksen jälkeen. Nyt käyttäjä ohjataan takaisin muokatun pyynnön tietoihin.
+
+[41009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41009) When editing an ILL request, the user is returned to the list
 
 This enhancement will return a user to the ill request page instead of the list of requests after saving an edit.
 
