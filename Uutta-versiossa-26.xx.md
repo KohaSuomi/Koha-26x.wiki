@@ -648,9 +648,13 @@ Aiemmin Kohan kaukolainamoduulissa oli tuki vain ottolainaukselle, nyt sinne on 
 
 [37762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37762) Expand ILL to allow for supplying agency/lending library workflows
 
-### [40504](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40504) ILL requests should have ability to assign staff to manage
+### Kaukolainapyynnölle voi asettaa käsittelijän
 
-This enhancement adds a “Managed by” feature for Interlibrary Loan (ILL) requests, mirroring existing functionality in purchase suggestions. This is particularly beneficial for large consortia managing high volumes of requests.
+Kaukolainapyynnölle asetataan automaattisesti käsittelijäksi pyynnön tekevä käyttäjätunnus. Sen voi myös vaihtaa jälkikäteen kaukolainanpyynnön tietoja muokatessa:
+
+<img width="445" height="628" alt="kuva" src="https://github.com/user-attachments/assets/805e1637-08f1-4b4d-a2c6-8d0e7dcc345c" />
+
+[40504](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40504) ILL requests should have ability to assign staff to manage
 
 ### [41009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41009) When editing an ILL request, the user is returned to the list
 
