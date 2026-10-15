@@ -662,8 +662,6 @@ Aiemmin kun muokkasi kaukolainan tietoja, päätyi käyttäjä kaukolainojen lis
 
 [41009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41009) When editing an ILL request, the user is returned to the list
 
-This enhancement will return a user to the ill request page instead of the list of requests after saving an edit.
-
 ### [41536](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41536) ILL “Confirm Request” button fails to stand out as a primary action
 
 ### [37901](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37901) Add ILL pseudonymization
