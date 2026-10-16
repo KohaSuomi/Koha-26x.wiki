@@ -695,9 +695,9 @@ Kun kaukolainapyyntö merkitään valmiiksi, tarjotaan mahdollisuutta asettaa py
 
 [39917](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39917) Display a prompt for status alias when completing a request if ILL_STATUS_ALIAS in use
 
-### Lehti-tyyppiseen kaukolainapyyntöön lisätty Julkaisija-tieto
+### Lehti- ja Lehtiartikkeli -tyyppiseen kaukolainapyyntöön lisätty Julkaisija-tieto
 
-Lehti-tyyppisen kaukolainapyynnön teostietoihin on lisätty Julkaisija-kenttä:
+Lehti- ja Lehtiartikkeli-tyyppisen kaukolainapyynnön teostietoihin on lisätty Julkaisija-kenttä:
 
 <img width="410" height="315" alt="julkaisija" src="https://github.com/user-attachments/assets/81a18ed5-62a3-4da7-9436-a2ac8f4ef3fd" />
 
