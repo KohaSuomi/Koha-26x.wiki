@@ -695,7 +695,13 @@ Kun kaukolainapyyntö merkitään valmiiksi, tarjotaan mahdollisuutta asettaa py
 
 [39917](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39917) Display a prompt for status alias when completing a request if ILL_STATUS_ALIAS in use
 
-### [40012](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40012) Standard form missing publisher for journal articles
+### Lehti-tyyppiseen kaukolainapyyntöön lisätty Julkaisija-tieto
+
+Lehti-tyyppisen kaukolainapyynnön teostietoihin on lisätty Julkaisija-kenttä:
+
+<img width="410" height="315" alt="julkaisija" src="https://github.com/user-attachments/assets/81a18ed5-62a3-4da7-9436-a2ac8f4ef3fd" />
+
+[40012](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40012) Standard form missing publisher for journal articles
 
 ### [40075](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40075) ILL Standard form should only show libraries that are pickup_locations
 
