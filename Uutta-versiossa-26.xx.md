@@ -671,14 +671,15 @@ Vahvista kaukolainapyyntö -nappula on määritetty pyynnön muokkaussivulla ns.
 
 [41536](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41536) ILL “Confirm Request” button fails to stand out as a primary action
 
-### [37901](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37901) Add ILL pseudonymization
+### statistics/pseudonymized_transactions-tauluihin lisätty tietoja kaukolainoista
 
-This enhancement adds 2 new types of statistics related to Interlibrary loans: ILL request created, and ILL request completed. Additionally, if Pseudonymization is enabled, pseudonymized transactions will be created from these statistics.
+statistics-tauluun on lisätty tietoja kaukolainoihin liittyen: uusi sarake illrequest_id ja type-sarakkeeseen kaksi uutta arvoa illreq_created (kaukolainapyyntö luotu) ja illreq_comp (kaukolainapyyntö merkitty valmiiksi).
 
-Technical changes:
+Jos pseudonymisointi on päällä, tiedot tallentuu myös pseudonymized_transactions-tauluun.
 
-* Database table ‘pseudonymized_borrower_attributes’ renamed to ‘pseudonymized_metadata_values’. Existing reports that reference this table should be updated accordingly on upgrade.
-* Adds ‘illrequest_id’ column to statistics table
+Tähän liittyen myös pseudonymized_borrower_attributes-taulu on nimetty uudelleen pseudonymized_metadata_values-tauluksi. Meillä tuo taulu näyttää tyhjältä, joten pitää tutkia, mihin tämä liittyy.
+
+[37901](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37901) Add ILL pseudonymization
 
 ### [39917](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39917) Display a prompt for status alias when completing a request if ILL_STATUS_ALIAS in use
 
