@@ -662,7 +662,14 @@ Aiemmin kun muokkasi kaukolainan tietoja, päätyi käyttäjä kaukolainojen lis
 
 [41009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41009) When editing an ILL request, the user is returned to the list
 
-### [41536](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41536) ILL “Confirm Request” button fails to stand out as a primary action
+### Vahvista kaukolainapyyntö -nappulan väriksi keltainen
+
+Vahvista kaukolainapyyntö -nappula on määritetty pyynnön muokkaussivulla ns. päänappulaksi ja sen väriksi on muutettu Kohan muotoilusääntöjen mukaisesti keltainen tausta:
+
+<img width="436" height="487" alt="kuva" src="https://github.com/user-attachments/assets/4d796b2a-329e-4122-aa17-7b7488ef2bae" />
+
+
+[41536](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41536) ILL “Confirm Request” button fails to stand out as a primary action
 
 ### [37901](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37901) Add ILL pseudonymization
 
