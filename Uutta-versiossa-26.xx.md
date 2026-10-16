@@ -681,9 +681,19 @@ Tähän liittyen myös pseudonymized_borrower_attributes-taulu on nimetty uudell
 
 [37901](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37901) Add ILL pseudonymization
 
-### [39917](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39917) Display a prompt for status alias when completing a request if ILL_STATUS_ALIAS in use
+### Kun merkitään kaukolainapyyntö valmiiksi, tarjotaan ILL_STATUS_ALIAS-arvoja tallennettavaksi pyynnön tietoihin
 
-This enhancement to ILL requests lets you select a ‘status alias’ when marking requests as complete. This is only shown when values are defined for the ILL_STATUS_ALIAS authorized values category. The alias is then shown in the status field on the request details page, and in the status column for the list of ILL requests. If there are no values defined, then you are not prompted to select a status alias.
+Kun kaukolainapyyntö merkitään valmiiksi, tarjotaan mahdollisuutta asettaa pyynnölle ILL_STATUS_ALIAS-arvo.
+
+<img width="393" height="181" alt="valintamahdollisuus" src="https://github.com/user-attachments/assets/b42b1de7-58c3-4706-a4c1-9328149bddcd" />
+
+<img width="431" height="303" alt="valikko auki" src="https://github.com/user-attachments/assets/17e0eb59-af93-438e-b410-cd513c90e5fb" />
+
+<img width="782" height="479" alt="tila" src="https://github.com/user-attachments/assets/a5f3abda-d6be-4830-abf5-aa8039e132a2" />
+
+<img width="760" height="465" alt="tila kaukolainapyyntölistalla" src="https://github.com/user-attachments/assets/d2aca23b-a9cc-4720-80bd-1b9a9a32b820" />
+
+[39917](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39917) Display a prompt for status alias when completing a request if ILL_STATUS_ALIAS in use
 
 ### [40012](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40012) Standard form missing publisher for journal articles
 
