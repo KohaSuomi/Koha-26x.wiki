@@ -779,9 +779,13 @@ Tästä on avattu meillä [tiketti #118](https://github.com/KohaSuomi/Koha-26x/i
 
 [35267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35267) Clarify CSS options for Notices
 
-### [36114](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36114) Port default TRANSFERSLIP notice to Template Toolkit syntax
+### Viestipohjille tuki Template Toolkitille
 
-### [36127](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36127) Port default HOLDPLACED and HOLD_CHANGED notices to Template Toolkit syntax
+Seuraaville viestipohjille on lisätty tuki Template Toolkitille:
+
+[36114](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36114) Port default TRANSFERSLIP notice to Template Toolkit syntax
+
+[36127](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36127) Port default HOLDPLACED and HOLD_CHANGED notices to Template Toolkit syntax
 
 ## Paketointi
 
