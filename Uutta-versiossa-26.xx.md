@@ -735,7 +735,13 @@ Kenttään 857 eli ELEKTRONISEN ARKISTON SIJAINTI JA KÄYTTÖ sisältö on lisä
 
 [38096](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38096) Field 857 is not considered for display on XSLT files
 
-### [41000](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41000) Update label on record detail pages for 041$d – “Spoken language” to “Sung or spoken language”
+### Kielikoodin otsikoksi perustiedot-näytöllä "Laulettu tai puhuttu kieli"
+
+Perustiedot-näytöllä on muutettu kielikoodi-rivin otsikoksi _Laulettu tai puhuttu kieli / Sung or spoken language_.
+
+<img width="774" height="455" alt="laulettu tai puhuttu kieli" src="https://github.com/user-attachments/assets/e6efa9fc-92b6-4169-8750-a4ff58212d96" />
+
+[41000](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41000) Update label on record detail pages for 041$d – “Spoken language” to “Sung or spoken language”
 
 This enhancement updates the label on detail pages in the staff interface
 and OPAC for records with a 041$d (MARC21) – Language code of sung or spoken text.
