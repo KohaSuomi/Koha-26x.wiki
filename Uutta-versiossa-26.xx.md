@@ -717,13 +717,13 @@ Kaukolainapyynnön kirjastovalinnassa näytetään vain ne kirjastot, jotka on m
 
 ### [42267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42267) Update lists pages to use grid layout for forms
 
-### [39145](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39145) Differentiate between deleting or transferring public and shared lists
+En huomaa mitään uutta tai muuttunutta. Tarkista vielä nexteillä.
 
-This enhancement to the lists feature adds a new option to the ListOwnershipUponPatronDeletion system preference – “change owner of public lists, delete shared lists”.
+### ListOwnershipUponPatronDeletion-järjestelmäasetukseen lisätty uusi vaihtoehto 
 
-When the patron that created a list is deleted (and this option is set):
-– the owner of any public lists are changed (to the patron deleting the patron, or the patron set in ListOwnerDesignated), and
-– any shared lists are deleted.
+ListOwnershipUponPatronDeletion-järjestelmäasetukseen on lisätty uusi vaihtoehto _muuta julkisten listojen omistaja, poista jaetut_, kun poistetaan asiakasta, joka omistaa julkisia tai jaettuja listoja.
+
+[39145](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39145) Differentiate between deleting or transferring public and shared lists
 
 ## MARC-tietueet
 
