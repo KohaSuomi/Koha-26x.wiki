@@ -727,7 +727,13 @@ ListOwnershipUponPatronDeletion-järjestelmäasetukseen on lisätty uusi vaihtoe
 
 ## MARC-tietueet
 
-### [38096](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38096) Field 857 is not considered for display on XSLT files
+### Kentän 857 tiedot näkyville perustiedot-näytölle
+
+Kenttään 857 eli ELEKTRONISEN ARKISTON SIJAINTI JA KÄYTTÖ sisältö on lisätty näkyville perustiedot-näytölle.
+
+<img width="766" height="432" alt="arkistolinkit" src="https://github.com/user-attachments/assets/39474a6b-a0f6-400f-b9f7-461a5acd7873" />
+
+[38096](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38096) Field 857 is not considered for display on XSLT files
 
 ### [41000](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41000) Update label on record detail pages for 041$d – “Spoken language” to “Sung or spoken language”
 
