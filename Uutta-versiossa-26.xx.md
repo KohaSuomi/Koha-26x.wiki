@@ -815,6 +815,13 @@ A new system preference ‘ShowFirstIfDifferentThanPreferred’ toggles the abil
 
 This adjusts the way patron messages are displayed on a patron account, grouping messages together and labeling them based on whether they are internal staff notes or OPAC messages.
 
+### [43005](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=43005) Regression: Changing category from details page section doesn’t trigger expiration update
+
+UpdateExpiryDateOnCategoryChange
+UpdateMessagingPrefsOnCategoryChange 
+
+This fixes a regression where editing a patron’s record from the “Library use” section didn’t show the pop-up window if the patron category is changed (prompting to reset expiration date and messaging preferences to the patron category defaults).(Note: changing the patron category when editing a complete patron record was not affected, it was only not appearing when editing a patron record from the “Library use” section.)
+
 ## REST API
 
 ### [28701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28701) primary_contact_method not part of the REST API spec
