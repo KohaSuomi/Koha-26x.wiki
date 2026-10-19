@@ -797,7 +797,13 @@ A good example is making report templates that include JSON columns, like backgr
 
 ## Asiakkaat
 
-### [21555](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21555) Merging Patrons allows for all patrons to be selected
+### Asiakkaiden yhdistäminen estetty, kun asiakashaussa klikataan "Valitse kaikki"
+
+Asiakashaussa on estetty asiakastietojen yhdistäminen, kun käyttäjä klikkaa "Valitse kaikki" -nappulaa. Tällä estetään vahingossa kaikkien asiakastietojen yhdistäminen. _Yhdistä valitut asiakkaat_ -nappi muuttuu harmaaksi, kun _Valitse kaikki_ -nappia painetaan. Jos asiakastiedot valitaan yksitelleen, onnistuu edelleen useamman asiakastiedon yhdistäminen.
+
+<img width="1021" height="611" alt="Valitse kaikki" src="https://github.com/user-attachments/assets/d473d2b2-bcdc-4a3f-a744-ddebcc889fa5" />
+
+[21555](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21555) Merging Patrons allows for all patrons to be selected
 
 ### [30303](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30303) Add ability to select which values to retain when merging patrons
 
