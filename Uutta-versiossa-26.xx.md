@@ -743,16 +743,16 @@ Perustiedot-näytöllä on muutettu kielikoodi-rivin otsikoksi _Laulettu tai puh
 
 [41000](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41000) Update label on record detail pages for 041$d – “Spoken language” to “Sung or spoken language”
 
-This enhancement updates the label on detail pages in the staff interface
-and OPAC for records with a 041$d (MARC21) – Language code of sung or spoken text.
+### Varoitus väärän mittaisesta kiinteämittaisesta kentästä mentäessä muokkaamaan tietuetta
 
-It is now labelled as “Sung or spoken language”, instead of “Spoken language” –better matching the MARC21 definition.
+Kuvailuun on lisätty varoitus väärän mittaisesta kiinteämittaisesta kentästä, kun mennään muokkaamaan kuvailutietuetta.
 
-For music libraries, this also more accurately reflects the information for the record.
+<img width="508" height="131" alt="kuva" src="https://github.com/user-attachments/assets/4959bb77-0a5e-422a-99ae-4cdb59d83809" />
 
-### [40272](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40272) Add an alert for incorrect (MARC21) fixed-length control fields
+Väärän mittaisesta kentästä ei edelleenkään varoiteta tietuetta tallennettaessa, mutta jos käytössä on meidän oma Nalkutin-liitännäinen, se varoittaa väärän mittaisista kentistä.
 
-This proposal adds an alert when opening the MARC basic editor while a control field (005-008) has an incorrect length.
+[40272](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40272) Add an alert for incorrect (MARC21) fixed-length control fields
+
 
 ### [40284](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40284) MARC21: Adjust maxlength for 005, 006 and 007
 
