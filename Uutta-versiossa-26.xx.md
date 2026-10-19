@@ -805,11 +805,13 @@ Asiakashaussa on estetty asiakastietojen yhdistäminen, kun käyttäjä klikkaa 
 
 [21555](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21555) Merging Patrons allows for all patrons to be selected
 
-### [30303](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30303) Add ability to select which values to retain when merging patrons
+### Asiakkaita yhdistettäessä voi valita, mitä tietoja säilytetään poistettavasta asiakastiedosta
 
-This enhancement provides greater control over data preservation and streamlines the process of managing duplicate patron records.
+Asiakkaiden yhdistämiseen on lisätty mahdollisuus valita, mitä tietoja poistettavasta asiakkaasta säilytetään tiedot yhdistettäessä. Tiedot säilyvät, kun käyttäjä laittaa rastin _Kopioi arvo_ -ruutuun.
 
-When merging two patron records, users can now selectively copy fields to retain from the record being deleted (source) into the record being kept (destination).
+<img width="1287" height="598" alt="Kopioi arvo" src="https://github.com/user-attachments/assets/6e960bcc-266f-427e-b81c-38eaa3649c58" />
+
+[30303](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30303) Add ability to select which values to retain when merging patrons
 
 ### [40794](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40794) Add an id to the div containing payments tabs
 
