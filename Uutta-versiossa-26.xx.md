@@ -773,9 +773,11 @@ Näitä data-attribuutteja voi hyödyntää, kun tekee CSS-säätöjä.
 
 ## Ilmoitukset ja kuitit
 
-### [35267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35267) Clarify CSS options for Notices
+### Ilmoitusten CSS-määrityksien selkeyttäminen
 
-Clarify existing and add new CSS options for Notice Templates.
+Tästä on avattu meillä [tiketti #118](https://github.com/KohaSuomi/Koha-26x/issues/118)
+
+[35267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35267) Clarify CSS options for Notices
 
 ### [36114](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36114) Port default TRANSFERSLIP notice to Template Toolkit syntax
 
