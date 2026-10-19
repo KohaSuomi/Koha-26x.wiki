@@ -703,7 +703,15 @@ Lehti- ja Lehtiartikkeli-tyyppisen kaukolainapyynnön teostietoihin on lisätty 
 
 [40012](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40012) Standard form missing publisher for journal articles
 
-### [40075](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40075) ILL Standard form should only show libraries that are pickup_locations
+### Kaukolainapyynnön kirjastovalinnassa näytetään vain ne kirjastot, jotka on merkitty noutopaikoiksi
+
+Kaukolainapyynnön kirjastovalinnassa näytetään vain ne kirjastot, jotka on merkitty noutopaikaksi kirjaston tiedoissa.
+
+<img width="560" height="541" alt="Noutokirjasto-valinta" src="https://github.com/user-attachments/assets/d144137a-0c58-4f18-b0ce-ad96489ba396" />
+
+<img width="487" height="90" alt="Noutopaikka-asetus" src="https://github.com/user-attachments/assets/56e63f4a-8c43-45c1-b567-02ddb8fab4c2" />
+
+[40075](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40075) ILL Standard form should only show libraries that are pickup_locations
 
 ## Listat
 
