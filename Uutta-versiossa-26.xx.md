@@ -813,7 +813,11 @@ Asiakkaiden yhdistämiseen on lisätty mahdollisuus valita, mitä tietoja poiste
 
 [30303](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30303) Add ability to select which values to retain when merging patrons
 
-### [40794](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40794) Add an id to the div containing payments tabs
+### Asiakkaan Maksut-sivulle on lisätty id-attribuutti
+
+Asiakkaan Maksut-sivulle on lisätty id="account-tabs" -attribuutti välilehtien navigaatioille (Tapahtumat, Maksa maksuja, Luo maksu, Luo credit-maksu). Tämä mahdollistaa sivun helpomman muokkaamisen CSS:llä.
+
+[40794](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40794) Add an id to the div containing payments tabs
 
 An id=”account-tabs” attribute has been added to the account/payment tab navigation (Transactions, Make a payment, Create manual invoice, Create manual credit). This allows for easier customization and targeting with CSS/JS without conflicting with the global toptabs navigation.
 
