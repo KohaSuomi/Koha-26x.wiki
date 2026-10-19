@@ -753,12 +753,23 @@ Väärän mittaisesta kentästä ei edelleenkään varoiteta tietuetta tallennet
 
 [40272](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40272) Add an alert for incorrect (MARC21) fixed-length control fields
 
+[40284](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40284) MARC21: Adjust maxlength for 005, 006 and 007
 
-### [40284](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40284) MARC21: Adjust maxlength for 005, 006 and 007
+### Hakutuloslistalle on lisätty kansikuvan tietoihin data-attribuutit
 
-### [40482](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40482) bookcover/bookcoverimg class in search results show include more data-attributes for customization
+Hakutuloslistalle on lisätty kansikuvan tietoihin seuraavat data-attribuutit, vaikka nimekkeellä ei olisikaan kansikuvaa määritettynä.
 
-This enhancement adds data-attributes to the bookcover class in the OPAC and staff interface search results. This will make it easier to customization based on those attributes.
+* data-biblionumber
+* data-itemtype
+* data-itemtype_description
+* data-title
+* data-subtitle
+* data-author
+* data-isbn
+
+Näitä data-attribuutteja voi hyödyntää, kun tekee CSS-säätöjä.
+
+[40482](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40482) bookcover/bookcoverimg class in search results show include more data-attributes for customization
 
 ## Ilmoitukset ja kuitit
 
