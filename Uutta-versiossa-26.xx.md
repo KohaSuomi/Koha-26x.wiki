@@ -865,8 +865,11 @@ Jos TrackLastPatronActivityTriggers-järjestelmäasetuksessa on valittuna vaihto
 
 [33647](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33647) Display borrowers.lastseen in patron record
 
+### API noudattamaan PatronDuplicateMatchingAddFields-järjestelmäasetuksen määrityksiä
 
-### [40082](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40082) PatronDuplicateMatchingAddFields isn’t respected in the OPAC or the API
+PatronDuplicateMatchingAddFields-järjestelmäasetuksella määritetään, mitkä borrowers-taulun kentät tarkistetaan, kun tutkitaan, onko lisättävä asiakas jo ennestään tietokannassa. Nyt myös API noudattaa tätä järjestelmäasetusta.
+
+[40082](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40082) PatronDuplicateMatchingAddFields isn’t respected in the OPAC or the API
 
 ### [40245](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40245) Support option to display firstname in patron search results when different than preferred_name
 
