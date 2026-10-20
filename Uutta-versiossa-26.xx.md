@@ -819,13 +819,21 @@ Asiakkaan Maksut-sivulle on lisätty id="account-tabs" -attribuutti välilehtien
 
 [40794](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40794) Add an id to the div containing payments tabs
 
-An id=”account-tabs” attribute has been added to the account/payment tab navigation (Transactions, Make a payment, Create manual invoice, Create manual credit). This allows for easier customization and targeting with CSS/JS without conflicting with the global toptabs navigation.
+### Asiakkaiden yhdistämisestä lokimerkintä
 
-### [41954](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41954) Staff interface: Patron hold history table should show hyperhold/hold group information
+Asiakkaiden yhdistämisestä tulee nyt lokimerkintä, jos BorrowersLog-järjestelmäasetus on päällä.
 
-### [22632](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22632) Add logging of merged patrons
+Poistuvan asiakkaan tietoihin tulee Poista-merkintä
 
-This enhancement adds details of patron merges to the log viewer (when BorrowersLog is enabled).
+<img width="965" height="352" alt="Poistunut asiakas" src="https://github.com/user-attachments/assets/822bfe21-bda0-4180-9a02-43f15397824b" />
+
+Jäljelle jäävän asiakkaan tietoihin tulee Yhdistä-merkintä
+
+<img width="1338" height="343" alt="Jäljelle jäänyt asiakas" src="https://github.com/user-attachments/assets/343a8a0e-704a-4e40-ba8b-ace1dc5e9f83" />
+
+
+[22632](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22632) Add logging of merged patrons
+
 
 ### [26258](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26258) Circulation tabs inconsistent with counters
 
