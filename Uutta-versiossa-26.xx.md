@@ -835,16 +835,14 @@ Jäljelle jäävän asiakkaan tietoihin tulee Yhdistä-merkintä
 [22632](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22632) Add logging of merged patrons
 
 
-### [26258](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26258) Circulation tabs inconsistent with counters
+### Asiakkaan tiedoissa välilehtien sisällön laskureihin säätöjä
 
-This enhancement changes the markup, style, and behaviour of counters which are displayed on a patron’s check out and details tabs:
+Asiakkan Tiedot- ja Lainat-osiossa on osio, jonka eri välilehdillä näkyy esim. lainoja, varauksia, rajoituksia jne. Välilehden otsikon perässä on sulkeissa, kuinka monta lainaa/varausta/rajoitusta välilehdellä on. Laskurin taustavärejä on säädetty ja pääsääntöisesti numeron taustalla on vaaleansininen taustaväri. Rajoituksissa taustavärinä on punainen. Jos käytössä on Reklamaatiot-toiminto (Ilmoittaa palauttaneensa) näytetään kaksi numeroa: keskeneräiset ja valmiit. Laskurin taustaväri muuttuu oranssiksi, kun saavutetaan ClaimReturnedWarningThreshold-järjestelmäasetuksessa asetettu määrä reklamoituja lainoja.
 
-* A new style: the counter background has a light blue square with rounded corners
-* The claims tab:
-  * The order of the counters is now Unresolved claims / Resolved claims
-  * The background colour for the counter changes to orange when the value set in ClaimReturnedWarningThreshold is reached
-* The restrictions tab: the counter background color is red
-* The clubs tab: now only shows the number of clubs a patron is enrolled in (the count of available clubs is removed)
+<img width="829" height="164" alt="Välilehtien laskurit" src="https://github.com/user-attachments/assets/9fdee133-242d-4630-83d8-93570f6b2997" />
+
+
+[26258](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26258) Circulation tabs inconsistent with counters
 
 ### [30568](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30568) Make patron name fields more flexible
 
