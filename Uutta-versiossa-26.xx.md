@@ -837,20 +837,34 @@ Jäljelle jäävän asiakkaan tietoihin tulee Yhdistä-merkintä
 
 ### Asiakkaan tiedoissa välilehtien sisällön laskureihin säätöjä
 
-Asiakkan Tiedot- ja Lainat-osiossa on osio, jonka eri välilehdillä näkyy esim. lainoja, varauksia, rajoituksia jne. Välilehden otsikon perässä on sulkeissa, kuinka monta lainaa/varausta/rajoitusta välilehdellä on. Laskurin taustavärejä on säädetty ja pääsääntöisesti numeron taustalla on vaaleansininen taustaväri. Rajoituksissa taustavärinä on punainen. Jos käytössä on Reklamaatiot-toiminto (Ilmoittaa palauttaneensa) näytetään kaksi numeroa: keskeneräiset ja valmiit. Laskurin taustaväri muuttuu oranssiksi, kun saavutetaan ClaimReturnedWarningThreshold-järjestelmäasetuksessa asetettu määrä reklamoituja lainoja.
+Asiakkaan Tiedot- ja Lainat-osiossa on osio, jonka eri välilehdillä näkyy esim. lainoja, varauksia, rajoituksia jne. Välilehden otsikon perässä on sulkeissa, kuinka monta lainaa/varausta/rajoitusta välilehdellä on. Laskurin taustavärejä on säädetty ja pääsääntöisesti numeron taustalla on vaaleansininen taustaväri. Rajoituksissa taustavärinä on punainen. Jos käytössä on Reklamaatiot-toiminto (Ilmoittaa palauttaneensa) näytetään kaksi numeroa: keskeneräiset ja valmiit. Laskurin taustaväri muuttuu oranssiksi, kun saavutetaan ClaimReturnedWarningThreshold-järjestelmäasetuksessa asetettu määrä reklamoituja lainoja.
 
 <img width="829" height="164" alt="Välilehtien laskurit" src="https://github.com/user-attachments/assets/9fdee133-242d-4630-83d8-93570f6b2997" />
 
 
 [26258](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26258) Circulation tabs inconsistent with counters
 
-### [30568](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30568) Make patron name fields more flexible
+### KESKEN Asiakastyyppiä muutettaessa voimassaoloajan muuttuminen 
 
-### [32581](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32581) Update dateexpiry on categorycode change
+[32581](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32581) Update dateexpiry on categorycode change
 
-### [33647](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33647) Display borrowers.lastseen in patron record
+[43005](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=43005) Regression: Changing category from details page section doesn’t trigger expiration update
 
-If the system preference TrackLastPatronActivityTriggers has no triggers enabled, a patron’s ‘last seen’ date will be displayed in their patron record.
+UpdateExpiryDateOnCategoryChange
+UpdateMessagingPrefsOnCategoryChange 
+
+Tarkista, onko UpdateMessagingPrefsOnCategoryChange -asetusta meillä. Ei ehkä ole.
+
+This fixes a regression where editing a patron’s record from the “Library use” section didn’t show the pop-up window if the patron category is changed (prompting to reset expiration date and messaging preferences to the patron category defaults).(Note: changing the patron category when editing a complete patron record was not affected, it was only not appearing when editing a patron record from the “Library use” section.)
+
+### Asiakkaan tiedoissa näytetään asiakkaan viimeisin havaintoajankohta
+
+Jos TrackLastPatronActivityTriggers-järjestelmäasetuksessa on valittuna vaihtoehtoja (esim. kirjautuessa, lainatessa, palautettaessa, uusittaessa jne), näytetään asiakkaan tiedoissa Viimeksi nähty -arvo.
+
+<img width="326" height="467" alt="kuva" src="https://github.com/user-attachments/assets/54fee22f-dc26-43da-8461-4cab90068304" />
+
+[33647](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33647) Display borrowers.lastseen in patron record
+
 
 ### [40082](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40082) PatronDuplicateMatchingAddFields isn’t respected in the OPAC or the API
 
@@ -862,12 +876,6 @@ A new system preference ‘ShowFirstIfDifferentThanPreferred’ toggles the abil
 
 This adjusts the way patron messages are displayed on a patron account, grouping messages together and labeling them based on whether they are internal staff notes or OPAC messages.
 
-### [43005](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=43005) Regression: Changing category from details page section doesn’t trigger expiration update
-
-UpdateExpiryDateOnCategoryChange
-UpdateMessagingPrefsOnCategoryChange 
-
-This fixes a regression where editing a patron’s record from the “Library use” section didn’t show the pop-up window if the patron category is changed (prompting to reset expiration date and messaging preferences to the patron category defaults).(Note: changing the patron category when editing a complete patron record was not affected, it was only not appearing when editing a patron record from the “Library use” section.)
 
 ## REST API
 
