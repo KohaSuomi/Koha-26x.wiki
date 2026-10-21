@@ -923,7 +923,9 @@ REST APIin on lisätty endpoint, jonka avulla voi hakea tiedon käytössä oleva
 
 [38931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38931) Add endpoints for individual credits and debits
 
-### [39816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39816) Allow embedding days_late in baskets
+### days_late-arvon upotus tilauskorin tietojen hakutuloksiin
+
+[39816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39816) Allow embedding days_late in baskets
 
 This development adds the ability to embed information on late days on the basket objects retrieved from the API.
 
