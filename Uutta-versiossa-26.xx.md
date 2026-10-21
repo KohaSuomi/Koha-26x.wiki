@@ -882,7 +882,11 @@ Tämä voi helpottaa asiakkaan tunnistamista silloin, kun asiakkaan kutsumanimi 
 [40245](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40245) Support option to display firstname in patron search results when different than preferred_name
 
 
-### [40367](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40367) Improve display of messages on patron account
+### TARKISTA - Asiakkaalle lisättyjen viestien järjestelyä
+
+Tää näyttäisi olevan jo nyt näin.
+
+[40367](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40367) Improve display of messages on patron account
 
 This adjusts the way patron messages are displayed on a patron account, grouping messages together and labeling them based on whether they are internal staff notes or OPAC messages.
 
