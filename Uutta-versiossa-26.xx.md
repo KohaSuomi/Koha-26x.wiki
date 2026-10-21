@@ -911,11 +911,17 @@ REST APIin on lisätty endpoint, jonka avulla voi hakea tiedon käytössä oleva
 
 [41107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41107) Create an API endpoint to get Koha version
 
-### [41994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41994) REST API route to list system preferences
+### REST API-rajapintreitti järjestelmäasetusten listaamiseen
 
-### [42206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42206) Add REST endpoint GET /libraries/{library_id}/closed_dates
+[41994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41994) REST API route to list system preferences
 
-### [38931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38931) Add endpoints for individual credits and debits
+### REST-endpoint GET /libraries/{library_id}/closed_dates
+
+[42206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42206) Add REST endpoint GET /libraries/{library_id}/closed_dates
+
+### Endpointit
+
+[38931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38931) Add endpoints for individual credits and debits
 
 ### [39816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39816) Allow embedding days_late in baskets
 
