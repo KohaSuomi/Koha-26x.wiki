@@ -905,9 +905,11 @@ Lisätty API-rajapintareitti, jolla voi luoda tilauskoreja.
 
 [29668](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29668) Add API route to create a basket
 
-### [41107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41107) Create an API endpoint to get Koha version
+### Lisätty API-endpoint, jolla voi hakea tiedon Koha-versiosta
 
-This enhancement adds a new REST API endpoint to retrieve Koha version information. The returned version object includes the full version string (e.g., ‘25.06.00.029’) as well as its constituent parts: major version number, minor version number, release number, maintenance version number, and development version number (if applicable). This prepares the foundation for a future /status endpoint that will include all information displayed in the About page.
+REST APIin on lisätty endpoint, jonka avulla voi hakea tiedon käytössä olevasta Koha-versiosta. Se palauttaa täydellisen tiedon versiosta, esim. ‘25.06.00.029’ ja sen osat: pääversion numero, alaversion numero, julkaisunumeron, ylläpitoversion numero ja kehitysversion numero (jos olemassa). Tällä valmistellaan tulevaa /status-endpointia, jolla haetaan tiedot Tietoa Kohasta -sivulle.
+
+[41107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41107) Create an API endpoint to get Koha version
 
 ### [41994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41994) REST API route to list system preferences
 
