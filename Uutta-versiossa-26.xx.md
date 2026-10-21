@@ -919,7 +919,7 @@ REST APIin on lisätty endpoint, jonka avulla voi hakea tiedon käytössä oleva
 
 [42206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42206) Add REST endpoint GET /libraries/{library_id}/closed_dates
 
-### Endpointit
+### Endpointit yksittäisten debit- ja credit-maksurivien hakemiseen
 
 [38931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38931) Add endpoints for individual credits and debits
 
