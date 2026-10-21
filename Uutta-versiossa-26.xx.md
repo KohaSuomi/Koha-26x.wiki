@@ -871,9 +871,16 @@ PatronDuplicateMatchingAddFields-järjestelmäasetuksella määritetään, mitk�
 
 [40082](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40082) PatronDuplicateMatchingAddFields isn’t respected in the OPAC or the API
 
-### [40245](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40245) Support option to display firstname in patron search results when different than preferred_name
+### Uusi ShowPatronFirstnameIfDifferentThanPreferredname-järjestelmäasetus
 
-A new system preference ‘ShowFirstIfDifferentThanPreferred’ toggles the ability for a patron’s documented first name to be displayed alongside their Preferred name, when different, during patron search. This allows for library staff to easier identify and distinguish between patron record with similar names or when an ID does not match the patron’s preferred name.
+Uudella ShowPatronFirstnameIfDifferentThanPreferredname-järjestelmäasetuksella voi määrittää, näytetäänkö asiakkaan etunimi kutsumanimen lisäksi asiakkaita haettassa, kun se on eri kuin kutsumanimi. Etunimi näkyy hakasulkeissa nimen perässä hakutuloslistalla.
+
+Tämä voi helpottaa asiakkaan tunnistamista silloin, kun asiakkaan kutsumanimi ei vastaa henkilötodistuksessa näkyvää nimeä.
+
+<img width="591" height="347" alt="kuva" src="https://github.com/user-attachments/assets/4ac45b34-ba2a-4252-afa9-f4072b06be8f" />
+
+[40245](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40245) Support option to display firstname in patron search results when different than preferred_name
+
 
 ### [40367](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40367) Improve display of messages on patron account
 
