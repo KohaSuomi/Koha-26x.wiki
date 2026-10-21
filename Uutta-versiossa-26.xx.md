@@ -899,7 +899,11 @@ Kun aikanaan borrowers-tauluun lisättiin primary_contact_method-sarake, sitä e
 
 [28701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28701) primary_contact_method not part of the REST API spec
 
-### [29668](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29668) Add API route to create a basket
+### Lisätty API-rajapintareitti tilauskorien luomiseen
+
+Lisätty API-rajapintareitti, jolla voi luoda tilauskoreja.
+
+[29668](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29668) Add API route to create a basket
 
 ### [41107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41107) Create an API endpoint to get Koha version
 
