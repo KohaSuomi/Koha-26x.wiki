@@ -893,7 +893,11 @@ This adjusts the way patron messages are displayed on a patron account, grouping
 
 ## REST API
 
-### [28701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28701) primary_contact_method not part of the REST API spec
+### borrowers.primary_contact_method myös osaksi REST APIa
+
+Kun aikanaan borrowers-tauluun lisättiin primary_contact_method-sarake, sitä ei lisätty osaksi REST APIa. Nyt sekin on tehty.
+
+[28701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28701) primary_contact_method not part of the REST API spec
 
 ### [29668](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29668) Add API route to create a basket
 
