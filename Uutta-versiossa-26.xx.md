@@ -927,15 +927,14 @@ REST APIin on lisätty endpoint, jonka avulla voi hakea tiedon käytössä oleva
 
 [39816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39816) Allow embedding days_late in baskets
 
-This development adds the ability to embed information on late days on the basket objects retrieved from the API.
 
-### [39830](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39830) Add order claim object definition
+### Julkinen REST-endpoint Lisäsisällöille (additional_contents)
 
-### [39900](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39900) Add public REST endpoint for additional_contents
+TARKISTA: Koskeeko tämä oikeasti vain uutisia ja html-muokkauksia, vaikka muitakin additional_contenteja on olemassa
 
-A new public REST API endpoint has been added for retrieving additional contents (news items and HTML customisations) without authentication. This enables external applications and websites to access and display Koha news and custom content.
-
-Endpoint details:
+Uusi julkinen REST API -endoint lisäsisältöjen noutamiseen ilman autentikointia. Lisäsisältöjä ovat Uutiset, HTML-muokkaukset, Sivut, Tietuenäyttöjen mukautukset, OPACUserJS ja OPACUserCSS. Ulkopuoliset sovellukset ja verkkosivut voivat hakea endpointin kautta näytettäväksi Uutisia ja lisäsisältöjä.
+ 
+Endpointin tiedot:
 – Path: /api/v1/public/additional_contents
 – Method: GET
 – Authentication: None required (public endpoint)
@@ -944,20 +943,19 @@ Endpoint details:
 – lang: Filter by language code to retrieve content in a specific language
 – embed: Use translated_contents to include all available translationsKey features:
 
-* Public access: No authentication required, making it suitable for displaying library news on external websites
-* Multi-language support: Retrieve content in specific languages or fetch all translations at once using the translated_contents embed
-* Flexible filtering: Search and filter additional contents using standard API query parameters
-* Content types: Access both news items and HTML customisations through the same endpoint
+* Julkinen pääsy: Ei vaadi tunnistautumista, joten se soveltuu kirjaston uutisten esittämiseen ulkoisilla verkkosivustoilla.
+* Monikielisyystuki: Hae sisältöä tietyillä kielillä tai nouda kaikki käännökset kerralla käyttämällä `translated_contents`-upotusta.
+* Joustava suodatus: Hae ja suodata lisäsisältöä API:n vakioparametrien avulla.
+* Sisältötyypit: Käytä sekä uutisia että HTML-mukautuksia saman rajapintapisteen (endpoint) kautta.
 
-For developers:
 
-This endpoint follows the same patterns as other Koha public API endpoints. Use the lang parameter to retrieve content for a specific language, or use embed=translated_contents to get all available translations in a single request. This is particularly useful for multi-lingual library websites that need to display Koha news items.
+Esimerkkejä käyttötapauksista:
+– Kirjaston uutisten näyttäminen ulkoisella verkkosivustolla
+– OPAC-tiedotteiden integroiminen kirjastoportaaliin
+– Sellaisten mobiilisovellusten kehittäminen, jotka näyttävät kirjaston tiedotteita
+– Kirjastotietojen räätälöityjen näkymien luominen
 
-Example use cases:
-– Displaying library news on an external website
-– Integrating OPAC announcements into a library portal
-– Building mobile applications that show library notices
-– Creating custom displays of library information
+[39900](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39900) Add public REST endpoint for additional_contents
 
 ### [40176](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40176) Add maxLength to the item definition
 
