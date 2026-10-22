@@ -996,9 +996,13 @@ Tämä lisää mahdollisuuden asettaa SQL-raporttikyselyille enimmäissuoritusaj
 
 [39164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39164) Add max_statement_time to SQL report queries
 
-### [40896](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40896) Run report button should be disabled after click
+### Raportin ajaminen vahingossa useampaan kertaan estetty
 
-The “Run report” buttons in the guided reports interface are now disabled upon click and display a spinner icon, preventing accidental duplicate submissions that could overload the system. This improvement uses a new reusable throttled button component that automatically re-enables after a configurable timeout and correctly handles browser back-forward cache navigation. The component wraps icons in semantic containers for accessibility (aria-busy) and is designed to be reused across other parts of the staff interface.
+Aja raportti ja Päivitä ja aja SQL -nappuloita voi painaa vain kertaalleen. Nappulat muuttuvat epäaktiivisiksi ja niissä pyörii "spinneri", kunnes raportti on valmistunut. Tämä estää raportin ajamisen vahingossa useamman kerran ja järjestelmän ylikuormittamisen. 
+
+This improvement uses a new reusable throttled button component that automatically re-enables after a configurable timeout and correctly handles browser back-forward cache navigation. The component wraps icons in semantic containers for accessibility (aria-busy) and is designed to be reused across other parts of the staff interface.
+
+[40896](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40896) Run report button should be disabled after click
 
 ### [41918](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41918) Prevent users from running the same report multiple times concurrently
 
