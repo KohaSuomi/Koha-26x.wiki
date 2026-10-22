@@ -2,7 +2,7 @@
 
 manage_file_transports
 
-send_messages_to_borrowers - jaettu kahdeksi
+send_messages_to_borrowers - jaettu kahdeksi:
 send_messages_to_borrowers_email
 send_messages_to_borrowers_sms
 
@@ -14,7 +14,7 @@ alter_hold_targets
 
 records_restore
 
-delete_reports - jaettu kahdeksi
+delete_reports - jaettu kahdeksi:
 delete_all_reports
 delete_own_reports
 
