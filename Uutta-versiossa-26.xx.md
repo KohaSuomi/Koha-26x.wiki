@@ -971,20 +971,22 @@ Esimerkkejä käyttötapauksista:
 
 ### [40542](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40542) Add cancellation_reason to holds strings embed
 
-### [40550](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40550) Add /holds/cancellation_bulk endpoint
+### /holds/cancellation_bulk endpoint
 
-A new REST API endpoint /api/v1/holds/cancellation_bulk has been added to support cancelling multiple holds in a single request, with the cancellations processed as a background job.This endpoint accepts an array of hold IDs and optionally a cancellation reason, then queues a background job to process the cancellations asynchronously. This prevents timeouts and improves performance when cancelling large numbers of holds.Endpoint details:
+Uusi /holds/cancellation_bulk endpoint, jonka välityksellä voi poistaa kerralla ison määrän varauksia. Varaukset viedään taustatöihin.
+
 – Method: POST
 – Path: /api/v1/holds/cancellation_bulk
 – Parameters:
 – hold_ids (required): Array of hold IDs to cancel
 – cancellation_reason (optional): Reason for cancellation
-– Response: Returns a background job ID for tracking the cancellation progressFor developers:
+– Response: Returns a background job ID for tracking the cancellation progress
 
-This endpoint is used by the staff interface patron holds tables (Bug 40551) to handle bulk hold cancellations. The background job approach ensures reliable processing even when dealing with hundreds of holds, and allows the user interface to remain responsive.
-
-Required permissions:
+Vaadittavat käyttäjäoikeudet:
 – reserveforothers – Place and modify holds for patrons
+
+[40550](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40550) Add /holds/cancellation_bulk endpoint
+
 
 ## Raportit
 
