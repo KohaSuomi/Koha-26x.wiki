@@ -8,6 +8,17 @@ koha-conf.xml-tiedostoon on lisätty ainakin seuraavat uudet asetukset:
 * max_statement_time, jolla voi määrittää, kuinka kauan yksittäinen raportti voi ajautua ja se keskeytetään automaattisesti, jos aika täyttyy
 * total_running_reports_per_user_limit, jolla voi määrittää kuinka montaaa raporttia käyttäjä voi ajaa yhtäaikaisesti.
 
+Tiketti [Raporttien uudet koha-conf muuttujat #122](https://github.com/KohaSuomi/Koha-26x/issues/122)
+
+### Perl-moduulit
+
+Päivitetään seuraavat Perl-moduulit:
+- GD::Barcode::QRcode
+- PDF::Reuse
+- PDF::Reuse::Barcode
+
+Tiketti [Perl-moduulien päivitys #123](https://github.com/KohaSuomi/Koha-26x/issues/123)
+
 ## Versionvaihdon aloitus
 
 ### Cronit
