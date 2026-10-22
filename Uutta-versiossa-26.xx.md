@@ -1024,7 +1024,11 @@ Tulokset DataTables-muodossa
 
 [42190](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42190) Add datatables to reports
 
-### [42406](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42406) Create permission to allow user to delete only their own reports
+### Uusi käyttäjäoikeus, jolla sallitaan käyttäjän poistavan vain omia raporttejaan
+
+Uusi käyttäjäoikeus _delete_own_reports_, jolla voidaan rajoittaa käyttäjän poisto-oikeuden vain hänen omiin raportteihin.
+
+[42406](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42406) Create permission to allow user to delete only their own reports
 
 ### [23978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23978) Notes field in saved reports should allow for (scrubbed) HTML
 
