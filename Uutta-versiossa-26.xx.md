@@ -957,15 +957,17 @@ Esimerkkejä käyttötapauksista:
 
 [39900](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39900) Add public REST endpoint for additional_contents
 
-### [40176](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40176) Add maxLength to the item definition
+### Maksimipituuksia lisätty
 
-### [40177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40177) Add maxLength to the library definition
+[40176](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40176) Add maxLength to the item definition
 
-### [40178](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40178) Add maxLength to the patron definition
+[40177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40177) Add maxLength to the library definition
 
-### [40179](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40179) Add maxLength to the patron’s category definition
+[40178](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40178) Add maxLength to the patron definition
 
-### [40434](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40434) Add maxLength to the vendor definition
+[40179](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40179) Add maxLength to the patron’s category definition
+
+[40434](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40434) Add maxLength to the vendor definition
 
 ### [40542](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40542) Add cancellation_reason to holds strings embed
 
