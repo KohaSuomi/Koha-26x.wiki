@@ -2,6 +2,12 @@
 
 * Redusoidaan nextit tuotannosta
 
+### koha-conf.xml
+
+koha-conf.xml-tiedostoon on lisätty ainakin seuraavat uudet asetukset:
+* max_statement_time, jolla voi määrittää, kuinka kauan yksittäinen raportti voi ajautua ja se keskeytetään automaattisesti, jos aika täyttyy
+* total_running_reports_per_user_limit, jolla voi määrittää kuinka montaaa raporttia käyttäjä voi ajaa yhtäaikaisesti.
+
 ## Versionvaihdon aloitus
 
 ### Cronit
