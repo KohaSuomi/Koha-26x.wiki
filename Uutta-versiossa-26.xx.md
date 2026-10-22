@@ -1012,9 +1012,17 @@ koha-conf.xml-tiedostoon on lisätty uusi asetus total_running_reports_per_user_
 
 [41919](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41919) Limit number of current reports a single user can run simultaneously
 
-### [42190](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42190) Add datatables to reports
+### Tallennetun raportin tulosten muuntaminen DataTables-muotoon mahdolliseksi
 
-This enhancement allows report results to be viewed with the DataTables feature used elsewhere in Koha. DataTables allows sorting by any column in the results as well as dynamic filtering. Export options within the DataTables view include a new Copy option and export data respecting the user’s current sorting and filtering.
+Tallennettuihin raportteihin on lisätty ominaisuus, jolla raportin tulokset saa muutettua DataTables-muotoon, jolloin käyttäjä pystyy esim. järjestelemään tuloksia sarakkeen mukaan, hakemaan tuloksista, säätämään sarakkeita näkyville ja pois näkyviltä tai valita näytettävien rivien määrän ilman, että raportti ajetaan uudestaan. Myös muut Kohan normaalit taulukkotoiminnot ovat käytettävissä.
+
+Perinteinen näkymä
+<img width="1513" height="756" alt="perinteinen" src="https://github.com/user-attachments/assets/1d88ac55-0695-4bd3-90d3-986a8c4c2759" />
+
+Tulokset DataTables-muodossa
+<img width="1576" height="784" alt="datatables" src="https://github.com/user-attachments/assets/8882405b-ed09-46be-8098-764716c38a76" />
+
+[42190](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42190) Add datatables to reports
 
 ### [42406](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42406) Create permission to allow user to delete only their own reports
 
