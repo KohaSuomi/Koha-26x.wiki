@@ -21,6 +21,7 @@ koha-conf.xml-tiedostoon on lisätty ainakin seuraavat uudet asetukset:
 ## Tehdään seuraavat muutokset versionvaihdon yhteydessä
 
 * Tarkistetaan onko moduulien toiminnallisuutta siirretty käyttämään Vue:a. Luodaan tarvittaessa näille avaukset Apachen-asetuksiin.
+* Sarake sub_location nimetään uudestaan sublocationiksi. Vaihto tehdään automaattisesti kantojen päivityksen yhteydessä. Raportit on korjattava jälkikäteen käsin.
 
 ## Tehdään seuraavat muutokset versionvaihdon jälkeen
 
