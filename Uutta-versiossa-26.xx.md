@@ -990,11 +990,11 @@ Vaadittavat käyttäjäoikeudet:
 
 ## Raportit
 
-### [39043](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39043) Style improvement to guided reports controls
+### Raporttien suoritusajalle voi määrittää maksimiajan
 
-### [39164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39164) Add max_statement_time to SQL report queries
+Tämä lisää mahdollisuuden asettaa SQL-raporttikyselyille enimmäissuoritusajan sekunneissa. Tätä rajaa pidempään kestävät raportit keskeytetään automaattisesti. Asetus määritetään koha-conf.xml-tiedostossa asettamalla parametri report_sql_max_statement_time_seconds. Oletusarvoisesti toiminto on pois päältä.
 
-This patchset adds the abilty to set a maximum execution time in seconds for SQL report queries. Reports exceeding this limit will be automatically terminated. This is configured in the koha-conf.xml file by setting the report_sql_max_statement_time_seconds parameter. By default this is turned off.
+[39164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39164) Add max_statement_time to SQL report queries
 
 ### [40896](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40896) Run report button should be disabled after click
 
