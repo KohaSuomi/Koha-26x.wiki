@@ -1017,10 +1017,10 @@ koha-conf.xml-tiedostoon on lisätty uusi asetus total_running_reports_per_user_
 Tallennettuihin raportteihin on lisätty ominaisuus, jolla raportin tulokset saa muutettua DataTables-muotoon, jolloin käyttäjä pystyy esim. järjestelemään tuloksia sarakkeen mukaan, hakemaan tuloksista, säätämään sarakkeita näkyville ja pois näkyviltä tai valita näytettävien rivien määrän ilman, että raportti ajetaan uudestaan. Myös muut Kohan normaalit taulukkotoiminnot ovat käytettävissä.
 
 Perinteinen näkymä
-<img width="1513" height="756" alt="perinteinen" src="https://github.com/user-attachments/assets/1d88ac55-0695-4bd3-90d3-986a8c4c2759" />
+<img width="1513" height="656" alt="perinteinen" src="https://github.com/user-attachments/assets/1d88ac55-0695-4bd3-90d3-986a8c4c2759" />
 
 Tulokset DataTables-muodossa
-<img width="1576" height="784" alt="datatables" src="https://github.com/user-attachments/assets/8882405b-ed09-46be-8098-764716c38a76" />
+<img width="1576" height="684" alt="datatables" src="https://github.com/user-attachments/assets/8882405b-ed09-46be-8098-764716c38a76" />
 
 [42190](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42190) Add datatables to reports
 
