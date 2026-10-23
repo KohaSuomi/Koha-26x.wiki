@@ -1073,7 +1073,13 @@ We added a new syspref “ElasticsearchEnableZebraQueue”. If disabled, no data
 
 But if your workflows require changed biblio/auths to show up in the zebraqueue table, set the syspref to “enable”. When upgrading, the old behavior will be kept, i.e. the syspref is set to “enable”. New installations will default to “disable”.
 
-### [22639](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22639) Ability to export Elasticsearch mappings and facets settings
+### Elasticsearchin mäppäykset mahdollista viedä YAML-tiedostoksi
+
+Hakukoneen asetuksissa (Elasticsearch) on mahdollista viedä mäppäykset YAML-tiedostoksi. Se onnistuu Hakukentät-, Nimeketietueet- ja Auktoriteeti-välilehtien alareunasta Tallennus-napin vierestä:
+
+<img width="672" height="422" alt="mäppäysten vienti" src="https://github.com/user-attachments/assets/f9699c67-b257-4afa-a86e-a12c8566ef01" />
+
+[22639](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22639) Ability to export Elasticsearch mappings and facets settings
 
 This enhancement adds an ‘Export mappings’ button to the Elasticsearch mappings configuration page to download the current search field mappings as YAML.
 
