@@ -1063,13 +1063,11 @@ SIP2-tilien määrityksessä on mahdollista määrittää, lähetetäänkö AO-k
 
 ## Haku
 
-### [36920](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36920) Greater/less than search option on item search page to Barcode-drop-down menu
+### Uusi järjestelmäasetus ElasticsearchEnableZebraQueue
 
-This enhancement adds greater than and less than search options on item search page field drop-down menu. With them staff can search e.g. items which have release year starting from specific year.
+TARKISTA: Mitä tähän asetukseen kannattaa meillä laittaa?
 
-**Meillä on tähän oma toteutus** - tiputettavissa?
-
-### [21820](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21820) Zebraqueue should not be added to when only Elasticsearch is used
+[21820](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=21820) Zebraqueue should not be added to when only Elasticsearch is used
 
 We added a new syspref “ElasticsearchEnableZebraQueue”. If disabled, no data will be written to the zebraqueue table, because usually when using Elasicsearch you don’t need to also run Zebra.
 
