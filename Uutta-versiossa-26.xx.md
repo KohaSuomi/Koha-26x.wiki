@@ -1075,7 +1075,7 @@ But if your workflows require changed biblio/auths to show up in the zebraqueue 
 
 ### Elasticsearchin mäppäykset mahdollista viedä YAML-tiedostoksi
 
-Hakukoneen asetuksissa (Elasticsearch) on mahdollista viedä mäppäykset YAML-tiedostoksi. Se onnistuu Hakukentät-, Nimeketietueet- ja Auktoriteeti-välilehtien alareunasta Tallennus-napin vierestä:
+Hakukoneen asetuksissa (Elasticsearch) on mahdollista viedä mäppäykset YAML-tiedostoksi. Se onnistuu Hakukentät-, Nimeketietueet- ja Auktoriteeti-välilehtien alareunasta Nollaa määritykset -napin vierestä:
 
 <img width="672" height="422" alt="mäppäysten vienti" src="https://github.com/user-attachments/assets/f9699c67-b257-4afa-a86e-a12c8566ef01" />
 
