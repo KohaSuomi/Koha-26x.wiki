@@ -1037,9 +1037,9 @@ Vanha delete_reports-käyttäjäoikeus on jaettu kahdeksi oikeudeksi: delete_own
 Tallennettujen raporttien huomautus-kenttään sallitaan valittujen html-tägien käyttö. 
 
 Tekoälyn mukaan HTML-koodiin jätetään yleensä vain muotoiluun ja perusrakenteeseen liittyvät vaarattomat elementit:
-• Tekstin muotoilu: <b>, <i>, <strong>, <em>, <p>, <br>, <h1>–<h6>.
-• Listat: <ul>, <ol>, <li>.
-• Linkit ja kuvat: <a> (usein vain href-attribuutilla) ja <img> (usein vain src- ja alt-attribuuteilla), jos ne viittaavat turvallisiin osoitteisiin.
+• Tekstin muotoilu: ```<b>, <i>, <strong>, <em>, <p>, <br>, <h1>–<h6>```
+• Listat: ```<ul>, <ol>, <li>```
+• Linkit ja kuvat:``` <a> (usein vain href-attribuutilla) ja <img>(usein vain src- ja alt-attribuuteilla), jos ne viittaavat turvallisiin osoitteisiin.```
 
 [23978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23978) Notes field in saved reports should allow for (scrubbed) HTML
 
