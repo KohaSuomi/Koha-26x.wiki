@@ -1053,28 +1053,13 @@ Server params and listeners are intentionally not included in this work and must
 
 [37893](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37893) Migrate some SIP configuration into the staff interface
 
-### [41980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41980) SIP codes in the new SIP Config UI could have better descriptions
-
-This enhancement improves the descriptions and tooltips for several SIP2 account form fields:
-– Allow and hide fields: instead of just codes (such as CQ),
-most codes now include a description
-(such as CQ – Valid Patron Password)
-– Improved tooltips for these fields:
-. CR item field
-. CT always send
-. CV always send 00 on success
-. CV triggers alert
-– Adds tooltips in the template section for the
-AE, AV, and DA field templates
-
 
 ### Mahdollisuus lähettää asiakkaan kotikirjasto AO-kentässä
 
-SIP2-tilien määrityksessä on mahdollista määrittää, lähetetäänö AO-kentässä asiakkaan kotikirjastotieto.
+SIP2-tilien määrityksessä on mahdollista määrittää, lähetetäänkö AO-kentässä asiakkaan kotikirjastotieto.
 
 [41311](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41311) Add ability for SIP to send patron home library ( branchcode ) in AO field
 
-### [41383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41383) SIP2 server does not search patrons by unique patron attributes (alternate IDs unusable in SIP2)
 
 ## Haku
 
