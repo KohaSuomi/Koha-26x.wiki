@@ -1028,11 +1028,20 @@ Tulokset DataTables-muodossa
 
 Uusi käyttäjäoikeus _delete_own_reports_, jolla voidaan rajoittaa käyttäjän poisto-oikeuden vain hänen omiin raportteihin.
 
+Vanha delete_reports-käyttäjäoikeus on jaettu kahdeksi oikeudeksi: delete_own_reports ja delete_all_reports
+
 [42406](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42406) Create permission to allow user to delete only their own reports
 
-### [23978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23978) Notes field in saved reports should allow for (scrubbed) HTML
+### Tallennettujen raporttien huomautus-kenttään sallitaan valittujen html-tägien käyttö
 
-This enhancement to the notes field for saved SQL reports now allows the use of selected HTML in the field.
+Tallennettujen raporttien huomautus-kenttään sallitaan valittujen html-tägien käyttö. 
+
+Tekoälyn mukaan HTML-koodiin jätetään yleensä vain muotoiluun ja perusrakenteeseen liittyvät vaarattomat elementit:
+• Tekstin muotoilu: <b>, <i>, <strong>, <em>, <p>, <br>, <h1>–<h6>.
+• Listat: <ul>, <ol>, <li>.
+• Linkit ja kuvat: <a> (usein vain href-attribuutilla) ja <img> (usein vain src- ja alt-attribuuteilla), jos ne viittaavat turvallisiin osoitteisiin.
+
+[23978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23978) Notes field in saved reports should allow for (scrubbed) HTML
 
 ## SIP2
 
