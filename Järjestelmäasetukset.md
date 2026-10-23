@@ -11,7 +11,7 @@
 * EdifactLSL
 * ElasticsearchBoostFieldMatchAmount
 * ElasticsearchEnableZebraQueue
-  * MITÄ TÄHÄN KANNATTAA VALITA?
+  * [MITÄ TÄHÄN KANNATTAA VALITA?](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-j%C3%A4rjestelm%C3%A4asetus-elasticsearchenablezebraqueue)
 * ElasticsearchEscapeCharacters
 * EmailNoticeCSS
 * EmailNoticeStylesheet
