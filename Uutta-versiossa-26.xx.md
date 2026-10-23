@@ -1045,6 +1045,29 @@ Tekoälyn mukaan HTML-koodiin jätetään yleensä vain muotoiluun ja perusraken
 
 ## SIP2
 
+### SIP2-tunnusten ylläpito virkailijaliittymään
+
+Virkailijaliittymään on lisätty uusi toiminnallisuus, jolla voi määrittää SIP-palvelimelle määritettävät SIP2-tunnukset, instituutiot ja järjestelmäasetusten ohitukset. Tehdyt muutokset tulevat voimaan samantien ilman SIP-palvelimen uudelleenkäynnistämistä.
+
+Server params and listeners are intentionally not included in this work and must still be configured in the SIPConfig.xml file.
+
+[37893](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37893) Migrate some SIP configuration into the staff interface
+
+### [41980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41980) SIP codes in the new SIP Config UI could have better descriptions
+
+This enhancement improves the descriptions and tooltips for several SIP2 account form fields:
+– Allow and hide fields: instead of just codes (such as CQ),
+most codes now include a description
+(such as CQ – Valid Patron Password)
+– Improved tooltips for these fields:
+. CR item field
+. CT always send
+. CV always send 00 on success
+. CV triggers alert
+– Adds tooltips in the template section for the
+AE, AV, and DA field templates
+
+
 ### Mahdollisuus lähettää asiakkaan kotikirjasto AO-kentässä
 
 SIP2-tilien määrityksessä on mahdollista määrittää, lähetetäänö AO-kentässä asiakkaan kotikirjastotieto.
@@ -1185,25 +1208,6 @@ This enhancement improves the item-template-toolbar in Koha, adding some classes
 
 ### [28495](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28495) Add hint about whitespace usage upon library creation
 
-### [41980](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41980) SIP codes in the new SIP Config UI could have better descriptions
-
-This enhancement improves the descriptions and tooltips for several SIP2 account form fields:
-– Allow and hide fields: instead of just codes (such as CQ),
-most codes now include a description
-(such as CQ – Valid Patron Password)
-– Improved tooltips for these fields:
-. CR item field
-. CT always send
-. CV always send 00 on success
-. CV triggers alert
-– Adds tooltips in the template section for the
-AE, AV, and DA field templates
-
-### [37893](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37893) Migrate some SIP configuration into the staff interface
-
-This update introduces a new SIP2 module that allows staff members with the new sip2 permission to manage SIP2 institutions, accounts, and system preference overrides directly in the UI. When upgrading to 25.11, the relevant SIPConfig.xml settings are automatically migrated into the database. These settings can then be edited in the UI, and the SIP server will pick up any changes immediately without needing a restart. This makes configuring SIP2 easier, removing the need for server access to edit XML files or restart the SIP server for these settings.
-
-Server params and listeners are intentionally not included in this work and must still be configured in the SIPConfig.xml file.
 
 ### [39824](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39824) Add a direct link to default framework in MARC bibliographic frameworks page
 
