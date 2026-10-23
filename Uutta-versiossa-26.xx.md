@@ -1037,15 +1037,19 @@ Vanha delete_reports-käyttäjäoikeus on jaettu kahdeksi oikeudeksi: delete_own
 Tallennettujen raporttien huomautus-kenttään sallitaan valittujen html-tägien käyttö. 
 
 Tekoälyn mukaan HTML-koodiin jätetään yleensä vain muotoiluun ja perusrakenteeseen liittyvät vaarattomat elementit:
-• Tekstin muotoilu: ```<b>, <i>, <strong>, <em>, <p>, <br>, <h1>–<h6>```
-• Listat: ```<ul>, <ol>, <li>```
-• Linkit ja kuvat:``` <a> (usein vain href-attribuutilla) ja <img>(usein vain src- ja alt-attribuuteilla), jos ne viittaavat turvallisiin osoitteisiin.```
+* Tekstin muotoilu: ```<b>, <i>, <strong>, <em>, <p>, <br>, <h1>–<h6>```
+* Listat: ```<ul>, <ol>, <li>```
+* Linkit ja kuvat:``` <a> (usein vain href-attribuutilla) ja <img>(usein vain src- ja alt-attribuuteilla), jos ne viittaavat turvallisiin osoitteisiin.```
 
 [23978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23978) Notes field in saved reports should allow for (scrubbed) HTML
 
 ## SIP2
 
-### [41311](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41311) Add ability for SIP to send patron home library ( branchcode ) in AO field
+### Mahdollisuus lähettää asiakkaan kotikirjasto AO-kentässä
+
+SIP2-tilien määrityksessä on mahdollista määrittää, lähetetäänö AO-kentässä asiakkaan kotikirjastotieto.
+
+[41311](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41311) Add ability for SIP to send patron home library ( branchcode ) in AO field
 
 ### [41383](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41383) SIP2 server does not search patrons by unique patron attributes (alternate IDs unusable in SIP2)
 
