@@ -1110,15 +1110,15 @@ Aiemmin auktoriteettien yhdistäminen tai päivittäminen aiheutti yhden taustat
 
 [40577](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40577) Bulk update Elasticsearch index for bibliographic records after authority change
 
-### [42107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42107) Add score to staff search results
-
-### [33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
-
-### [36947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36947) Sort Elasticsearch/Zebra facets according to configurable locale instead of using Perl’s stringwise/bytewise sort
-
 ## Kausijulkaisut
 
-### [38009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38009) Add a generate next button in serials receive page
+### Kausijulkaisujen vastaanotto -sivulle lisätty Luo seuraava -nappi
+
+Kausijulkaisujen vastaanotto -sivulle on lisätty Luo seuraava -nappi. Se on vastaava kuin mitä aiemmin on lisätty Numerohistoria-sivulle.
+
+<img width="1191" height="340" alt="kuva" src="https://github.com/user-attachments/assets/9fd3911c-e9d4-4e95-829d-f6c69805daec" />
+
+[38009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38009) Add a generate next button in serials receive page
 
 This enhancement adds a “Generate next” button to the receive page for a serial, similar to the one on the serial collection page (Serials > [subscription page] > Receive).
 
