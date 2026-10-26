@@ -1090,11 +1090,13 @@ Nämä ei tule automaattisesti meille mukaan. Osa näistä (440$a, 830$n$p) on j
 
 [36849](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36849) Add more tags to Elasticsearch mapping for title, title as phrase
 
-### [36853](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36853) Enhance Elasticsearch Notes/Comments MARC21 index mappings
+### Uusia kenttiä note-indeksiin
 
-This enhancement adds these note subfields to the Notes/Comments index for new installations using Elasticsearch: 501$a, 503$a, 504$a, 508$a, 511$a, 521$a, 538$a, and 547$a. This makes them notes findable in the staff interface and OPAC, and in the advanced search for when the Notes/Comments option is selected.
+Note-indeksiin on lisätty uusia kenttiä: 501$a, 503$a, 504$a, 508$a, 511$a, 521$a, 538$a, ja 547$a
 
-Note: Existing installations will need to either manually add these, or reset the mappings.
+Nämä eivät tule automaattisesti meille mukana indeksiin.
+
+[36853](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36853) Enhance Elasticsearch Notes/Comments MARC21 index mappings
 
 ### [37099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37099) Add uniform title fields to the title and subject Elasticsearch index mappings
 
