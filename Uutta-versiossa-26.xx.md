@@ -1120,11 +1120,21 @@ Kausijulkaisujen vastaanotto -sivulle on lisätty Luo seuraava -nappi. Se on vas
 
 [38009](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38009) Add a generate next button in serials receive page
 
-This enhancement adds a “Generate next” button to the receive page for a serial, similar to the one on the serial collection page (Serials > [subscription page] > Receive).
+### Kausijulkaisutilauksen tietoihin uusi valinta sille, laitetaanko seuraavalle vastaanotettavalle numerolle valmiksi rasti
 
-### [38061](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38061) Serials collection table improvements
+Kausijulkaisutilauksen tietoihin on lisätty uusi valinta sille, laitetaanko seuraavalle vastaanotettavalle numerolle valmiiksi rasti Numerohistoria-sivun taulukossa.
 
-This introduces for each new and existing subscription a field named “Pre-select issues in the collections table”
+Kausijulkaisutiilausta muokatessa tai lisätessä on ensimmäisellä sivulla alimmaisena uusi vaihtoehto _Esivalitse numerot kokoelmat-taulukossa_:
+
+<img width="1276" height="1017" alt="esivalitse" src="https://github.com/user-attachments/assets/04b1b87f-9027-4b88-8fb9-4beab1e2b072" />
+
+Jos ylläolevaan asetukseen laittaa valinnan, tulee Numerohistoria-sivulla automaattisesti valinta seuraavalle vastaanotettavalle numerolle Muokkaa-sarakkeeseen:
+
+<img width="1586" height="542" alt="kuva" src="https://github.com/user-attachments/assets/d23a9466-9dfe-46fb-ae52-53ed019faa6d" />
+
+Valinta ei tule automaattisesti päälle nykyisiin kausijulkaisutilauksiin.
+
+[38061](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38061) Serials collection table improvements
 
 ### [37115](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37115) Add the option to delete linked serials when deleting items
 
