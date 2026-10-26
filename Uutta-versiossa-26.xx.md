@@ -1145,11 +1145,24 @@ Kun muokkaa kausijulkausutilaukseen liittyvää nidettä ehdotetaan tallennuksen
 
 Jos valitsee, että muokataan myös kausijulkaisunumeroa, siirtyy Koha kyseiseen kausijulkaisutilaukseen vastaanottosivulle, jossa voi valita sen jälkeen _Muokkaa nidettä_.
 
-<img width="1277" height="326" alt="kausijulkaisunumeron muokkaaminen" src="https://github.com/user-attachments/assets/be568e78-0a12-4943-9981-97301e17e978" />
+<img width="1277" height="226" alt="kausijulkaisunumeron muokkaaminen" src="https://github.com/user-attachments/assets/be568e78-0a12-4943-9981-97301e17e978" />
 
 [37116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37116) Add the option to edit linked serials when editing items
 
-### [40070](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40070) Make appending published date to serial enumeration optional on detail pages
+### Uusi järjestelmäasetus DisplayPublishedDate, jolla voi määrittää näytetäänkö Kokoelmat-taulukossa niteen vastaanottopäivä vai ei
+
+Uudella DisplayPublishedDate-järjestelmäasetuksella voi määrittää, näytetäänkö Perustiedot-sivulla Kokoelmat-taulukossa kausijulkaisuniteen vastaanottopäivä vai ei.
+
+Asetus ei päällä:
+
+<img width="1021" height="474" alt="päivämäärät ei näkyvillä" src="https://github.com/user-attachments/assets/1e9ab642-bcce-4524-a0e7-59661f92a5f2" />
+
+Asetus päällä: 
+
+<img width="1028" height="511" alt="päivämäärät näkyvillä" src="https://github.com/user-attachments/assets/9a087fe7-59cb-4171-ad78-9f8332ff0e66" />
+
+
+[40070](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40070) Make appending published date to serial enumeration optional on detail pages
 
 Enhancement: A new system preference, DisplayPublishedDate, has been added to control whether the published date is shown after the volume/numbering information in holdings tables. When enabled, the date will appear in parentheses in both the OPAC and staff interface (Serial/Enumeration and Vol info columns). When disabled, the date is hidden.
 
