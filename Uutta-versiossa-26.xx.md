@@ -1081,17 +1081,14 @@ Hakukoneen asetuksissa (Elasticsearch) on mahdollista viedä mäppäykset YAML-t
 
 [22639](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=22639) Ability to export Elasticsearch mappings and facets settings
 
-This enhancement adds an ‘Export mappings’ button to the Elasticsearch mappings configuration page to download the current search field mappings as YAML.
 
-### [36550](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36550) koha-elasticsearch commit default should be configurable
+### title-indeksiin lisää kenttiä
 
-You can now set custom defaults for koha-elasticsearch in /etc/default/koha-common. You can still override the defaults using the command line.
+title-indeksiin on lisätty lisää kenttiä mukaan: 440$a, 600$t, 800$t, 810$t, 830$n$p
 
-### [36849](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36849) Add more tags to Elasticsearch mapping for title, title as phrase
+Nämä ei tule automaattisesti meille mukaan. Osa näistä (440$a, 830$n$p) on jo title-series-indeksissä. 600$t, 800$t, 810$t ovat name-and-title -indeksissä.
 
-This enhancement adds these fields to the ‘title’ index for new installations using Elasticsearch: 440$a, 600$t, 800$t, 810$t, 830$n$p. This makes records with information in these fields findable in the staff interface and OPAC, and in the advanced search, when using the ‘Title’ and ‘Title as phrase’ options.
-
-Note: Existing installations will need to either manually add these, or reset the mappings.
+[36849](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36849) Add more tags to Elasticsearch mapping for title, title as phrase
 
 ### [36853](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36853) Enhance Elasticsearch Notes/Comments MARC21 index mappings
 
