@@ -1098,11 +1098,11 @@ Nämä eivät tule automaattisesti meille mukana indeksiin.
 
 [36853](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36853) Enhance Elasticsearch Notes/Comments MARC21 index mappings
 
-### [37099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37099) Add uniform title fields to the title and subject Elasticsearch index mappings
+### subject-indeksiin mukaan 630$a
 
-This enhancement adds the 630$a field to the ‘subject (Topics)’ search field index for new installations using Elasticsearch.
+subject-indeksiin on lisätty kenttä 630$a. Meiltä tämä jo löytyykin.
 
-Note: Existing installations will need to either manually add the mapping, or reset their mappings.
+[37099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37099) Add uniform title fields to the title and subject Elasticsearch index mappings
 
 ### [40577](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40577) Bulk update Elasticsearch index for bibliographic records after authority change
 
