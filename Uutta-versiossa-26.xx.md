@@ -1136,9 +1136,18 @@ Valinta ei tule automaattisesti päälle nykyisiin kausijulkaisutilauksiin.
 
 [38061](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38061) Serials collection table improvements
 
-### [37115](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37115) Add the option to delete linked serials when deleting items
 
-### [37116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37116) Add the option to edit linked serials when editing items
+### Kun muokkaa kausijulkausutilaukseen liittyvää nidettä ehdotetaan tallennuksen yhteydessä myös kausijulkaisunumeron muokkaamista
+
+Kun muokkaa kausijulkausutilaukseen liittyvää nidettä ehdotetaan tallennuksen yhteydessä myös kausijulkaisunumeron muokkaamista.
+
+<img width="547" height="244" alt="kausijulkaisutilaukseen liittyvä numero" src="https://github.com/user-attachments/assets/c8d94c14-66cb-4d49-af99-256073757fbc" />
+
+Jos valitsee, että muokataan myös kausijulkaisunumeroa, siirtyy Koha kyseiseen kausijulkaisutilaukseen vastaanottosivulle, jossa voi valita sen jälkeen _Muokkaa nidettä_.
+
+<img width="1277" height="326" alt="kausijulkaisunumeron muokkaaminen" src="https://github.com/user-attachments/assets/be568e78-0a12-4943-9981-97301e17e978" />
+
+[37116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37116) Add the option to edit linked serials when editing items
 
 ### [40070](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40070) Make appending published date to serial enumeration optional on detail pages
 
