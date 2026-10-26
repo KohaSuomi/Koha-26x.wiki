@@ -1104,9 +1104,11 @@ subject-indeksiin on lisätty kenttä 630$a. Meiltä tämä jo löytyykin.
 
 [37099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37099) Add uniform title fields to the title and subject Elasticsearch index mappings
 
-### [40577](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40577) Bulk update Elasticsearch index for bibliographic records after authority change
+### Auktoriteettien yhdistäminen tai päivittäminen aiheuttaa jatkossa yhden indeksoinnin taustatyön
 
-When merging (or updating) authorities, the Elasticsearch indexing of the linked biblios now will happen in one background job per authority instead of one background job per biblio. So an authority that is used in 100 biblios will now trigger one indexing background job with 100 biblio items instead of 100 background jobs with 1 biblio item each.
+Aiemmin auktoriteettien yhdistäminen tai päivittäminen aiheutti yhden taustatyön per nimeke, mutta nyt se aiheuttaa yhden taustatyön, joka sisältää kaikki yhdistämisessä/muokkauksessa mukana olleet tietueet.
+
+[40577](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40577) Bulk update Elasticsearch index for bibliographic records after authority change
 
 ### [42107](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42107) Add score to staff search results
 
