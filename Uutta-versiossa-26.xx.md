@@ -1155,16 +1155,14 @@ Uudella DisplayPublishedDate-järjestelmäasetuksella voi määrittää, näytet
 
 Asetus ei päällä:
 
-<img width="1021" height="474" alt="päivämäärät ei näkyvillä" src="https://github.com/user-attachments/assets/1e9ab642-bcce-4524-a0e7-59661f92a5f2" />
+<img width="1021" height="374" alt="päivämäärät ei näkyvillä" src="https://github.com/user-attachments/assets/1e9ab642-bcce-4524-a0e7-59661f92a5f2" />
 
 Asetus päällä: 
 
-<img width="1028" height="511" alt="päivämäärät näkyvillä" src="https://github.com/user-attachments/assets/9a087fe7-59cb-4171-ad78-9f8332ff0e66" />
+<img width="1028" height="411" alt="päivämäärät näkyvillä" src="https://github.com/user-attachments/assets/9a087fe7-59cb-4171-ad78-9f8332ff0e66" />
 
 
 [40070](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40070) Make appending published date to serial enumeration optional on detail pages
-
-Enhancement: A new system preference, DisplayPublishedDate, has been added to control whether the published date is shown after the volume/numbering information in holdings tables. When enabled, the date will appear in parentheses in both the OPAC and staff interface (Serial/Enumeration and Vol info columns). When disabled, the date is hidden.
 
 ## Virkailijaliittymä
 
