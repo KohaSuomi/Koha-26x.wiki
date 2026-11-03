@@ -14,3 +14,11 @@ body#catalog_results.catalog img { max-width: 90%; }
 body#catalog_results.catalog div.no-image {display: none;}
 body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
 ```
+
+## Ei enää tarpeen
+
+### Säädä viesti asiakkaalle -viestin värejä
+
+/* Säädä Viesti asiakkaalle -viestin väriä */
+#messages.circmessage span { color:#009900; font-weight: bold;}
+#messages.circmessage span.circ-hlt { color:initial; }
