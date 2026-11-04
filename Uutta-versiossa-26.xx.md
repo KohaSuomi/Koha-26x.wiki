@@ -1234,15 +1234,16 @@ Korissa ja listassa on mahdollista ladata teosten tiedot eri muodoissa. Aiemmin 
 
 [41885](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41885) Rename iso2709 to MARC for the staff interface download options for the cart and lists (to match the OPAC)
 
-This enhancement renames iso2709 to MARC for staff interface cart and lists download options. This now matches the OPAC.
+### Nidehakuun osioille id:t helpompaa CSS-muokkausta varten
 
-### [36518](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36518) Add unique IDs to the fieldsets of the item search form to facilitate customization
+Nidehaussa on lisätty eri osioille id:t, jotta sivua on helpompi muokata CSS:llä.
 
-This enhancement adds IDs to the fieldsets on the staff interface search form (Search > Item search), to make CSS customization easier. The fieldset IDs are:
-– Library and location section: librarylocation
-– Item information section: access_and_condition
-– Barcode search section: barcodesearch
-– Call number section: callnumber_checkouts
+* Kirjasto ja hyllypaikka: librarylocation
+* Nidetiedot: access_and_condition
+* Viivakoodi-haku: barcodesearch
+* Signum ja lainaus: callnumber_checkouts
+
+[36518](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36518) Add unique IDs to the fieldsets of the item search form to facilitate customization
 
 ### Tiedonhaun hakutuloslistalle mahdollisuus suodattaa näkyville vain kirjautumiskirjaston niteet
 
