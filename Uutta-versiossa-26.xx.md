@@ -1203,7 +1203,20 @@ DataTables eli toiminto, joka luo erilaisia taulukoita Kohan eri näkymissä on 
 
 [40816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40816) Upgrade DataTables from 2.1.8 to 2.3.4
 
-### [40933](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40933) Add SMS support under Add message feature
+### Viesti asiakkaalle -toimintoon mahdollisuus lähettää asiakkaalle myös tekstiviesti (SMS)
+
+Viesti asiakkaalle -toimintoon on lisätty mahdollisuus lähettää asiakkaalle myös tekstiviesti (SMS).
+
+<img width="815" height="484" alt="Jätä viesti" src="https://github.com/user-attachments/assets/be70f795-1e42-4b4f-81f9-08e444f86fd9" />
+
+Viestiä lähetettäessä voi käyttää valmiita ennakkoon määritettyjä viestejä tai kirjoittaa itse viestin sisältö.
+
+Ennakkoon määritettyjä viestejä voi lisätä Työkalut -> Ilmoitukset ja kuitit -> Uusi ilmoitus -> Asiakkaat (räätälöity viesti) ja kirjoittamalla haluttu teksti Tekstiviesti-viestityypin alle.
+
+<img width="1266" height="975" alt="Räätälöity viesti" src="https://github.com/user-attachments/assets/939dc8dc-f135-4d82-bf6d-b06ff75e807c" />
+
+
+[40933](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40933) Add SMS support under Add message feature
 
 This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to send SMS messages patrons from the patron details pages.Notice templates can be defined, and used for defaults, using the Patrons (custom message) module.
 
