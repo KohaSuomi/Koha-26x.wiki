@@ -1213,7 +1213,7 @@ Viestiä lähetettäessä voi käyttää valmiita ennakkoon määritettyjä vies
 
 Ennakkoon määritettyjä viestejä voi lisätä Työkalut -> Ilmoitukset ja kuitit -> Uusi ilmoitus -> Asiakkaat (räätälöity viesti) ja kirjoittamalla haluttu teksti Tekstiviesti-viestityypin alle.
 
-<img width="1266" height="975" alt="Räätälöity viesti" src="https://github.com/user-attachments/assets/939dc8dc-f135-4d82-bf6d-b06ff75e807c" />
+<img width="1266" height="875" alt="Räätälöity viesti" src="https://github.com/user-attachments/assets/939dc8dc-f135-4d82-bf6d-b06ff75e807c" />
 
 [40933](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40933) Add SMS support under Add message feature
 
@@ -1221,7 +1221,7 @@ Ennakkoon määritettyjä viestejä voi lisätä Työkalut -> Ilmoitukset ja kui
 
 Vastaanotettavat kuljetukset -raportille on lisätty näkyville niteen kokoelma-tieto.
 
-<img width="1600" height="383" alt="kuva" src="https://github.com/user-attachments/assets/e2aff91c-d27b-41c1-909a-597b95e5f15c" />
+<img width="1600" height="283" alt="kuva" src="https://github.com/user-attachments/assets/e2aff91c-d27b-41c1-909a-597b95e5f15c" />
 
 [41206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41206) Add collection to transfers to receive
 
