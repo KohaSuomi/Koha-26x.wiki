@@ -40,6 +40,7 @@
 * EnableBooking
 * FacetSortingLocale
 * FilterSearchResultsByLoggedInBranch
+  * [Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#tiedonhaun-hakutuloslistalle-mahdollisuus-suodattaa-n%C3%A4kyville-vain-kirjautumiskirjaston-niteet)
 * PreventWithdrawingItemsStatus
 * ShowPatronFirstnameIfDifferentThanPreferredname
 
