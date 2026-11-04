@@ -1250,11 +1250,11 @@ Uudella järjestelmäasetuksella FilterSearchResultsByLoggedInBranch voi lisät�
 
 Hakutuloslista ennen kuin painetaan "Näytä vain kirjautumiskirjaston niteet" -nappia
 
-<img width="1573" height="573" alt="kaikki niteet" src="https://github.com/user-attachments/assets/e338a532-0146-4055-883b-958ed60acfe8" />
+<img width="1573" height="500" alt="kaikki niteet" src="https://github.com/user-attachments/assets/e338a532-0146-4055-883b-958ed60acfe8" />
 
 Hakutuloslista sen jälkeen, kun on painettu "Näytä vain kirjautumiskirjaston niteet" -nappia
 
-<img width="1581" height="497" alt="kirjautumiskirjaston niteet" src="https://github.com/user-attachments/assets/26b90a6f-9f8b-49d8-9c32-647e36b2bd4c" />
+<img width="1581" height="400" alt="kirjautumiskirjaston niteet" src="https://github.com/user-attachments/assets/26b90a6f-9f8b-49d8-9c32-647e36b2bd4c" />
 
 Muiden kirjastojen niteet saa takaisin näkyville klikkaamalla samaa nappia uudelleen. Nyt sen nimi on "Näytä kaikkien kirjastojen niteet".
 
