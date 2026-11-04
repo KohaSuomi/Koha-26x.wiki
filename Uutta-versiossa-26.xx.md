@@ -1180,9 +1180,11 @@ Kirjautumissivulle on lisätty valinta "Näytä salasana", jonka valitsemalla sa
 Lokien katselu -työkalussa on Erot-sarakkeen sisältö laitettu nätimmin näkyville.
 
 Niteen tietoja muutettu:
+
 <img width="615" height="155" alt="niteen muuttuneet tiedot" src="https://github.com/user-attachments/assets/c9da6cd8-342e-402a-95f3-634b1730da32" />
 
 Varauksen tietoja muutettu:
+
 <img width="496" height="210" alt="varauksen muuttuneet tiedot" src="https://github.com/user-attachments/assets/a271353b-76ad-40b9-a69a-fd5c867923e3" />
 
 [36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
