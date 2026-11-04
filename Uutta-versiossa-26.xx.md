@@ -1189,9 +1189,14 @@ Varauksen tietoja muutettu:
 
 [36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
 
-### [38946](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38946) Add serial enumeration to inventory table
+### Inventaario-työkalun tulostaulukkoon Kausijulkaisun numerointi -sarake
 
-This change adds a “Serial enumeration / chronology” column into the inventory results. This is particularly useful when doing inventory/stocktake with serials which share the same call number but have different volume numbers. This new column can be hidden by clicking “Columns” and hiding it or going into table settings.
+Inventaario-työkalun tulostaulukkoon on lisätty näkyville Kausijulkaisun numerointi -sarake:
+
+<img width="583" height="435" alt="kausijulkaisun numerointi" src="https://github.com/user-attachments/assets/4aa8aea4-81a8-4ff4-9118-9c871440d3e6" />
+
+[38946](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38946) Add serial enumeration to inventory table
+
 
 ### [39142](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39142) Add debug permission to allow user to toggle JS and CSS customizations on/off
 
