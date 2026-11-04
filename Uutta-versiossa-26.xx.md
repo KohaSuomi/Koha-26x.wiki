@@ -1221,13 +1221,18 @@ Ennakkoon määritettyjä viestejä voi lisätä Työkalut -> Ilmoitukset ja kui
 
 Vastaanotettavat kuljetukset -raportille on lisätty näkyville niteen kokoelma-tieto.
 
-<img width="1600" height="283" alt="kuva" src="https://github.com/user-attachments/assets/e2aff91c-d27b-41c1-909a-597b95e5f15c" />
+<img width="1600" height="293" alt="Kokoelmatieto" src="https://github.com/user-attachments/assets/e2aff91c-d27b-41c1-909a-597b95e5f15c" />
 
 [41206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41206) Add collection to transfers to receive
 
-### [41692](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41692) “See all charges” link in the guarantor details does not activate Guarantees charges tab
 
-### [41885](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41885) Rename iso2709 to MARC for the staff interface download options for the cart and lists (to match the OPAC)
+### Korissa ja listassa ISO2709-latausmuoto nimetty uudelleen muotoon MARC
+
+Korissa ja listassa on mahdollista ladata teosten tiedot eri muodoissa. Aiemmin siellä oli yhtenä vaihtoehtona _ISO2709_, joka on nyt nimetty uudelleen muotoon _MARC_.
+
+<img width="800" height="596" alt="Latausmuodot" src="https://github.com/user-attachments/assets/02045a6a-941f-4968-8c17-59816db1db88" />
+
+[41885](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41885) Rename iso2709 to MARC for the staff interface download options for the cart and lists (to match the OPAC)
 
 This enhancement renames iso2709 to MARC for staff interface cart and lists download options. This now matches the OPAC.
 
