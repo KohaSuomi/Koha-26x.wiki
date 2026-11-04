@@ -1166,7 +1166,13 @@ Asetus päällä:
 
 ## Virkailijaliittymä
 
-### [24949](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=24949) Provide password visibility toggle / icon to unmask password on staff login screen
+### Kirjautumissivulla voi saada jo kirjoitetun salasanan näkyville
+
+Kirjautumissivulle on lisätty valinta "Näytä salasana", jonka valitsemalla salasana-kenttään kirjoitettu salasana näytetään palluroiden sijaan selkokielisenä tekstinä. Toiminnolla voi tarkistaa, tuliko salasana kirjoitettua oikein.
+
+<img width="331" height="497" alt="Näytä salasana -valinta" src="https://github.com/user-attachments/assets/2c78c03e-ce66-4028-a42a-4f0747c86c5f" />
+
+[24949](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=24949) Provide password visibility toggle / icon to unmask password on staff login screen
 
 ### [35211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35211) Make it possible to split holdings tab using library groups in intranet
 
