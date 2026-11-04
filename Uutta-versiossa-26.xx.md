@@ -1215,12 +1215,15 @@ Ennakkoon määritettyjä viestejä voi lisätä Työkalut -> Ilmoitukset ja kui
 
 <img width="1266" height="975" alt="Räätälöity viesti" src="https://github.com/user-attachments/assets/939dc8dc-f135-4d82-bf6d-b06ff75e807c" />
 
-
 [40933](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40933) Add SMS support under Add message feature
 
-This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to send SMS messages patrons from the patron details pages.Notice templates can be defined, and used for defaults, using the Patrons (custom message) module.
+### Kokoelma-tieto Vastaanotettavat kuljetukset -raportille
 
-### [41206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41206) Add collection to transfers to receive
+Vastaanotettavat kuljetukset -raportille on lisätty näkyville niteen kokoelma-tieto.
+
+<img width="1600" height="383" alt="kuva" src="https://github.com/user-attachments/assets/e2aff91c-d27b-41c1-909a-597b95e5f15c" />
+
+[41206](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41206) Add collection to transfers to receive
 
 ### [41692](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41692) “See all charges” link in the guarantor details does not activate Guarantees charges tab
 
