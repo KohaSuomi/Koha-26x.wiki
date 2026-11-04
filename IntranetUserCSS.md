@@ -15,6 +15,17 @@ body#catalog_results.catalog div.no-image {display: none;}
 body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
 ```
 
+### Arvojen piilotus ennakkoilmoitus-valikosta
+
+Valikosta ei enää tarvitse piilottaa arvoa 0, koska se on poistettu valikosta kokonaan.
+
+```
+/* Asiakkaan viestiasetukset, ennakkoilmoituksen viive-vaihtoehdoista arvot 8-30 piiloon */
+body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='8'], [value='9'], [value='10'],
+ [value='11'], [value='12'], [value='13'], [value='14'], [value='15'], [value='16'], [value='17'], [value='18'], [value='19'], [value='20'],
+ [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
@@ -35,3 +46,8 @@ body#circ_circulation-home .circ-button.bookings-to-collect { display: none; }
 
 /* Piilota Ennakkovarattavissa -kohta Niteet-sivulla */
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
+
+### 0-vaihtoehdon piilottaminen viestiasetukset-taulusta ennakkoilmoituksen kohdalta
+
+/* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
+/*body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
