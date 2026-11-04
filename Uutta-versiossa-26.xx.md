@@ -1244,9 +1244,23 @@ This enhancement adds IDs to the fieldsets on the staff interface search form (S
 – Barcode search section: barcodesearch
 – Call number section: callnumber_checkouts
 
-### [37883](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37883) Add a filter for staff search results to filter by library
+### Tiedonhaun hakutuloslistalle mahdollisuus suodattaa näkyville vain kirjautumiskirjaston niteet
 
-This enhancement adds the system preference FilterSearchResultsByLoggedInBranch. When turned on this feature will allow librarians to filter search results to only show those belonging to the logged in branch. This selection will be set in the browser’s localStorage.
+Uudella järjestelmäasetuksella FilterSearchResultsByLoggedInBranch voi lisätä tiedonhaun hakutuloslistan yläpuolelle napin "Näytä vain kirjautumiskirjaston niteet", jolla saa suodatettua näkyvistä muiden kuin kirjautumiskirjaston niteet. Jos kirjautumiskirjastossa ei ole tietueessa niteitä, kerrotaan tulokseksi "0 oman kirjaston nidettä". Tietue ei siis katoa kokonaan hakutuloslistalta.
+
+Hakutuloslista ennen kuin painetaan "Näytä vain kirjautumiskirjaston niteet" -nappia
+
+<img width="1573" height="673" alt="kaikki niteet" src="https://github.com/user-attachments/assets/e338a532-0146-4055-883b-958ed60acfe8" />
+
+Hakutuloslista sen jälkeen, kun on painettu "Näytä vain kirjautumiskirjaston niteet" -nappia
+
+<img width="1581" height="597" alt="kirjautumiskirjaston niteet" src="https://github.com/user-attachments/assets/26b90a6f-9f8b-49d8-9c32-647e36b2bd4c" />
+
+Muiden kirjastojen niteet saa takaisin näkyville klikkaamalla samaa nappia uudelleen. Nyt sen nimi on "Näytä kaikkien kirjastojen niteet".
+
+Tieto napin painalluksesta tallennetaan selaimen localStorageen eli valinta pysyy tallessa kunnes käyttäjä kirjautuu ulos Kohasta.
+
+[37883](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37883) Add a filter for staff search results to filter by library
 
 ### [38438](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38438) Make Add persistent selections and batch operations to item search optional
 
