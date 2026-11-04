@@ -1174,13 +1174,18 @@ Kirjautumissivulle on lisätty valinta "Näytä salasana", jonka valitsemalla sa
 
 [24949](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=24949) Provide password visibility toggle / icon to unmask password on staff login screen
 
-### [35211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35211) Make it possible to split holdings tab using library groups in intranet
 
-This enhancement adds a new system preference SeparateHoldingsByGroup. When this preference is enabled and the logged-in library is part of a library group marked Use for staff search groups, the holdings table will include a tab listing all items with a homebranch within that group. When SeparateHoldings is also enabled, the Other holdings tab will only include items not owned by either the logged-in library or a library sharing a group with the logged-in library.
+### Lokien katselu -työkalussa Erot-sarakkeen tiedot nätimmin näytille
 
-### [36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
+Lokien katselu -työkalussa on Erot-sarakkeen sisältö laitettu nätimmin näkyville.
 
-This enhancement adds styling to the diff column in the action logs to make it more human readable.
+Niteen tietoja muutettu:
+<img width="615" height="155" alt="niteen muuttuneet tiedot" src="https://github.com/user-attachments/assets/c9da6cd8-342e-402a-95f3-634b1730da32" />
+
+Varauksen tietoja muutettu:
+<img width="496" height="210" alt="varauksen muuttuneet tiedot" src="https://github.com/user-attachments/assets/a271353b-76ad-40b9-a69a-fd5c867923e3" />
+
+[36698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36698) Display ‘diff’ nicely in action logs
 
 ### [38946](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38946) Add serial enumeration to inventory table
 
