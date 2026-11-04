@@ -1197,16 +1197,11 @@ Inventaario-työkalun tulostaulukkoon on lisätty näkyville Kausijulkaisun nume
 
 [38946](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38946) Add serial enumeration to inventory table
 
+### DataTables päivitetty versiosta 2.1.8 versioon 2.3.4
 
-### [39142](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39142) Add debug permission to allow user to toggle JS and CSS customizations on/off
+DataTables eli toiminto, joka luo erilaisia taulukoita Kohan eri näkymissä on päivitetty uudempaan versioon. Mukana on erilaisia parannuksia ja virheenkorjauksia, mutta taulukot pitäisi toimia suunnilleen samalla tavalla kuin aiemminkin.
 
-This fix adds GUI controls to disable custom CSS and JS on the page. It also includes a system preference, user flag, to control managing this along with updates to permissions for being able to do this. This works alongside the pre-existing url parameters to disable custom css and JS in the page.
-
-Tämä on tuotu meille jo versioon 25.05.
-
-### [40816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40816) Upgrade DataTables from 2.1.8 to 2.3.4
-
-This enhancement upgrades the DataTables JavaScript library from version 2.1.8 to 2.3.4.This brings in upstream fixes and improvements released since 2.1.8, including bug fixes and general stability updates.No functional changes are expected in Koha beyond those provided by the updated DataTables library.
+[40816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40816) Upgrade DataTables from 2.1.8 to 2.3.4
 
 ### [40933](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40933) Add SMS support under Add message feature
 
