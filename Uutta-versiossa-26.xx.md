@@ -1271,7 +1271,13 @@ Nidehakuun on lisätty valinta "Unohda edellisen haun nidevalinnat", jonka olles
 
 [38438](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38438) Make Add persistent selections and batch operations to item search optional
 
-### [38942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38942) Item template toolbar is not like other toolbars
+### Nidemuokkauksen pohjien työkalupalkin ulkonäköä parannettu
+
+Niteen lisäyksessä pystyy käyttämään nidemuokkauksen pohjia. Nyt nidepohjien työkalupalkin ulkonäköä on parannettu.
+
+<img width="1577" height="256" alt="nidemuokkauksen pohjien työkalupalkki" src="https://github.com/user-attachments/assets/217131b1-b5dc-4423-9f17-c896ecaaf3ab" />
+
+[38942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38942) Item template toolbar is not like other toolbars
 
 This enhancement improves the item-template-toolbar in Koha, adding some classes to be consistent with other toolbars in Koha.
 
