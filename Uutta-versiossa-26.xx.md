@@ -1292,7 +1292,14 @@ Tämä on nyt korjattu ja ylipitkät tiedot katkaistaan laatikon reunaan
 
 [40288](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40288) patron details in patron sidebar overflow the sidebar
 
-### [40757](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40757) Highlight circulation rules on click
+### Riville korostus klikatessa laina- ja maksusäännöissä
+
+Kun laina- ja maksusäännöissä klikkaa sääntötaulukon riviä, tulee se korostetuksi. Useamman rivin pystyy korostamaan yhtä aikaa. Korostus poistuu, kun riviä klikkaa uudelleen.
+
+<img width="825" height="596" alt="kuva" src="https://github.com/user-attachments/assets/f92cc15d-3946-4c1b-849b-8e1de3132b39" />
+
+
+[40757](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40757) Highlight circulation rules on click
 
 ## Ylläpito
 
