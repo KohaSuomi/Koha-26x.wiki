@@ -1347,8 +1347,6 @@ Kohan MARC-määritykset-sivulla kehotetaan ajamaan myös batchRebuildItemsTable
 
 ## Sivupohjat
 
-
-
 ### Kuvailu-osion haussa näytetään hakutulosten yhteydessä käytetyt hakutermit
 
 Samaan tapaan kuin nyt tarkassa tiedonhaussa, näytetään myös kuvailu-osion haussa tulosten yläpuolella haussa käytetyt termit. 
@@ -1360,13 +1358,27 @@ Hakutermi näytetään myös sivun murupolussa ja selaimen välilehden nimessä.
 [37773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37773) Show search term in cataloging search results
 
 
-### [39715](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39715) Do not quote DataTables options
+### Ulkonäkösäätöjä eri paikoissa
 
-This patch updates templates so that the options passed to DataTables, via KohaTable, are not quoted. The quotes are not necessary, and are not consistent with official DataTables documentation. This establishes a standard for us to follow in the future.
+Erilaisten lomakkeiden ulkonäköä on säädetty näissä paikoissa:
+* Kirjastoryhmät
+* Maksutyypit, credit-tyypit, kassat, tiskit
+* Valuutat ja vaihtokurssit
+* Budjetit
+* Sopimukset
+* Tilit
+* EDI-tilit
+* Kirjasto-EANit
+* Auktoriteettityypit, tagit ja osakentät
 
-### [39780](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39780) Update library groups form to use grid layout
 
-### [40113](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40113) Update accounting admin pages to use grid layout for forms
+[39780](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39780) Update library groups form to use grid layout
+
+[40113](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40113) Update accounting admin pages to use grid layout for forms
+
+[41823](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41823) Update acquisitions admin pages to use grid layout for forms
+
+[41827](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41827) Update authority types pages to use grid layout for forms
 
 ### [41350](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41350) Terminology: Biblio was already issued
 
@@ -1378,9 +1390,9 @@ This action is recorded in the logs when AllowMultipleIssuesOnABiblio is set to 
 
 This enhancement adds ids to all the labels on memberentry.pl with the convention of for easier jquery selection.
 
-### [41823](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41823) Update acquisitions admin pages to use grid layout for forms
+### 
 
-### [41827](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41827) Update authority types pages to use grid layout for forms
+### 
 
 ### [16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
 
