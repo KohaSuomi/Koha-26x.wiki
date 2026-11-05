@@ -1315,13 +1315,22 @@ Kun lisätään uutta kirjastoyksikköä, on kirjaston tunnuksen yhteyteen lisä
 [28495](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28495) Add hint about whitespace usage upon library creation
 
 
-### [39824](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39824) Add a direct link to default framework in MARC bibliographic frameworks page
+### Suoria linkkejä kuvailupohjissa
 
-This patch adds a direct link to default framework from the MARC bibliographic frameworks page.
+MARC-kuvailupohjien ylläpidossa on lisätty kuvailupohjien etusivulle suora linkki oletuskuvailupohjan katseluun ja suora linkki nidekenttään, kun ollaan katsomassa jotain kuvailupohjaa.
 
-### [39825](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39825) Add a direct link to items tag in MARC bibliographic framework page
+Katso oletuskuvailupohjaa -linkki MARC-kuvailupohjien etusivulla
 
-Enhancement: Added direct link to items tag in MARC bibliographic frameworkThis enhancement adds a “View items tag (952)” button to the MARC bibliographic framework page (995 in UNIMARC). This provides a faster way to access the items tag subfields without needing to search manually.
+<img width="654" height="361" alt="kuva" src="https://github.com/user-attachments/assets/947ba46f-7621-46c5-aac3-543e22c1470e" />
+
+Näytä nidekenttä (952) -linkki kun ollaan katsomassa kuvailupohjan tietoja
+
+<img width="794" height="406" alt="kuva" src="https://github.com/user-attachments/assets/0a05baab-0588-4f03-b2dd-63bfdf1389ed" />
+
+[39824](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39824) Add a direct link to default framework in MARC bibliographic frameworks page
+
+[39825](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39825) Add a direct link to items tag in MARC bibliographic framework page
+
 
 ### [39897](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39897) Make EDI accounts a configurable DataTable
 
