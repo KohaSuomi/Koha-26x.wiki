@@ -1292,6 +1292,9 @@ Tämä on nyt korjattu ja ylipitkät tiedot katkaistaan laatikon reunaan
 
 [40288](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40288) patron details in patron sidebar overflow the sidebar
 
+
+## Ylläpito
+
 ### Riville korostus klikatessa laina- ja maksusäännöissä
 
 Kun laina- ja maksusäännöissä klikkaa sääntötaulukon riviä, tulee se korostetuksi. Useamman rivin pystyy korostamaan yhtä aikaa. Korostus poistuu, kun riviä klikkaa uudelleen.
@@ -1301,9 +1304,15 @@ Kun laina- ja maksusäännöissä klikkaa sääntötaulukon riviä, tulee se kor
 
 [40757](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40757) Highlight circulation rules on click
 
-## Ylläpito
 
-### [28495](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28495) Add hint about whitespace usage upon library creation
+### Uuden kirjaston luontiin lisätty vihje välimerkkien käytön ongelmista kirjastotunnuksessa
+
+Kun lisätään uutta kirjastoyksikköä, on kirjaston tunnuksen yhteyteen lisätty vihje, joka varoittelee, ettei välimerkit ole sallittuja ja ne voi aiheuttaa ongelmia haussa.
+
+<img width="610" height="115" alt="välimerkit kirjastotunnuksessa" src="https://github.com/user-attachments/assets/dfe4c6f9-75b6-42e2-af75-be50a1840608" />
+
+
+[28495](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28495) Add hint about whitespace usage upon library creation
 
 
 ### [39824](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39824) Add a direct link to default framework in MARC bibliographic frameworks page
