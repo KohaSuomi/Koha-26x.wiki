@@ -1338,9 +1338,12 @@ Tämä ei toimi, tein yhteisöön tiketin:  [Bug 44004](https://bugs.koha-commun
 
 This enhancement converts the EDI accounts table from a standard table to a DataTable – so you can now sort, filter, configure the columns, export the data, and so on (Koha administration > Acquisition parameters > EDI accounts).
 
-### [40343](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40343) Koha to MARC mapping should suggest to run batchRebuildItemsTables.pl
+### Kohan MARC-määritykset-sivulla kehotetaan ajamaan myös batchRebuildItemsTables.pl muutosten jälkeen
 
-This enhancement updates the information message on the Koha to MARC mapping page to mention that batchRebuildItemsTables.pl should also be run if changes are made to mappings that affect the items table. It currently only mentions running misc/batchRebuildBiblioTables.pl
+Kohan MARC-määritykset-sivulla kehotetaan ajamaan myös batchRebuildItemsTables.pl-skripti, jos määrityksiin tehdään muutoksia. Aiemmin kehotettiin ajamaan vain batchRebuildBiblioTables.pl-skripti.
+
+[40343](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40343) Koha to MARC mapping should suggest to run batchRebuildItemsTables.pl
+
 
 ## Sivupohjat
 
