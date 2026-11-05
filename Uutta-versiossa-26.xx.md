@@ -1334,6 +1334,8 @@ Näytä nidekenttä (952) -linkki kun ollaan katsomassa kuvailupohjan tietoja
 
 ### [39897](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39897) Make EDI accounts a configurable DataTable
 
+Tämä ei toimi, tein yhteisöön tiketin:  [Bug 44004](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=44004) Bug 39897 - Make EDI accounts a configurable DataTable - not working
+
 This enhancement converts the EDI accounts table from a standard table to a DataTable – so you can now sort, filter, configure the columns, export the data, and so on (Koha administration > Acquisition parameters > EDI accounts).
 
 ### [40343](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40343) Koha to MARC mapping should suggest to run batchRebuildItemsTables.pl
