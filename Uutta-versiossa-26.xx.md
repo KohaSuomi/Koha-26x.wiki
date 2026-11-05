@@ -1263,7 +1263,13 @@ Tieto napin painalluksesta tallennetaan selaimen localStorageen eli valinta pysy
 
 [37883](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37883) Add a filter for staff search results to filter by library
 
-### [38438](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38438) Make Add persistent selections and batch operations to item search optional
+### Nidehakuun lisätty valinta "Unohda edellisen haun nidevalinnat"
+
+Nidehakuun on lisätty valinta "Unohda edellisen haun nidevalinnat", jonka ollessa valittuna seuraavassa haussa unohdetaan edellisen haun aika tehdyt nidevalinnat hakutulostaulukossa. Aiemmin niteet jäivät muistiin ja ne saattoivat päätyä useamman kerran niteiden erämuokkaukseen, vaikka ne eivät olleet enää osa uudempaa hakutulosta. Tästä saattoi aiheutua aiheettomia muutoksia niteisiin erämuokkauksessa.
+
+<img width="500" height="313" alt="Unohda nidevalinnat" src="https://github.com/user-attachments/assets/cd684700-7d30-40e1-82fd-3398c1562ce3" />
+
+[38438](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38438) Make Add persistent selections and batch operations to item search optional
 
 ### [38942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38942) Item template toolbar is not like other toolbars
 
