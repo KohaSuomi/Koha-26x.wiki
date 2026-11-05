@@ -1347,28 +1347,18 @@ Kohan MARC-määritykset-sivulla kehotetaan ajamaan myös batchRebuildItemsTable
 
 ## Sivupohjat
 
-### [23269](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23269) Long hold queues are slowing the service
 
-The patron holds table now uses the REST API to fetch, display and modify hold information, replacing the previous implementation.
 
-What Changed
+### Kuvailu-osion haussa näytetään hakutulosten yhteydessä käytetyt hakutermit
 
-* Migrated the patron holds table to use REST API endpoints for data retrieval. 
-* All existing holds table functionality remains intact with improved performance and maintainability
+Samaan tapaan kuin nyt tarkassa tiedonhaussa, näytetään myös kuvailu-osion haussa tulosten yläpuolella haussa käytetyt termit. 
 
-Impact
+<img width="1091" height="483" alt="hakutermi" src="https://github.com/user-attachments/assets/3202840b-9859-4301-98d6-6a1d4646104d" />
 
-This change modernizes the holds table architecture by leveraging the REST API, providing:
+Hakutermi näytetään myös sivun murupolussa ja selaimen välilehden nimessä.
 
-* Better separation of concerns between frontend and backend
-* Improved consistency with other API-driven features
-* Foundation for future enhancements to holds management
+[37773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37773) Show search term in cataloging search results
 
-Sponsored by Koha-Suomi Oy
-
-### [37773](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37773) Show search term in cataloging search results
-
-This enhancement updates the cataloging search results page so that the search term is shown in the page title, breadcrumb, and headings (Staff interface > Cataloging > Cataloging search).
 
 ### [39715](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39715) Do not quote DataTables options
 
