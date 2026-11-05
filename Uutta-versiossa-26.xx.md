@@ -1275,13 +1275,22 @@ Nidehakuun on lisätty valinta "Unohda edellisen haun nidevalinnat", jonka olles
 
 Niteen lisäyksessä pystyy käyttämään nidemuokkauksen pohjia. Nyt nidepohjien työkalupalkin ulkonäköä on parannettu.
 
-<img width="1577" height="256" alt="nidemuokkauksen pohjien työkalupalkki" src="https://github.com/user-attachments/assets/217131b1-b5dc-4423-9f17-c896ecaaf3ab" />
+<img width="1577" height="200" alt="nidemuokkauksen pohjien työkalupalkki" src="https://github.com/user-attachments/assets/217131b1-b5dc-4423-9f17-c896ecaaf3ab" />
 
 [38942](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38942) Item template toolbar is not like other toolbars
 
-This enhancement improves the item-template-toolbar in Koha, adding some classes to be consistent with other toolbars in Koha.
+### Asiakastietojen yhteenvedossa ylipitkät tiedot eivät enää tulvi ulos laatikosta
 
-### [40288](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40288) patron details in patron sidebar overflow the sidebar
+Jos asiakkaalla on ylipitkiä tietoja, jotka näytetään asiakkaan tiedoissa asiakastietojen yhteenvetolaatikossa vasemmalla, on ne aiemmin tulvineet laatikon reunan yli.
+
+<img width="799" height="290" alt="ylivuotava varaustunnus" src="https://github.com/user-attachments/assets/7289f33a-6a71-484c-a6ec-c9c12bb9137f" />
+
+Tämä on nyt korjattu ja ylipitkät tiedot katkaistaan laatikon reunaan
+
+<img width="785" height="232" alt="laatikon reunaan katkeava varaustunnus" src="https://github.com/user-attachments/assets/74365ce1-43e1-4313-b811-acef232d733f" />
+
+
+[40288](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40288) patron details in patron sidebar overflow the sidebar
 
 ### [40757](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40757) Highlight circulation rules on click
 
