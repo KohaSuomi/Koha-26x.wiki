@@ -1394,7 +1394,11 @@ Kausijulkaisujen Reklamaatiot-sivun taulukko on muutettu määriteltäväksi (Da
 
 [16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
 
-### [28146](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28146) E-mail address used on error pages should respect ReplytoDefault
+### Virhesivuilla käytettävä sähköpostiosoite noudattamaan ReplytoDefault-järjestelmäasetusta
+
+Erilaisilla virkailijaliittymän ja Kohan verkkokirjaston virhesivuilla näytetään/käytetään sähköpostiosoite jatkossa ReplytoDefault-järjestelmäasetuksen mukaisesti.
+
+[28146](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28146) E-mail address used on error pages should respect ReplytoDefault
 
 ### [39448](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39448) Layout improvement for search filter administration
 
