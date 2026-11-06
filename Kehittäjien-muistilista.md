@@ -1,6 +1,7 @@
 ## Tehdään seuraavat muutokset ennen versionvaihtoa
 
 * Redusoidaan nextit tuotannosta
+* Tarkistetaan onko moduulien toiminnallisuutta siirretty käyttämään Vue:a. Luodaan tarvittaessa näille avaukset Apachen-asetuksiin.
 
 ### koha-conf.xml
 
@@ -31,7 +32,6 @@ Tiketti [Perl-moduulien päivitys #123](https://github.com/KohaSuomi/Koha-26x/is
 
 ## Tehdään seuraavat muutokset versionvaihdon yhteydessä
 
-* Tarkistetaan onko moduulien toiminnallisuutta siirretty käyttämään Vue:a. Luodaan tarvittaessa näille avaukset Apachen-asetuksiin.
 * Sarake sub_location nimetään uudestaan sublocationiksi. Vaihto tehdään automaattisesti kantojen päivityksen yhteydessä. Raportit, Tarratulostustyökalu ja asetukset korjataan automaattisesti kantojen päivityksen yhteydessä (kts. tiketti [Raportit, Tarratulostustyökalu ja asetukset: items.sub_location sarakkeen muuttaminen](https://github.com/KohaSuomi/Koha-26x/issues/124)).
 
 ## Tehdään seuraavat muutokset versionvaihdon jälkeen
