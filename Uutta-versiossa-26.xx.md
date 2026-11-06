@@ -1386,7 +1386,13 @@ Asiakkaan muokkaussivulle on lisätty kenttien otsikoille tunnisteet. Tämä hel
 
 [41638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41638) Patron record field labels lack distinct id in HTML
 
-### [16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
+### Kausijulkaisujen Reklamaatiot-sivun taulukko määriteltäväksi
+
+Kausijulkaisujen Reklamaatiot-sivun taulukko on muutettu määriteltäväksi (DataTables-muotoon) ja siinä on nyt tutut toiminnot Sarakkeet, Vie, Kopioi jaettava linkki, Määrittele ja hakukenttä.
+
+<img width="1566" height="544" alt="reklamaatiot" src="https://github.com/user-attachments/assets/5d85437a-351b-4e94-a6f8-71458071d053" />
+
+[16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
 
 ### [28146](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28146) E-mail address used on error pages should respect ReplytoDefault
 
