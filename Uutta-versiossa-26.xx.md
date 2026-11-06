@@ -1446,7 +1446,16 @@ Inventaario-työkalussa on siirretty hyllypaikka omaksi sarakkeekseen. Aiemmin s
 [41126](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41126) Move shelving location into a separate column in inventory
 
 
-### [34561](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34561) Move IntranetReportsHomeHTML to HTML customizations
+### IntranetReportsHomeHTML-järjestelmäasetus HTML-muokkaukseksi
+
+IntranetReportsHomeHTML-järjestelmäasetus on muutettu HTML-muokkaukseksi. Tämä mahdollistaa mm. eri kieliversioiden tekemisen Raportit-sivulle lisätyille omille teksteille.
+
+<img width="1052" height="801" alt="MARC-virheraportit" src="https://github.com/user-attachments/assets/416f66ac-6adf-4a4e-8019-1002bb10b9c9" />
+
+<img width="1596" height="400" alt="HTML-muokkaukset" src="https://github.com/user-attachments/assets/ba171408-d649-4c5c-a472-e06adc555b84" />
+
+
+[34561](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34561) Move IntranetReportsHomeHTML to HTML customizations
 
 This enhancement moves the IntranetReportsHomeHTML system preference into HTML customizations. This makes it possible to have language-specific and library-specific content. The option has been renamed StaffReportsHome for better consistency with other HTML customization regions.
 
