@@ -1437,11 +1437,14 @@ Eräpäiväkalenterissa ei toiminut Yksittäinen kiinniolopäivä -osiossa valin
 
 [40905](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40905) Past unique holidays not shown when enabling Show past checkbox
 
-### [41126](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41126) Move shelving location into a separate column in inventory
+### Inventaario-työkalun tuloksissa hyllypaikka omaksi sarakkeekseen
 
+Inventaario-työkalussa on siirretty hyllypaikka omaksi sarakkeekseen. Aiemmin se oli osana Kirjasto-saraketta.
 
+<img width="997" height="483" alt="kuva" src="https://github.com/user-attachments/assets/2bd76637-76f8-4cb3-8bc8-f343784dfe16" />
 
-This enhancement adds a ‘diff’ to the action logs for authority record changes (creating, modifying, and deleting). Previously, no diff was recorded (although some information was recorded in the Info column).
+[41126](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41126) Move shelving location into a separate column in inventory
+
 
 ### [34561](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34561) Move IntranetReportsHomeHTML to HTML customizations
 
