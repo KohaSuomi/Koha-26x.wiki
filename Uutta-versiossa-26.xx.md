@@ -1460,8 +1460,12 @@ IntranetReportsHomeHTML-järjestelmäasetus on muutettu HTML-muokkaukseksi. Täm
 
 ## Verkkopalvelut
 
-### [37713](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37713) OAI-PMH – Honour OpacSuppression syspref
+### OAI-PMH noudattamaan OpacSuppression-järjestelmäasetusta
+
+[37713](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37713) OAI-PMH – Honour OpacSuppression syspref
 
 ## Bugikorjauksia
 
-### [41761](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41761) Updating accountlines note sets accountlines.date to current date (26.05.00,25.11.04)
+### Korjattu: Maksun huomautuksen muokkaaminen päivitti accountlines.date-kentän arvon
+
+[41761](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41761) Updating accountlines note sets accountlines.date to current date (26.05.00,25.11.04)
