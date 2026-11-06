@@ -1417,19 +1417,23 @@ Tuonnissa valitaan koneelta tuotava muokkauspohja
 [16994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16994) Import and export MARC modification templates
 
 
-### [40135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40135) Record diff in action logs when modifying a bibliographic record
+### Lokien katselussa Erot-sarakkeeseen tiedot asiakkaan, tietueiden ja niteiden sekä auktoriteettien muokkauksista
 
-This enhancement adds a ‘diff’ to the action logs when modifying a bibliographic record (creating, modifying, and deleting). Previously, no diff was recorded (although some information was recorded in the Info column).Note: Details for changes to items were already recorded a diff.
+Lokien katselu -työkalussa näkyy jatkossa Erot-sarakkeessa (Diff) tieto myös, kun on muokattu asiakasta, kuvailutietuetta, nidettä tai auktoriteettia.
 
-### [40136](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40136) Record diff in action logs when modifying a patron
+Erot-sarakkeessa näkyy selkeästi mitä tietoa muutettiin sekä mikä sen arvo oli ennen ja jälkeen muutoksen.
 
-This enhancement adds a ‘diff’ to the action logs when modifying a patron (creating, modifying, changing a card number, and deleting). Previously, no diff was recorded (although some information was recorded in the info column).
+<img width="397" height="140" alt="kuva" src="https://github.com/user-attachments/assets/7ac895a2-e66b-4f00-b491-e5b21a769742" />
+
+[40136](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40136) Record diff in action logs when modifying a patron
+[42032](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42032) Add diff support to AUTHORITIES action logs
+[40135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40135) Record diff in action logs when modifying a bibliographic record
 
 ### [40905](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40905) Past unique holidays not shown when enabling Show past checkbox
 
 ### [41126](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41126) Move shelving location into a separate column in inventory
 
-### [42032](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42032) Add diff support to AUTHORITIES action logs
+
 
 This enhancement adds a ‘diff’ to the action logs for authority record changes (creating, modifying, and deleting). Previously, no diff was recorded (although some information was recorded in the Info column).
 
