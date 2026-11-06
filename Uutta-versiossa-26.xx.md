@@ -1452,7 +1452,7 @@ IntranetReportsHomeHTML-järjestelmäasetus on muutettu HTML-muokkaukseksi. Täm
 
 <img width="1052" height="601" alt="MARC-virheraportit" src="https://github.com/user-attachments/assets/416f66ac-6adf-4a4e-8019-1002bb10b9c9" />
 
-<img width="1596" height="400" alt="HTML-muokkaukset" src="https://github.com/user-attachments/assets/26081ff0-5041-482f-ba80-3281eb05830f" />
+<img width="1596" height="300" alt="HTML-muokkaukset" src="https://github.com/user-attachments/assets/26081ff0-5041-482f-ba80-3281eb05830f" />
 
 
 
