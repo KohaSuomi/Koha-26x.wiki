@@ -39,6 +39,9 @@ Tiketti [Perl-moduulien päivitys #123](https://github.com/KohaSuomi/Koha-26x/is
 ## Seurattava ja tarkkailtava heti versionvaihdon jälkeen
 
 * taustatyöjonon pysyminen ajantasalla
+* taustatöiden onnistuminen:
+  * Jos ongelmia ilmenee, syy voi todennäköisesti johtua skeemaan tulleista muutoksista (esim. sublocation-muutos).
+    * Tähän auttaa elmer daemonin täydellinen uudelleenkäynnistys (stop, start).
 
 ## Työjärjestys
 
