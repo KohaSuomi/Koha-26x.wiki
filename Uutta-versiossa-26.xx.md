@@ -1452,7 +1452,8 @@ IntranetReportsHomeHTML-järjestelmäasetus on muutettu HTML-muokkaukseksi. Täm
 
 <img width="1052" height="601" alt="MARC-virheraportit" src="https://github.com/user-attachments/assets/416f66ac-6adf-4a4e-8019-1002bb10b9c9" />
 
-<img width="1596" height="300" alt="HTML-muokkaukset" src="https://github.com/user-attachments/assets/ba171408-d649-4c5c-a472-e06adc555b84" />
+<img width="1596" height="400" alt="HTML-muokkaukset" src="https://github.com/user-attachments/assets/26081ff0-5041-482f-ba80-3281eb05830f" />
+
 
 
 [34561](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34561) Move IntranetReportsHomeHTML to HTML customizations
