@@ -1402,9 +1402,20 @@ Erilaisilla virkailijaliittymän ja Kohan verkkokirjaston virhesivuilla näytet�
 
 ## Työkalut
 
-### [16994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16994) Import and export MARC modification templates
+### MARC-muokkauksen pohjien vienti ja tuonti mahdolliseksi
 
-This enhancement brings in the possibility for a librarian to export a Marc modification template in a json file. This can serve either as a backup or for sharing purposes.
+MARC-muokkauksen pohjia voi nyt viedä ja tuoda. Toimintoa voi käyttää joko jakamaan hyväksi havaittu muokkauspohja muille tai vain ottaa muokkauspohjat talteen.
+
+Viennissä voi viedä joko kaikki kerralla tai valita yksittäisen muokkauspohjan vietäväksi.
+
+<img width="540" height="750" alt="kuva" src="https://github.com/user-attachments/assets/630f79f8-4f6b-471d-b53d-eb87aaf975cc" />
+
+Tuonnissa valitaan koneelta tuotava muokkauspohja
+
+<img width="544" height="225" alt="kuva" src="https://github.com/user-attachments/assets/cb13b052-1223-44b2-932e-998e7af8a8d2" />
+
+[16994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16994) Import and export MARC modification templates
+
 
 ### [40135](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40135) Record diff in action logs when modifying a bibliographic record
 
