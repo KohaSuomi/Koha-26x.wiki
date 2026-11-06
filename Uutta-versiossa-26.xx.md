@@ -1380,19 +1380,11 @@ Erilaisten lomakkeiden ulkonäköä on säädetty näissä paikoissa:
 
 [41827](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41827) Update authority types pages to use grid layout for forms
 
-### [41350](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41350) Terminology: Biblio was already issued
+### Asiakkaan muokkaussivulle kenttien otsikoille tunnisteet
 
-This changes the log viewer message “Biblio was already issued” to “An item from this bibliographic record is already checked out.”
+Asiakkaan muokkaussivulle on lisätty kenttien otsikoille tunnisteet. Tämä helpottaa erilaiset jquery-muutosten kohdistamisen tiettyihin otsikoihin.
 
-This action is recorded in the logs when AllowMultipleIssuesOnABiblio is set to “Don’t allow” and staff confirm a check-out where a patron has already checked out another item for the record.
-
-### [41638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41638) Patron record field labels lack distinct id in HTML
-
-This enhancement adds ids to all the labels on memberentry.pl with the convention of for easier jquery selection.
-
-### 
-
-### 
+[41638](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41638) Patron record field labels lack distinct id in HTML
 
 ### [16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
 
