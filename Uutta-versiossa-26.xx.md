@@ -2,6 +2,7 @@ Tiedot poimittu yhteisön Release noteseista
 
 https://koha-community.org/koha-26-05-00-released/<br />
 https://koha-community.org/koha-25-11-00-is-here/
+https://koha-community.org/koha-26-05-03-released/
 
 ## Tietoa Kohasta -sivu
 
@@ -1370,6 +1371,11 @@ Erilaisten lomakkeiden ulkonäköä on säädetty näissä paikoissa:
 * EDI-tilit
 * Kirjasto-EANit
 * Auktoriteettityypit, tagit ja osakentät
+* Nidehakukentät
+* OAI-ryhmät
+* OAI-tietovarannot
+* SMS-palveluntarjoajat
+* SMTP-palvelimet
 
 
 [39780](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39780) Update library groups form to use grid layout
@@ -1379,6 +1385,8 @@ Erilaisten lomakkeiden ulkonäköä on säädetty näissä paikoissa:
 [41823](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41823) Update acquisitions admin pages to use grid layout for forms
 
 [41827](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41827) Update authority types pages to use grid layout for forms
+
+[Bug 42118](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42118) - Update various admin pages to use grid layout for forms - Part 2
 
 ### Asiakkaan muokkaussivulle kenttien otsikoille tunnisteet
 
