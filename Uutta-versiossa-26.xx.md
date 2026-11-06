@@ -1390,7 +1390,7 @@ Asiakkaan muokkaussivulle on lisätty kenttien otsikoille tunnisteet. Tämä hel
 
 Kausijulkaisujen Reklamaatiot-sivun taulukko on muutettu määriteltäväksi (DataTables-muotoon) ja siinä on nyt tutut toiminnot Sarakkeet, Vie, Kopioi jaettava linkki, Määrittele ja hakukenttä.
 
-<img width="1566" height="544" alt="reklamaatiot" src="https://github.com/user-attachments/assets/5d85437a-351b-4e94-a6f8-71458071d053" />
+<img width="1000" height="444" alt="reklamaatiot" src="https://github.com/user-attachments/assets/5d85437a-351b-4e94-a6f8-71458071d053" />
 
 [16721](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16721) Add table configuration to serial claims table
 
@@ -1399,18 +1399,6 @@ Kausijulkaisujen Reklamaatiot-sivun taulukko on muutettu määriteltäväksi (Da
 Erilaisilla virkailijaliittymän ja Kohan verkkokirjaston virhesivuilla näytetään/käytetään sähköpostiosoite jatkossa ReplytoDefault-järjestelmäasetuksen mukaisesti.
 
 [28146](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28146) E-mail address used on error pages should respect ReplytoDefault
-
-### [39448](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39448) Layout improvement for search filter administration
-
-### [39809](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39809) .required class was made too non-specific in Bootstrap upgrade
-
-This patch corrects the styling of required fields so that the text entered in the input is no longer shown in red. Previously, the .required class was incorrectly applied to the input itself rather than just the label and required indicator.
-
-### [40606](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40606) Remove italics from shelving location in the staff interface
-
-This enhancement removes the italics formatting from the shelving location in a record’s holdings table, now that it is in its own column. (The formatting was there to differentiate the shelving location from the library name when they were in the same column. This is not necessary anymore.)
-
-(This is a follow-up to Bug 15461 – Add shelving location to holdings table as a separate column, added in Koha 25.04.)
 
 ## Työkalut
 
