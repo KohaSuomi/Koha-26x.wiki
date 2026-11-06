@@ -6,7 +6,7 @@
 
 koha-conf.xml-tiedostoon on lisätty ainakin seuraavat uudet asetukset:
 * max_statement_time, jolla voi määrittää, kuinka kauan yksittäinen raportti voi ajautua ja se keskeytetään automaattisesti, jos aika täyttyy
-* total_running_reports_per_user_limit, jolla voi määrittää kuinka montaaa raporttia käyttäjä voi ajaa yhtäaikaisesti.
+* total_running_reports_per_user_limit, jolla voi määrittää kuinka montaa raporttia käyttäjä voi ajaa yhtäaikaisesti.
 
 Tiketti [Raporttien uudet koha-conf muuttujat #122](https://github.com/KohaSuomi/Koha-26x/issues/122)
 
@@ -32,7 +32,7 @@ Tiketti [Perl-moduulien päivitys #123](https://github.com/KohaSuomi/Koha-26x/is
 ## Tehdään seuraavat muutokset versionvaihdon yhteydessä
 
 * Tarkistetaan onko moduulien toiminnallisuutta siirretty käyttämään Vue:a. Luodaan tarvittaessa näille avaukset Apachen-asetuksiin.
-* Sarake sub_location nimetään uudestaan sublocationiksi. Vaihto tehdään automaattisesti kantojen päivityksen yhteydessä. Raportit on korjattava jälkikäteen käsin.
+* Sarake sub_location nimetään uudestaan sublocationiksi. Vaihto tehdään automaattisesti kantojen päivityksen yhteydessä. Raportit, Tarratulostustyökalu ja asetukset korjataan automaattisesti kantojen päivityksen yhteydessä (kts. tiketti [Raportit, Tarratulostustyökalu ja asetukset: items.sub_location sarakkeen muuttaminen](https://github.com/KohaSuomi/Koha-26x/issues/124)).
 
 ## Tehdään seuraavat muutokset versionvaihdon jälkeen
 
