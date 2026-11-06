@@ -1439,9 +1439,9 @@ Erot-sarakkeessa näkyy selkeästi mitä tietoa muutettiin sekä mikä sen arvo 
 
 ### Eräpäiväkalenteri-työkalussa ei toiminut Näytä menneet kiinniolopäivät -valinta
 
-Eräpäiväkalenterissa ei toiminut Yksittäinen kiinniolopäivä -osiossa valinta Näytä menneet kiinniolopäivät -valinta. Nyt se toimii. (Kuvassa vielä vanha käännös)
+Eräpäiväkalenterissa ei toiminut Yksittäinen kiinniolopäivä -osiossa valinta Näytä menneet kiinniolopäivät -valinta. Nyt se toimii. 
 
-<img width="775" height="188" alt="kuva" src="https://github.com/user-attachments/assets/9d25c21b-4c7e-4912-8fa5-d0423bbf4763" />
+<img width="772" height="170" alt="näytä menneet kiinniolopäivät" src="https://github.com/user-attachments/assets/022c70e8-c7d1-4f2e-acb1-8eb86a0193da" />
 
 [40905](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40905) Past unique holidays not shown when enabling Show past checkbox
 
