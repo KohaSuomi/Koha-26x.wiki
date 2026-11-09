@@ -125,10 +125,32 @@ Asetuksen kuvaus: Käytä seuraavaa kadonneeksi määritettyjen niteiden maksus�
 
 Suositus: Kimpan päätöksen mukaan
 
-* ManualRenewalPeriodBase
-* OPACTableColExpandedByDefault
-* 
-* PatronAgeRestriction
+### ManualRenewalPeriodBase
+
+Asetuksen kuvaus: Lainoja manuaalisesti uusittaessa uusi eräpäivä määritellään uusintapäivän mukaan (ts. tämä päivä) / lainan vanhan eräpäivän mukaan. Automaattisten uusintojan osalta katso AutomaticRenewalPeriodBase-asetus
+
+Korvaa asetuksen RenewalPeriodBase
+
+Suositus: Sama kuin RenewalPeriodBase-asetuksessa aiemmin (uusintapäivän mukaan)
+
+### OPACTableColExpandedByDefault
+
+Asetuksen kuvaus: Laajenna/Älä laajenna taulukot oletuksena verkkokirjastossa, kun selaimen näkymää suurennetaan tai verkkokirjastoa käytetään mobiilinäkymässä. 
+
+Suositus: Älä laajenna
+
+### PatronAgeRestriction
+
+Asetuksen kuvaus: Asiakkaan yläikäraja rekisteröimisessä:
+Huomioi: Jos tyhjä, asiakkaan rekisteröitymistä ei rajoiteta iän mukaan.
+
+Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotiaiden tallentamisen asiaksarekisteriin.
+
+Esimerkissä yläikärajaksi määritetty 30 vuotta:
+<img width="423" height="98" alt="kuva" src="https://github.com/user-attachments/assets/3955dbac-00f4-42c8-8eba-1fcf6313ec7f" />
+
+Suositus: Kimpan päätöksen mukaan
+
 * PrintNoticeCSS
 * PrintNoticeStylesheet
 * PrintSlipCSS
