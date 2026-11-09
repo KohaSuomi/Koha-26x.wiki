@@ -144,18 +144,43 @@ Suositus: Älä laajenna
 Asetuksen kuvaus: Asiakkaan yläikäraja rekisteröimisessä:
 Huomioi: Jos tyhjä, asiakkaan rekisteröitymistä ei rajoiteta iän mukaan.
 
-Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotiaiden tallentamisen asiaksarekisteriin.
+Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotta vanhojen tallentamisen asiaksarekisteriin.
 
 Esimerkissä yläikärajaksi määritetty 30 vuotta:
 <img width="423" height="98" alt="kuva" src="https://github.com/user-attachments/assets/3955dbac-00f4-42c8-8eba-1fcf6313ec7f" />
 
 Suositus: Kimpan päätöksen mukaan
 
-* PrintNoticeCSS
-* PrintNoticeStylesheet
-* PrintSlipCSS
-* PrintSlipStylesheet
-* TitleHoldFeeStrategy
+### PrintNoticeCSS
+
+Asetuksen kuvaus: Käytä tulostettavissa ilmoituksissa seuraavia CSS-määrityksiä:
+
+Suositus: Kimpan päätöksen mukaan
+
+### PrintNoticeStylesheet
+
+Asetuksen kuvaus: Käytä tyylitiedostoa, jonka sijainti on xxx tulostettavissa ilmoituksissa. (Anna täydellinen URL-osoite, joka alkaa merkkijonolla http://.) 
+
+Suositus: Ei käyttöön
+
+### PrintSlipCSS
+
+Asetuksen kuvaus: Käytä kaikissa tulostettavissa kuiteissa seuraavia CSS-määrityksiä: 
+
+Suositus: Kimpan päätöksen mukaan
+
+### PrintSlipStylesheet
+
+Asetuksen kuvaus: Käytä tyylitiedostoa, joka sijaitsee osoitteessa xxx tulostettavissa kuiteissa. (Anna täydellinen URL-osoite, joka alkaa merkkijonolla http://.) 
+
+Suositus: Ei käyttöön
+
+### TitleHoldFeeStrategy
+
+Asetuksen kuvaus: Kun tehdään tietuetasoinen varaus ja sen eri niteet voivat aiheuttaa erisuuruisen varausmaksun, valitse maksun suuruudeksi korkein mahdollinen maksu / alhaisin mahdollinen maksu / yleisin maksu.
+
+Suositus: Kimpan päätöksen mukaan
+
 * UseHoldsQueueFilterOptions
 * UseLibraryFloatLimits
 * autoMemberNumValue
