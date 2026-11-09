@@ -450,7 +450,7 @@ Kun kadonneeksi merkitty  nide palautetaan, näytetään Palautusviestissä, mik
 
 Käyttövaraukset-toiminto voidaan nyt laittaa pois päältä tai päälle uudella EnableBooking-järjestelmäasetuksella. Aiemmin käyttövaraus-vaihtoehdot näkyivät aina.
 
-Tarkistettava CSS:t, muuttuuko jotkin piilotukset tämän muutoksen myötä tarpeettomiksi.
+Jos tähän laittaa "Älä salli", voi [IntranetUserCSS:stä poistaa toimintoon liittyvät piilotukset](https://github.com/KohaSuomi/Koha-26x/wiki/IntranetUserCSS#bookingsk%C3%A4ytt%C3%B6varaukset--piilotukset).
 
 [37661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37661) Disable/Enable Bookings
 
