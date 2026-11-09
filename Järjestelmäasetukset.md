@@ -48,23 +48,86 @@ Asetuksen kuvaus: Määritä alisijainnin koodi (GIR:LSL) niteissä älä huomio
 
 Suositus: älä huomioi
  
-* ElasticsearchBoostFieldMatchAmount
+### ElasticsearchBoostFieldMatchAmount
+
+Asetuksen kuvaus:  Salli/Älä salli toisen 'vastaavuus'-kentän lisääminen Elasticsearchin kyselyyn osuvuuden tehostamiseksi arvolla x
+
+Asetus koskee tuota "arvolla x" -osiota.
+
+Suositus: Testattava, ei vielä suositusta
+
+### ElasticsearchEnableZebraQueue
+
+Asetuksen kuvaus: Salli/Älä salli kohteiden lisääminen Zebran indeksointijonoon sen jälkeen, kun ne on indeksoitu Elasticsearchillä. Tämä asetus kannattanee olla 'Älä salli', ellei haluta Kohan toimivan Z39.50- tai SRU-palvelimena. 
+
+Suositus: [ei vielä tietoa](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-j%C3%A4rjestelm%C3%A4asetus-elasticsearchenablezebraqueue)
 
 
-* ElasticsearchEnableZebraQueue
-  * [MITÄ TÄHÄN KANNATTAA VALITA?](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-j%C3%A4rjestelm%C3%A4asetus-elasticsearchenablezebraqueue)
-* ElasticsearchEscapeCharacters
-* EmailNoticeCSS
-* EmailNoticeStylesheet
-* FineNoRenewals
-* FineNoRenewalsBlockAutoRenew
-* FineNoRenewalsBlockSelfCheckRenew
-* FineNoRenewalsIncludeCredits
-* FutureHoldsBlockRenewals
-* LostChargesControl
+### ElasticsearchEscapeCharacters ja OpacElasticsearchEscapeCharacters
+
+Asetusten kuvaus: 
+Seuraavat merkit ohitetaan aina virkailijaliittymän hauissa (Elasticsearchillä):
+Seuraavat merkit ohitetaan aina verkkokirjastohauissa (Elasticsearchillä):
+
+Suositus: Testattava
+
+### EmailNoticeCSS
+
+Asetuksen kuvaus: Käytä kaikissa sähköposti-ilmoituksissa seuraavia CSS-määrityksiä: 
+
+Suositus: Kimpan päätöksen mukaan
+
+### EmailNoticeStylesheet
+
+Asetuksen kuvaus: Käytä tyylitiedostoa, jonka sijainti on xxx sähköposti-ilmoituksissa. (Anna täydellinen URL-osoite, joka alkaa merkkijonolla http://.) 
+
+Suositus: Ei käyttöön
+
+### FineNoRenewals
+
+Asetuksen kuvaus: Salli asiakkaan tai henkilökunnan uusia lainat, jos asiakkaalla on vähemmän kuin x EUR maksamattomia maksuja (jätä kenttä tyhjäksi, jos rajoitus ei ole käytössä). 
+
+Korvaa asetuksen OPACFineNoRenewals
+
+Suositus: Sama kuin aiemmin OPACFineNoRenewals-järjestelmäasetuksessa
+
+### FineNoRenewalsBlockAutoRenew
+
+Asetuksen kuvaus: Jos asiakkaalla on maksuja enemmän kuin FineNoRenewals-asetuksessa määritetään, estä/salli automaattinen lainojen uusinta.
+
+Korvaa asetuksen  OPACFineNoRenewalsBlockAutoRenew 
+
+Suositus: Sama kuin aiemmin OPACFineNoRenewalsBlockAutoRenew-järjestelmäasetuksessa
+
+### FineNoRenewalsBlockSelfCheckRenew
+
+Asetuksen kuvaus: Jos asiakkaalla on maksuja enemmän kuin FineNoRenewals-asetuksessa määritetään, salli/estä lainojen uusinta itsepalvelulainauksessa.
+
+Suositus: Kimpan päätöksen mukaan
+
+### FineNoRenewalsIncludeCredits
+
+Asetuksen kuvaus: Sisällytä/Älä sisällytä voimassa olevat credit-maksut, kun sovelletaan FineNoRenewals-järjestelmäasetusta asiakkaille.
+
+Suositus: Sisällytä
+
+### FutureHoldsBlockRenewals
+
+Asetuksen kuvaus: Salli/Älä salli viivästettyjen varausten (kuten edellä määritetty) estää uusinnat.
+
+Liittyy asetukseen ConfirmFutureHolds
+
+Suositus: Kimpan päätöksen mukaan / Älä salli estää
+
+### LostChargesControl
+
+Asetuksen kuvaus: Käytä seuraavaa kadonneeksi määritettyjen niteiden maksusääntöä: niteen kotikirjasto / asiakkaan kotikirjasto / kirjautuneen käyttäjän kotkirjasto
+
+Suositus: Kimpan päätöksen mukaan
+
 * ManualRenewalPeriodBase
 * OPACTableColExpandedByDefault
-* OpacElasticsearchEscapeCharacters
+* 
 * PatronAgeRestriction
 * PrintNoticeCSS
 * PrintNoticeStylesheet
