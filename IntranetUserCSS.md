@@ -64,6 +64,17 @@ Tällä saa pilotettua koko Myöhässä olevat- osion Lainaus ja palautus -sivul
 body#circ_circulation-home.circ div.overdues { display: none; }
 ```
 
+### Piilota Varausjono-linkki Lainaus ja palautus -sivulta ja vasemman reunan valikosta
+
+```
+/* Piilota Varausjono-linkki Lainaus ja palautus -sivulla */
+a.circ-button.holds-queue { display: none;}
+
+/* Piilota Varausjono-linkki Lainaus ja palautus -sivupalkista, jos valikko on käytössä */
+div.circ-nav-menu a[href*="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: none;}
+```
+
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
