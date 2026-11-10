@@ -74,6 +74,19 @@ a.circ-button.holds-queue { display: none;}
 div.circ-nav-menu a[href*="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: none;}
 ```
 
+### Piilota asiakkaan tiedot varaus-popupeista
+
+Varausten automaattinen kiinnijääminen ei ole päällä. Muutos tuli "Kuljetettava muualle, sähköpostiosoite piiloon" -riville.
+
+```
+/* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen ei ole päällä. */
+body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ li.patron-email { display: none; }  /* Kuljetettava muualle, sähköpostiosoite piiloon */
+body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open a#boremail { display: none; } /* Varaus palautuskirjastossa, sähköpostiosoite piiloon */
+body#circ_returns.circ div.modal-content li.notification_method { display: inline-block !important; } /* Palautetaan näkyville Ilmoitus asiakkaalle, jos kaksi ensimmäistä piilotusta piilottavat sen puhelinnumeron ja/tai sähköpostin puuttumisen takia */
+```
 
 ## Ei enää tarpeen
 
