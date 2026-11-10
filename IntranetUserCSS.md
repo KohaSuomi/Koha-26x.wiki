@@ -55,6 +55,15 @@ Täällä pyritään estämään se, että virkailija ei vahingossa hae asiakash
 [id="dt-length-0"] option[value="-1"] { display: none; }
 ```
 
+### Piilota Overdues/Myöhässä olevat -osio Lainaus ja palautus -sivulta
+
+Tällä saa pilotettua koko Myöhässä olevat- osion Lainaus ja palautus -sivulta, jos halutaan kaikki piiloon.
+
+```
+/* Piilota Overdues/Myöhässä olevat -otsikko Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ div.overdues { display: none; }
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
