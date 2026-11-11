@@ -594,7 +594,7 @@ Varausryhmiin liittyy uusi järjestelmäasetus _DisplayAddHoldGroups_ (vaatii my
 
 * Saat kuittauksen, että varaukset siirrettiin.
 
-Toiminnon käyttämiseen tarvitaan uutta käyttäjäoikeutta _alter_hold_target_.
+Toiminnon käyttämiseen tarvitaan uutta käyttäjäoikeutta _alter_hold_targets_.
 
 [31698](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31698) Add ability to move a hold to a new bibliographic record/item
 
