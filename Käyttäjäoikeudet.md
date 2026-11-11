@@ -12,7 +12,11 @@ Sallii käyttäjälle asiakkaiden varaushistorian katselun. [Toiminnon esittely]
 
 ### alter_hold_targets
 
+Sallii käyttäjän siirtää varauksia tietueelta toiseen. [Toiminnon esittely](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#varausten-siirto-tietueesta-tai-niteest%C3%A4-toiseen)
+
 ### records_restore
+
+Sallii käyttäjän käyttää poistettujen tietueiden ja niteiden palautustyökalua. [Toiminnon esittely](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#poistettujen-tietueiden-palautusty%C3%B6kalu)
 
 ## Muuttuneet käyttäjäoikeudet
 
