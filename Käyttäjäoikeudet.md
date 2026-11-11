@@ -4,7 +4,7 @@
 
 ### view_checkout_history
 
-Sallii käyttäjälle asiakkaiden lainahistorian katselun. [Toiminnon esittely](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-k%C3%A4ytt%C3%A4j%C3%A4oikeus-joka-sallii-asiakkaan-lainahistorian-katselun
+Sallii käyttäjälle asiakkaiden lainahistorian katselun. [Toiminnon esittely](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-k%C3%A4ytt%C3%A4j%C3%A4oikeus-joka-sallii-asiakkaan-lainahistorian-katselun)
 
 ### view_holds_history
 
