@@ -148,7 +148,7 @@ Työkalu ei huomauta osakohteista tai kytke niitä mitenkään emokohteeseen.
 
 Työkalu löytyy Kuvailu -> Erämuokkaukset -> Palauta poistettuja tietueita
 
-Työkalun käyttämiseen tarvitaan uusi käyttäjäoikeus restore_deleted_records, joka on edit_catalogue-oikeuden alioikeus.
+Työkalun käyttämiseen tarvitaan uusi käyttäjäoikeus records_restore, joka on edit_catalogue-oikeuden alioikeus.
 
 [17387](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17387) Add an undelete feature for items/biblios
 
