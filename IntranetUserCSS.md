@@ -76,7 +76,7 @@ div.circ-nav-menu a[href*="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: non
 
 ### Piilota asiakkaan tiedot varaus-popupeista
 
-Varausten automaattinen kiinnijääminen päällä. 
+Varausten automaattinen kiinnijääminen on päällä. 
 
 ```
 /* Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä automaattinen varauksen kiinni jääminen */ 
@@ -87,6 +87,16 @@ body#circ_returns.circ li.patronaddress1 { display: none; } /* Osoite piiloon */
 body#circ_returns.circ li.patroncity { display: none; } /* Osoite piiloon */
 ```
 
+Varausten automaattinen kiinnijääminen ei ole päällä
+
+```
+/* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen ei ole päällä. */
+body#circ_returns.circ.modal-open li.patron-phone { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ.modal-open li.patron-email { display: none; } /* Varaus palautuskirjastossa, sähköpostiosoite piiloon */
+body#circ_returns.circ.modal-open ul li:nth-child(6) { display: none; }  /* Varaus palautuskirjastossa, sms-numero piiloon */
+body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
+```
 
 ## Ei enää tarpeen
 
