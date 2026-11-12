@@ -295,17 +295,26 @@ Suositus: Kimpan päätöksen mukaan
 * BakerTaylorEnabled
 * BakerTaylorPassword
 * BakerTaylorUsername
-* NoticeCSS
-* OPACFineNoRenewals
-* OPACFineNoRenewalsBlockAutoRenew
-* OPACFineNoRenewalsIncludeCredits
-* RenewalPeriodBase
-* SlipCSS
-* SpineLabelShowPrintOnBibDetails
-* IntranetReportsHomeHTML
-* OPACHoldingsDefaultSortField
+* NoticeCSS 
+  - korvattu AllNoticeCSS, EmailNoticeCSS, PrintNoticeCSS -asetuksilla
+* OPACFineNoRenewals 
+  - korvattu FineNoRenewals-asetuksella
+* OPACFineNoRenewalsBlockAutoRenew 
+  - korvattu FineNoRenewalsBlockAutoRenew-asetuksella
+* OPACFineNoRenewalsIncludeCredits 
+  - korvattu FineNoRenewalsIncludeCredits-asetuksella
+* RenewalPeriodBase 
+  - korvattu ManualRenewalPeriodBase-asetuksella
+* SlipCSS 
+  - korvattu PrintSlipCSS-asetuksella
+* SpineLabelShowPrintOnBibDetails 
+  - asetus ei ole enää tarpeen, koska kokoelmat-taulukon sarakkeiden näkyvyys on määritettävissä taulujen asetuksissa.
+* IntranetReportsHomeHTML 
+  - muutettu HTML-muokkaukseksi
+* OPACHoldingsDefaultSortField 
+  - määritys siirtynyt taulujen asetuksiin
 
 ## Uudelleennimetyt järjestelmäasetukset
 
-*  ESPreventAutoTruncate renamed as ElasticsearchPreventAutoTruncate
-* NewsLog renamed as AdditionalContentLog
+* ESPreventAutoTruncate nimetty uudelleen muotoon ElasticsearchPreventAutoTruncate
+* NewsLog nimetty uudelleen muotoon AdditionalContentLog
