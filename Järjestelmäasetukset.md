@@ -263,11 +263,11 @@ Asetuksen kuvaus: Käytä / Älä käytä Jos valittuna "Käytä" varausjono ant
 
 Jos valittuna on Käytä, näytetään Varausjono-raportin aukaistessa ensin suodatusvaihtoehdot. Vasta OK-napin painalluksella saa esiin valitun suodatuksen mukaiset varaukset.
 
-<img width="1485" height="417" alt="kuva" src="https://github.com/user-attachments/assets/3980f417-9ce1-4d1b-85bd-efd939886548" />
+<img width="1485" height="317" alt="kuva" src="https://github.com/user-attachments/assets/3980f417-9ce1-4d1b-85bd-efd939886548" />
 
 Jos valittuna on Älä käytä, näytetään heti tulokset kirjatumiskirjastolle ja vasemman reunan hakulaatikon kautta tuloksia voi suodattaa.
 
-<img width="1010" height="487" alt="kuva" src="https://github.com/user-attachments/assets/fd828448-7346-4b87-9058-bccadc9dbb35" />
+<img width="1010" height="427" alt="kuva" src="https://github.com/user-attachments/assets/fd828448-7346-4b87-9058-bccadc9dbb35" />
 
 Suositus: Kimpan päätöksen mukaan
 
@@ -278,7 +278,7 @@ Asetuksen kuvaus: Käytä / Älä käytä kelluvan kokoelman kokorajoja määrit
 
 Toiminto aktivoi uuden Kirjaston kelluvan kokoelman kokorajat -toiminnon Ylläpidossa. Toiminnossa voi määrittää, kuinka monta nidettä per nidetyyppi kirjastossa voi kellua. Eli kyseessä on jonkintyyppinen tasapainotustyökalu. Jos palautuskirjastossa on saavutettu maksimimäärä niteitä, joita siellä saa kellua, saa virkailija pyynnön siirtää nide sellaiseen kirjastoon, jossa on vähiten niteitä suhteessa nidetyypin sallittuun määrään.
 
-<img width="1504" height="526" alt="kuva" src="https://github.com/user-attachments/assets/ef2c0441-add3-442c-9605-7493f9c8c2df" />
+<img width="1504" height="426" alt="kuva" src="https://github.com/user-attachments/assets/ef2c0441-add3-442c-9605-7493f9c8c2df" />
 
 Suositus: Kimpan päätöksen mukaan
 
