@@ -206,9 +206,10 @@ Suositus: Älä laajenna
 Asetuksen kuvaus: Asiakkaan yläikäraja rekisteröimisessä:
 Huomioi: Jos tyhjä, asiakkaan rekisteröitymistä ei rajoiteta iän mukaan.
 
-Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotta vanhojen tallentamisen asiaksarekisteriin.
+Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotta vanhojen asiakkaiden tallentamisen asiaksarekisteriin.
 
 Esimerkissä yläikärajaksi määritetty 30 vuotta:
+
 <img width="423" height="98" alt="kuva" src="https://github.com/user-attachments/assets/3955dbac-00f4-42c8-8eba-1fcf6313ec7f" />
 
 Suositus: Kimpan päätöksen mukaan
