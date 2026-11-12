@@ -1,5 +1,13 @@
 ## Uudet järjestelmäasetukset
 
+### AdditionalContentLog
+
+Asetuksen kuvaus: Kerää lokia / Älä kerää lokia HTML-muokkauksiin, uutisiin, sivuihin ja muihin sisältöihin tehdyistä muutoksista, jotka on tehty Lisäsisältö-työkalulla.
+
+Oli aiemmin nimeltään NewsLog.
+
+Suositus: Sama kuin aiemmin oli NewsLog-asetuksessa
+
 ### AllNoticeCSS
 
 Asetuksen kuvaus: Käytä seuraavia CSS-määrityksiä kaikissa ilmoituksissa riippumatta viestitavasta: 
@@ -42,6 +50,34 @@ Asetuksen kuvaus: Lainoja uusittaessa automaattisesti, uusi eräpäivä määrit
 
 Suositus: Automaattiset uusinnat eivät ole käytössä, mutta varalta valinnaksi sama kuin ManualRenewalPeriodBase-järjestlemäasetuksessa.
 
+### autoMemberNumValue
+
+Asetuksen kuvaus: Seuraava automaattisesti generoitu kortin numero on vähintään xxxx VAROITUS: Koha hallinnoi tätä arvoa automaattisesti eikä sitä yleensä saa muuttaa. Koha luo aina seuraavan kortin numeron sen mukaan, kumpi on suurempi: tämä laskuri tai suurin tällä hetkellä käytössä oleva numero. Tämän seurauksena laskurin alentamisella on vaikutusta vasta sitten, kun täytetystä numerosta vastaava asiakas on poistettu tai korttinumeroa on korjattu. Pienennä sitä vain, jos laskuri on täynnä vahingossa syötetyn viivakoodin vuoksi tai suuren testikortti määrän vuoksi ja olet varma, että asettamasi arvo ei koskaan vastaa nykyisen tai poistetun asiakkaan kirjastokortin numeroa. Sen asettaminen liian alhaiseksi luo riskin, että käytetään uudelleen aiemmin käytetyn kortin numero, joka voi antaa uuden asiakkaalle tahattoman pääsyn kolmannen osapuolen palveluihin, jotka liittyvät alkuperäiseen kirjastokortin numeron haltijaan. 
+
+Liittyy asetukseen autoMemberNum, jolla voi määrittää luodaanko automaattisesti asiakaalle kirjastokortin numeroarvo cardnumber-kenttään.
+
+Suositus: Älä koske
+
+### DisplayAddHoldGroups
+
+Asetuksen kuvaus: Salli / Älä salli tehdä useamman tietueen varausryhmiä, jotka voivat täyttyä yhden ryhmään kuuluvan tietueen niteellä 
+
+Tämä on pääkytkin varausryhmille / rinnakkausvarauksille.
+
+[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#varausryhm%C3%A4t-tai-rinnakkaisvaraukset)
+
+Finna ei tue toimintoa. Jos se halutaan sinne, pitää siitä tehdä kehitysehdotus Finna-toimistoon.
+
+Suositus: Kimpan päätöksen mukaan
+
+### DisplayPublishedDate
+
+Asetuksen kuvaus: Näytä / Älä näytä kausijulkaisunumeron (nide) julkaisupäivä verkkokirjastossa ja perustiedot-näytöllä virkailijaliittymässä. 
+
+[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-j%C3%A4rjestelm%C3%A4asetus-displaypublisheddate-jolla-voi-m%C3%A4%C3%A4ritt%C3%A4%C3%A4-n%C3%A4ytet%C3%A4%C3%A4nk%C3%B6-kokoelmat-taulukossa-niteen-vastaanottop%C3%A4iv%C3%A4-vai-ei)
+
+Suositus: Kimpan päätöksen mukaan
+
 ### EdifactLSL
 
 Asetuksen kuvaus: Määritä alisijainnin koodi (GIR:LSL) niteissä älä huomioi/kokoelma/hyllypaikka kenttään.
@@ -71,6 +107,14 @@ Seuraavat merkit ohitetaan aina verkkokirjastohauissa (Elasticsearchillä):
 
 Suositus: Testattava
 
+### ElasticsearchPreventAutoTruncate
+
+Asetuksen kuvaus: Lista hakukentistä (indekseistä) (erotettuna | tai , -merkeillä), joita ei saa katkaista automaattisesti Elasticsearchissä vaikka QueryAutoTruncate olisi päällä:
+
+Oli aiemmin nimeltään ESPreventAutoTruncate.
+
+Suositus: Samat arvot kuin ESPreventAutoTruncate oli aiemmin
+
 ### EmailNoticeCSS
 
 Asetuksen kuvaus: Käytä kaikissa sähköposti-ilmoituksissa seuraavia CSS-määrityksiä: 
@@ -82,6 +126,24 @@ Suositus: Kimpan päätöksen mukaan
 Asetuksen kuvaus: Käytä tyylitiedostoa, jonka sijainti on xxx sähköposti-ilmoituksissa. (Anna täydellinen URL-osoite, joka alkaa merkkijonolla http://.) 
 
 Suositus: Ei käyttöön
+
+### EnableBooking
+
+Asetuksen kuvaus: Salli / Älä salli käyttövarausten tekeminen
+
+Pääkytkin käyttövarauksille.
+
+Kun asetus on pois päältä, piilotetaan käyttöliittymästä kaikki käyttövarauksiin liittyvät valinnat ja välilehdet. Jos asetukseen laittaa Älä salli, voi [IntranetUserCSS-asetuksesta poistaa toimintoon liittyvät piilotukset](https://github.com/KohaSuomi/Koha-26x/wiki/IntranetUserCSS#bookingsk%C3%A4ytt%C3%B6varaukset--piilotukset).
+
+Suositus: Kimpan päätöksen mukaan
+
+### FilterSearchResultsByLoggedInBranch
+
+Asetuksen kuvaus: Näytä / Älä näytä Paikka-sarakkeen yläpuolella nappula, jolla voi suodattaa näkyville, kuinka monta nidettä nimekkeellä on kirjautumiskirjastossa.
+
+[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#tiedonhaun-hakutuloslistalle-mahdollisuus-suodattaa-n%C3%A4kyville-vain-kirjautumiskirjaston-niteet)
+
+Suositus: Kimpan päätöksen mukaan
 
 ### FineNoRenewals
 
@@ -151,6 +213,12 @@ Esimerkissä yläikärajaksi määritetty 30 vuotta:
 
 Suositus: Kimpan päätöksen mukaan
 
+### PreventWithdrawingItemsStatus
+
+Asetuksen kuvaus: Estä niteen merkitseminen pois kierrosta -tilaan, kun niteellä on seuraavat tilat: Select all / Kuljetettavana / Lainassa
+
+Suositus: Kimpan päätöksen mukaan
+
 ### PrintNoticeCSS
 
 Asetuksen kuvaus: Käytä tulostettavissa ilmoituksissa seuraavia CSS-määrityksiä:
@@ -174,6 +242,14 @@ Suositus: Kimpan päätöksen mukaan
 Asetuksen kuvaus: Käytä tyylitiedostoa, joka sijaitsee osoitteessa xxx tulostettavissa kuiteissa. (Anna täydellinen URL-osoite, joka alkaa merkkijonolla http://.) 
 
 Suositus: Ei käyttöön
+
+### ShowPatronFirstnameIfDifferentThanPreferredname
+
+Asetuksen kuvaus: Näytä / Älä näytä asiakkaan etunimi hakutuloksissa, jos hänen kutsumanimi on eri.
+
+[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-showpatronfirstnameifdifferentthanpreferredname-j%C3%A4rjestelm%C3%A4asetus)
+
+Suositus: Kimpan päätöksen mukaan
 
 ### TitleHoldFeeStrategy
 
@@ -203,89 +279,6 @@ Asetuksen kuvaus: Käytä / Älä käytä kelluvan kokoelman kokorajoja määrit
 Toiminto aktivoi uuden Kirjaston kelluvan kokoelman kokorajat -toiminnon Ylläpidossa. Toiminnossa voi määrittää, kuinka monta nidettä per nidetyyppi kirjastossa voi kellua. Eli kyseessä on jonkintyyppinen tasapainotustyökalu. Jos palautuskirjastossa on saavutettu maksimimäärä niteitä, joita siellä saa kellua, saa virkailija pyynnön siirtää nide sellaiseen kirjastoon, jossa on vähiten niteitä suhteessa nidetyypin sallittuun määrään.
 
 <img width="1504" height="526" alt="kuva" src="https://github.com/user-attachments/assets/ef2c0441-add3-442c-9605-7493f9c8c2df" />
-
-Suositus: Kimpan päätöksen mukaan
-
-### autoMemberNumValue
-
-Asetuksen kuvaus: Seuraava automaattisesti generoitu kortin numero on vähintään xxxx VAROITUS: Koha hallinnoi tätä arvoa automaattisesti eikä sitä yleensä saa muuttaa. Koha luo aina seuraavan kortin numeron sen mukaan, kumpi on suurempi: tämä laskuri tai suurin tällä hetkellä käytössä oleva numero. Tämän seurauksena laskurin alentamisella on vaikutusta vasta sitten, kun täytetystä numerosta vastaava asiakas on poistettu tai korttinumeroa on korjattu. Pienennä sitä vain, jos laskuri on täynnä vahingossa syötetyn viivakoodin vuoksi tai suuren testikortti määrän vuoksi ja olet varma, että asettamasi arvo ei koskaan vastaa nykyisen tai poistetun asiakkaan kirjastokortin numeroa. Sen asettaminen liian alhaiseksi luo riskin, että käytetään uudelleen aiemmin käytetyn kortin numero, joka voi antaa uuden asiakkaalle tahattoman pääsyn kolmannen osapuolen palveluihin, jotka liittyvät alkuperäiseen kirjastokortin numeron haltijaan. 
-
-Liittyy asetukseen autoMemberNum, jolla voi määrittää luodaanko automaattisesti asiakaalle kirjastokortin numeroarvo cardnumber-kenttään.
-
-Suositus: Älä koske
-
-### AdditionalContentLog
-
-Asetuksen kuvaus: Kerää lokia / Älä kerää lokia HTML-muokkauksiin, uutisiin, sivuihin ja muihin sisältöihin tehdyistä muutoksista, jotka on tehty Lisäsisältö-työkalulla.
-
-Oli aiemmin nimeltään NewsLog.
-
-Suositus: Sama kuin aiemmin oli NewsLog-asetuksessa
-
-### DisplayAddHoldGroups
-
-Asetuksen kuvaus: Salli / Älä salli tehdä useamman tietueen varausryhmiä, jotka voivat täyttyä yhden ryhmään kuuluvan tietueen niteellä 
-
-Tämä on pääkytkin varausryhmille / rinnakkausvarauksille.
-
-[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#varausryhm%C3%A4t-tai-rinnakkaisvaraukset)
-
-Finna ei tue toimintoa. Jos se halutaan sinne, pitää siitä tehdä kehitysehdotus Finna-toimistoon.
-
-Suositus: Kimpan päätöksen mukaan
-
-### DisplayPublishedDate
-
-Asetuksen kuvaus: Näytä / Älä näytä kausijulkaisunumeron (nide) julkaisupäivä verkkokirjastossa ja perustiedot-näytöllä virkailijaliittymässä. 
-
-[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-j%C3%A4rjestelm%C3%A4asetus-displaypublisheddate-jolla-voi-m%C3%A4%C3%A4ritt%C3%A4%C3%A4-n%C3%A4ytet%C3%A4%C3%A4nk%C3%B6-kokoelmat-taulukossa-niteen-vastaanottop%C3%A4iv%C3%A4-vai-ei)
-
-Suositus: Kimpan päätöksen mukaan
-
-### ElasticsearchPreventAutoTruncate
-
-Asetuksen kuvaus: Lista hakukentistä (indekseistä) (erotettuna | tai , -merkeillä), joita ei saa katkaista automaattisesti Elasticsearchissä vaikka QueryAutoTruncate olisi päällä:
-
-Oli aiemmin nimeltään ESPreventAutoTruncate.
-
-Suositus: Samat arvot kuin ESPreventAutoTruncate oli aiemmin
-
-### EnableBooking
-
-Asetuksen kuvaus: Salli / Älä salli käyttövarausten tekeminen
-
-Pääkytkin käyttövarauksille.
-
-Kun asetus on pois päältä, piilotetaan käyttöliittymästä kaikki käyttövarauksiin liittyvät valinnat ja välilehdet. Jos asetukseen laittaa Älä salli, voi [IntranetUserCSS-asetuksesta poistaa toimintoon liittyvät piilotukset](https://github.com/KohaSuomi/Koha-26x/wiki/IntranetUserCSS#bookingsk%C3%A4ytt%C3%B6varaukset--piilotukset).
-
-Suositus: Kimpan päätöksen mukaan
-
-### FacetSortingLocale
-
-Tuotu meille jo aiempaan versioon.
-
-Suositus: Finnish
-
-### FilterSearchResultsByLoggedInBranch
-
-Asetuksen kuvaus: Näytä / Älä näytä Paikka-sarakkeen yläpuolella nappula, jolla voi suodattaa näkyville, kuinka monta nidettä nimekkeellä on kirjautumiskirjastossa.
-
-[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#tiedonhaun-hakutuloslistalle-mahdollisuus-suodattaa-n%C3%A4kyville-vain-kirjautumiskirjaston-niteet)
-
-Suositus: Kimpan päätöksen mukaan
-
-### PreventWithdrawingItemsStatus
-
-Asetuksen kuvaus: Estä niteen merkitseminen pois kierrosta -tilaan, kun niteellä on seuraavat tilat: Select all / Kuljetettavana / Lainassa
-
-Suositus: Kimpan päätöksen mukaan
-
-
-### ShowPatronFirstnameIfDifferentThanPreferredname
-
-Asetuksen kuvaus: Näytä / Älä näytä asiakkaan etunimi hakutuloksissa, jos hänen kutsumanimi on eri.
-
-[Toiminnon kuvaus](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-showpatronfirstnameifdifferentthanpreferredname-j%C3%A4rjestelm%C3%A4asetus)
 
 Suositus: Kimpan päätöksen mukaan
 
