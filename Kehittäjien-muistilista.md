@@ -3,6 +3,8 @@
 * Redusoidaan nextit tuotannosta
 * Tarkistetaan onko moduulien toiminnallisuutta siirretty käyttämään Vue:a. Luodaan tarvittaessa näille avaukset Apachen-asetuksiin.
 
+*Ainakin lisättävä RewriteRule ^/cgi-bin/koha/sip2/.*$ /cgi-bin/koha/sip2/sip2.pl [PT], jotta sip-tunnusten hallinta ei heitä 404-erroria sivun päivittämisen yhteydessä
+
 ### koha-conf.xml
 
 koha-conf.xml-tiedostoon on lisätty ainakin seuraavat uudet asetukset:
