@@ -36,19 +36,21 @@ Suositus: Kimpan päätöksen mukaisesti
 
 Asetuksen kuvaus: Anonymisoi/Älä anonymisoi niteen viimeisin lainaaja x vuorokauden jälkeen.
 
-Suositus:
+Vaatii toimiakseen anonymize_last_borrowers.pl ja batch_anonymize.pl ajastetut ajot.
+
+Suositus: ?
 
 ### ApiKeyLog
 
-Asetuksen kuvaus:  Kerää lokia/Älä kerää lokia API-avainten lisäämisestä, poistamisesta, peruuttamisesta ja aktivoinneista. 
+Asetuksen kuvaus: Kerää lokia/Älä kerää lokia API-avainten lisäämisestä, poistamisesta, peruuttamisesta ja aktivoinneista. 
 
-Suositus:
+Suositus: Päälle
 
 ### AutomaticRenewalPeriodBase
 
 Asetuksen kuvaus: Lainoja uusittaessa automaattisesti, uusi eräpäivä määritellään lainan vanhan eräpäivän mukaan / uusintapäivän mukaan (ts. tämä päivä). Manuaalisten uusintojen osalta katso järjestelmäasetusta ManualRenewalPeriodBase.
 
-Suositus: Automaattiset uusinnat eivät ole käytössä, mutta varalta valinnaksi sama kuin ManualRenewalPeriodBase-järjestlemäasetuksessa.
+Suositus: Automaattiset uusinnat eivät ole käytössä, mutta varalta valinnaksi sama kuin ManualRenewalPeriodBase-järjestelmäasetuksessa.
 
 ### autoMemberNumValue
 
@@ -199,6 +201,8 @@ Suositus: Sama kuin RenewalPeriodBase-asetuksessa aiemmin (uusintapäivän mukaa
 
 Asetuksen kuvaus: Laajenna/Älä laajenna taulukot oletuksena verkkokirjastossa, kun selaimen näkymää suurennetaan tai verkkokirjastoa käytetään mobiilinäkymässä. 
 
+Koskee Kohan OPACia ja testien mukaan toimii siellä huonosti.
+
 Suositus: Älä laajenna
 
 ### PatronAgeRestriction
@@ -206,7 +210,7 @@ Suositus: Älä laajenna
 Asetuksen kuvaus: Asiakkaan yläikäraja rekisteröimisessä:
 Huomioi: Jos tyhjä, asiakkaan rekisteröitymistä ei rajoiteta iän mukaan.
 
-Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotta vanhojen asiakkaiden tallentamisen asiaksarekisteriin.
+Tällä asetuksella voi asettaa kaikille asiakkaille yhteisen yläikärajan. Asiakastyypille määritetty yläikäraja menee tämän ohi. Tämän ajatuksena ilmeisesti on estää esim. 125 vuotta vanhojen asiakkaiden tallentamisen asiakasrekisteriin.
 
 Esimerkissä yläikärajaksi määritetty 30 vuotta:
 
