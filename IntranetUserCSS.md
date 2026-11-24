@@ -98,6 +98,15 @@ body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite
 body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
 ```
 
+### Piilota Luo credit-maksu -välilehti asiakkaan maksuista 
+
+Rimpsua yksinkertaistettu.
+
+```
+/* Piilota Luo credit-maksu -välilehti asiakkaan maksuista */
+li.nav-item.manualcredit { display: none; }
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
