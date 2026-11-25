@@ -132,3 +132,12 @@ body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-chi
 
 /* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
 /*body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
+
+### Piilota Huomautus toimenpiteistä
+
+Piilota perustiedot-näytöltä huomautus toimenpiteestä eli MARC-kentän 583-tieto.
+
+Ei enää tarpeen versiossa 26.05, koska tieto on siirtynyt näkymään Huomautukset-välilehdelle.
+
+/* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
+span.results_summary.actionnote { display: none; }
