@@ -125,6 +125,19 @@ catalog-sana muuttunut reserve-sanaksi.
 /* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
 #circ_request.reserve button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
+
+### Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus
+
+Catalog-sana muuttunut reserve-sanaksi ja muutettu tekstin paikkaa.
+
+```
+/* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
+body#circ_request.reserve fieldset.enable_request_specific:before {
+content: " Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
+color:red;
+}
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
