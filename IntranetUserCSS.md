@@ -115,7 +115,16 @@ Pieni muutos rimpsuun.
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
 body#circ_request.reserve div.browse { display: none; }
 ```
+### Varauksen keskeytyksen korostus punaiseksi
 
+Kun varaus on keskeytetty, muuttuu tällä säädöllä teksti keskeytetty-teksti punaiseksi ja keskeytys on helpompi havaita.
+
+catalog-sana muuttunut reserve-sanaksi.
+
+```
+/* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
+#circ_request.reserve button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
+```
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
