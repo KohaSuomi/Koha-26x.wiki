@@ -107,6 +107,15 @@ Rimpsua yksinkertaistettu.
 li.nav-item.manualcredit { display: none; }
 ```
 
+### Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan
+
+Pieni muutos rimpsuun.
+
+```
+/* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
+body#circ_request.reserve div.browse { display: none; }
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
