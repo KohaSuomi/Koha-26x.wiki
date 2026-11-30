@@ -201,7 +201,5 @@ Ei enää tarpeen, koska modaalissa näkyy vain ne nappulat, joihin käyttäjäl
 
 Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esikatsele SQL -vaihtoehto, koska modaalissa olevat napit eivät kaikki noudata käyttäjäoikeuksia. Liittyy [tikettiin #1346](https://github.com/KohaSuomi/Koha/issues/1346).
 
-```
 /* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
 body#rep_guided_reports_start.rep a.preview_sql { display: none; }
-```
