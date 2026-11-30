@@ -147,6 +147,19 @@ Valikon kohteille oli lisätty tunnisteet, joten muutettu rimpsu käyttämään 
 body#rep_guided_reports_start.rep a#ods.dropdown-item {display: none;}
 ```
 
+### Levennä otsikkokenttiä
+
+body#circ_request.catalog muuttunut muotoon body#circ_request.reserve
+
+```
+/* Levennä otsikkokenttiä */
+fieldset.rows label { width: 15rem; } /* Leventää otsikolle varattua aluetta */
+div.row div.hint { margin-left: 16rem; } /* Siirtää kenttien lisätieto-vinkit samaan kohtaan kuin mihin ylempänä kentät on siirretty. Huomaa, että isompi luku on tarpeen */
+body#catalog_advsearch.catalog div.row div.hint { margin-left: initial; } /* Palauttaa Tarkassa haussa Katso myös -vinkin vasempaan reunaan */
+body#admin_admin-home.admin div.hint { margin-left: initial; } /* Palauttaa Ylläpito-sivulla Määrittele nämä asetukset -vihjeen alkuperäiseen paikkaan */
+body#circ_request.reserve div.hint { margin-left: initial; } /* Palauttaa varauksen teossa Syötä kirjastokortin numero -vihjeen alkuperäiseen paikkaan */
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
