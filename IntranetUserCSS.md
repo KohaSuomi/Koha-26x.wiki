@@ -138,6 +138,15 @@ color:red;
 }
 ```
 
+### OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa
+
+Valikon kohteille oli lisätty tunnisteet, joten muutettu rimpsu käyttämään tunnistetta sen sijaan, että piilotetaan kolmas rivi.
+
+```
+/* OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa */
+body#rep_guided_reports_start.rep a#ods.dropdown-item {display: none;}
+```
+
 ## Ei enää tarpeen
 
 ### Säädä viesti asiakkaalle -viestin värejä
