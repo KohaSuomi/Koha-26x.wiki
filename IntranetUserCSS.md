@@ -1,3 +1,13 @@
+Kaikki CSS-rimpsut käyty läpi 30.11.2026. Tässä dokumentissa on listattuna vain muuttuneet ja tarpeettomat rimpsut.
+
+Listaus kaikista olemassa olevista CSS-rimpsuista löytyy [IntranetUserCSS-kirjastosta](https://koha-suomi.fi/dokumentaatio/intranetusercss/).
+
+### Muutosloki
+
+Pvm|Muutos
+--|--
+30.11.2026|Kaikki rimpsut käyty läpi
+
 ## Muuttuneet rimpsut
 
 ### Kansikuvan koko ja kansikuvatekstin piilotus
