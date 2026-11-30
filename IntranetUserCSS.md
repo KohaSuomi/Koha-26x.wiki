@@ -194,3 +194,14 @@ Ei enää tarpeen versiossa 26.05, koska tieto on siirtynyt näkymään Huomautu
 
 /* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
 span.results_summary.actionnote { display: none; }
+
+### Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa
+
+Ei enää tarpeen, koska modaalissa näkyy vain ne nappulat, joihin käyttäjällä on oikeus.
+
+Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esikatsele SQL -vaihtoehto, koska modaalissa olevat napit eivät kaikki noudata käyttäjäoikeuksia. Liittyy [tikettiin #1346](https://github.com/KohaSuomi/Koha/issues/1346).
+
+```
+/* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
+body#rep_guided_reports_start.rep a.preview_sql { display: none; }
+```
