@@ -7,6 +7,8 @@ Listaus kaikista olemassa olevista CSS-rimpsuista löytyy [IntranetUserCSS-kirja
 Pvm|Muutos
 --|--
 30.11.2026|Kaikki rimpsut käyty läpi
+1.12.2026|OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa -kohta siirretty Ei tarvittaviin, koska OpenDocument-vaihtoehdon saa piiloon ReportsExportFormatODS-järjestelmäasetuksella.
+
 
 ## Muuttuneet rimpsut
 
@@ -138,14 +140,6 @@ color:red;
 }
 ```
 
-### OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa
-
-Valikon kohteille oli lisätty tunnisteet, joten muutettu rimpsu käyttämään tunnistetta sen sijaan, että piilotetaan kolmas rivi.
-
-```
-/* OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa */
-body#rep_guided_reports_start.rep a#ods.dropdown-item {display: none;}
-```
 
 ### Levennä otsikkokenttiä
 
@@ -203,3 +197,12 @@ Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esik
 
 /* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
 body#rep_guided_reports_start.rep a.preview_sql { display: none; }
+
+### OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa
+
+OpenDocument-vaihtoehdon saa piiloon ReportsExportFormatODS-järjestelmäasetuksella.
+
+
+/* OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa */
+body#rep_guided_reports_start.rep a#ods.dropdown-item {display: none;}
+
