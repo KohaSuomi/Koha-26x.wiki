@@ -1,0 +1,2 @@
+## Muuttuneet mukautukset
+
