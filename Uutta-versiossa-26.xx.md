@@ -838,18 +838,15 @@ Asiakkaan Tiedot- ja Lainat-osiossa on osio, jonka eri välilehdillä näkyy esi
 
 [26258](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26258) Circulation tabs inconsistent with counters
 
-### KESKEN Asiakastyyppiä muutettaessa voimassaoloajan muuttuminen 
+### Asiakastyyppiä muutettaessa uudenlainen varmistusviesti, muutetaanko viestiasetukset ja voimassaoloaika vastaamaan uuden asiakastyypin oletusarvoja
 
-[32581](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32581) Update dateexpiry on categorycode change
+Kun vaihdetaan asiakkaalta asiakastyyppiä, tulee uudenlainen viesti, muutetaanko asiakkaan viestiasetukset ja tilin voimassaoloaika vastaamaan uuden asiakastyypin oletusarvoja.
 
-[43005](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=43005) Regression: Changing category from details page section doesn’t trigger expiration update
+<img width="544" height="235" alt="kuva" src="https://github.com/user-attachments/assets/a6156325-cd41-49d0-9b4c-3ca06d7848d8" />
 
-UpdateExpiryDateOnCategoryChange
-UpdateMessagingPrefsOnCategoryChange 
 
-Tarkista, onko UpdateMessagingPrefsOnCategoryChange -asetusta meillä. Ei ehkä ole.
+[Bug 42169](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42169) - Unify patron category change popups
 
-This fixes a regression where editing a patron’s record from the “Library use” section didn’t show the pop-up window if the patron category is changed (prompting to reset expiration date and messaging preferences to the patron category defaults).(Note: changing the patron category when editing a complete patron record was not affected, it was only not appearing when editing a patron record from the “Library use” section.)
 
 ### Asiakkaan tiedoissa näytetään asiakkaan viimeisin havaintoajankohta
 
