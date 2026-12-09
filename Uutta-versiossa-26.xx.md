@@ -992,6 +992,8 @@ Aja raportti ja Päivitä ja aja SQL -nappuloita voi painaa vain kertaalleen. Na
 
 koha-conf.xml-tiedostoon on lisätty uusi asetus total_running_reports_per_user_limit, jolla voi määrittää kuinka montaaa raporttia käyttäjä voi ajaa yhtäaikaisesti.
 
+Näiden määrityksestä on meillä avoinna [tiketti #122](https://github.com/KohaSuomi/Koha-26x/issues/122).
+
 [41919](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41919) Limit number of current reports a single user can run simultaneously
 
 ### Tallennetun raportin tulosten muuntaminen DataTables-muotoon mahdolliseksi
