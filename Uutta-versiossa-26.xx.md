@@ -390,9 +390,15 @@ Vaihtoehdot ovat:
 [39802](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39802) Add CircControl equivalent system preference for lost item fees and actions
 
 
-### [41134](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41134) Add table settings to transfers
+### Kuljetukset ja siirrot -toiminnon taulukko määriteltäväksi
 
-This enhancement adds standard table settings to the transfers table (Circulation > Transfers > Transfer). This includes options to change the columns shown, export data, and to configure the default table settings.
+Kuljetukset ja siirrot -toiminnon nidetaulukko on muutettu määriteltäväksi. Käyttäjät voivat nyt myös valita, mitä sarakkeita on näkyvissä, järjestellä sarakkeita, viedä tiedot ja kopioida jaettavan linkin.
+
+<img width="1600" height="503" alt="kuva" src="https://github.com/user-attachments/assets/f13bf648-a868-47d6-bb92-dd8ededa206c" />
+
+Toiminto löytyy Lainaus ja palautus -> Kuljetukset ja siirrot -> Siirrä
+
+[41134](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41134) Add table settings to transfers
 
 ### Varauspoppariin näkyville myös niteen palautuskirjasto ja kotikirjasto
 
