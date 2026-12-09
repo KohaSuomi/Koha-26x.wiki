@@ -976,13 +976,13 @@ Vaadittavat käyttäjäoikeudet:
 
 Tämä lisää mahdollisuuden asettaa SQL-raporttikyselyille enimmäissuoritusajan sekunneissa. Tätä rajaa pidempään kestävät raportit keskeytetään automaattisesti. Asetus määritetään koha-conf.xml-tiedostossa asettamalla parametri report_sql_max_statement_time_seconds. Oletusarvoisesti toiminto on pois päältä.
 
+Näiden määrityksestä on meillä avoinna [tiketti #122](https://github.com/KohaSuomi/Koha-26x/issues/122).
+
 [39164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39164) Add max_statement_time to SQL report queries
 
 ### Raportin ajaminen vahingossa useampaan kertaan estetty
 
 Aja raportti ja Päivitä ja aja SQL -nappuloita voi painaa vain kertaalleen. Nappulat muuttuvat epäaktiivisiksi ja niissä pyörii "spinneri", kunnes raportti on valmistunut. Tämä estää raportin ajamisen vahingossa useamman kerran ja järjestelmän ylikuormittamisen. 
-
-This improvement uses a new reusable throttled button component that automatically re-enables after a configurable timeout and correctly handles browser back-forward cache navigation. The component wraps icons in semantic containers for accessibility (aria-busy) and is designed to be reused across other parts of the staff interface.
 
 [40896](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40896) Run report button should be disabled after click
 
