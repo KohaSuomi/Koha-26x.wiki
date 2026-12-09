@@ -625,23 +625,9 @@ Asiakkaan tiedoissa Varaukset-välilehdellä on mahdollista valita halutut varau
 
 ### Varausten poisto tapahtuu jatkossa REST APIn kautta taustatyönä
 
-Erilaiset varaustaulut asiakkaan tiedoissa, lainoissa ja tietueen varaukset-sivulla käyttää nyt REST APIa varausten poistamiseen. Jos varauksia poistetaan useita kerralla, viedään ne taustatöihin, josta työn etenemisen voi tarvittaessa tarkastaa. 
-
-**Tarkista toimiiko tämä näin**, koska sandboxissa varausten massapoistot eivät menneet taustatöihin.
+Erilaiset varaustaulut asiakkaan tiedoissa, lainoissa ja tietueen varaukset-sivulla käyttää nyt REST APIa varausten poistamiseen. Jos varauksia poistetaan useita kerralla ja käytössä on **RealTimeHoldsQueue**-järjestelmäasetus, viedään varausten poistot taustatöihin, josta työn etenemisen voi tarvittaessa tarkastaa. 
 
 [40551](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40551) Make patron page holds table use API endpoint for cancellation
-
-The patron holds tables on the patron details page, circulation page, and holds management page (reserve/request.pl) now use a REST API endpoint for cancelling holds, with bulk cancellations processed as background jobs.Previously, hold cancellations from these pages were processed synchronously through traditional page requests. When cancelling multiple holds at once, this could cause delays or timeouts on pages with many holds.Key improvements:
-
-* Background processing: Bulk hold cancellations are now queued as background jobs, preventing page timeouts when cancelling multiple holds
-* Consistent interface: Selecting and cancelling holds works the same way across all patron-related holds tables (patron details, circulation, and holds management pages)
-* Better performance: The page doesn’t need to wait for all cancellations to complete before refreshing
-
-For staff: When you cancel selected holds, the page may not refresh immediately. The cancellations are being processed in the background. You can check the status of the background job in Administration → Jobs.
-
-Technical details:
-
-This enhancement adds a new /holds/cancellation_bulk API endpoint (Bug 40550) that accepts multiple hold IDs and queues their cancellations as a background job, improving the reliability and user experience when managing large numbers of holds.
 
 
 ## Kaukolainat
@@ -651,7 +637,6 @@ This enhancement adds a new /holds/cancellation_bulk API endpoint (Bug 40550) th
 Aiemmin Kohan kaukolainamoduulissa oli tuki vain ottolainaukselle, nyt sinne on lisätty tuki myös antolainaukselle ja ISO 18626 -standardille.
 
 <img width="467" height="456" alt="kuva" src="https://github.com/user-attachments/assets/d758c4d0-3bf6-4856-9dda-6b693266a293" />
-
 
 [37762](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37762) Expand ILL to allow for supplying agency/lending library workflows
 
