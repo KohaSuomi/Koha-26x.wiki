@@ -394,7 +394,7 @@ Vaihtoehdot ovat:
 
 Kuljetukset ja siirrot -toiminnon nidetaulukko on muutettu määriteltäväksi. Käyttäjät voivat nyt myös valita, mitä sarakkeita on näkyvissä, järjestellä sarakkeita, viedä tiedot ja kopioida jaettavan linkin.
 
-<img width="1600" height="503" alt="kuva" src="https://github.com/user-attachments/assets/f13bf648-a868-47d6-bb92-dd8ededa206c" />
+<img width="1600" height="403" alt="kuva" src="https://github.com/user-attachments/assets/f13bf648-a868-47d6-bb92-dd8ededa206c" />
 
 Toiminto löytyy Lainaus ja palautus -> Kuljetukset ja siirrot -> Siirrä
 
