@@ -1181,12 +1181,6 @@ Inventaario-työkalun tulostaulukkoon on lisätty näkyville Kausijulkaisun nume
 
 [38946](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38946) Add serial enumeration to inventory table
 
-### DataTables päivitetty versiosta 2.1.8 versioon 2.3.4
-
-DataTables eli toiminto, joka luo erilaisia taulukoita Kohan eri näkymissä on päivitetty uudempaan versioon. Mukana on erilaisia parannuksia ja virheenkorjauksia, mutta taulukot pitäisi toimia suunnilleen samalla tavalla kuin aiemminkin.
-
-[40816](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40816) Upgrade DataTables from 2.1.8 to 2.3.4
-
 ### Viesti asiakkaalle -toimintoon mahdollisuus lähettää asiakkaalle myös tekstiviesti (SMS)
 
 Viesti asiakkaalle -toimintoon on lisätty mahdollisuus lähettää asiakkaalle myös tekstiviesti (SMS).
