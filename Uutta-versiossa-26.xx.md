@@ -707,9 +707,11 @@ Kaukolainapyynnön kirjastovalinnassa näytetään vain ne kirjastot, jotka on m
 
 ## Listat
 
-### [42267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42267) Update lists pages to use grid layout for forms
+### Listojen lomakkeiden ulkoasu säätöjä
 
-En huomaa mitään uutta tai muuttunutta. Tarkista vielä nexteillä.
+Listojen lomakkeiden ulkoasuun on tehty säätöjä.
+
+[42267](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=42267) Update lists pages to use grid layout for forms
 
 ### ListOwnershipUponPatronDeletion-järjestelmäasetukseen lisätty uusi vaihtoehto 
 
