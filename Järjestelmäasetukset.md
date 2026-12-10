@@ -98,7 +98,7 @@ Suositus: Testattava, ei vielä suositusta
 
 Asetuksen kuvaus: Salli/Älä salli kohteiden lisääminen Zebran indeksointijonoon sen jälkeen, kun ne on indeksoitu Elasticsearchillä. Tämä asetus kannattanee olla 'Älä salli', ellei haluta Kohan toimivan Z39.50- tai SRU-palvelimena. 
 
-Suositus: [ei vielä tietoa](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx#uusi-j%C3%A4rjestelm%C3%A4asetus-elasticsearchenablezebraqueue)
+Suositus: Älä salli, mutta Tätissä Salli
 
 
 ### ElasticsearchEscapeCharacters ja OpacElasticsearchEscapeCharacters
