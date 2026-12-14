@@ -976,7 +976,7 @@ Vaadittavat käyttäjäoikeudet:
 
 Tämä lisää mahdollisuuden asettaa SQL-raporttikyselyille enimmäissuoritusajan sekunneissa. Tätä rajaa pidempään kestävät raportit keskeytetään automaattisesti. Asetus määritetään koha-conf.xml-tiedostossa asettamalla parametri report_sql_max_statement_time_seconds. Oletusarvoisesti toiminto on pois päältä.
 
-Näiden määrityksestä on meillä avoinna [tiketti #122](https://github.com/KohaSuomi/Koha-26x/issues/122).
+Näiden määrityksestä on meillä avoinna [tiketti #122](https://github.com/KohaSuomi/Koha-26x/issues/122). Maksimiajaksi määritetty 5 minuuttia 14.12.2026.
 
 [39164](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39164) Add max_statement_time to SQL report queries
 
@@ -992,7 +992,7 @@ Aja raportti ja Päivitä ja aja SQL -nappuloita voi painaa vain kertaalleen. Na
 
 koha-conf.xml-tiedostoon on lisätty uusi asetus total_running_reports_per_user_limit, jolla voi määrittää kuinka montaaa raporttia käyttäjä voi ajaa yhtäaikaisesti.
 
-Näiden määrityksestä on meillä avoinna [tiketti #122](https://github.com/KohaSuomi/Koha-26x/issues/122).
+Näiden määrityksestä on meillä avoinna [tiketti #122](https://github.com/KohaSuomi/Koha-26x/issues/122). Yhtäaikaisten ajettavien raporttien määräksi määritetty 2 kpl 14.12.2026.
 
 [41919](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41919) Limit number of current reports a single user can run simultaneously
 
